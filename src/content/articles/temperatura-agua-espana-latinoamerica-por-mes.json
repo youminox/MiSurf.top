@@ -1,0 +1,209 @@
+{
+  "id": 262,
+  "slug": "temperatura-agua-espana-latinoamerica-por-mes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-neopreno-termicos",
+  "title": "Temperatura del Agua por Mes en Costas de España y Latinoamérica",
+  "metaDescription": "Mapa térmico de referencia desde Galicia y Canarias hasta México, Costa Rica, Perú y Chile para planificar tu equipaje de neopreno.",
+  "primaryKeyword": "temperatura agua mar surf espana latam",
+  "secondaryKeywords": [
+    "temperatura agua mar surf espana latam amazon",
+    "temperatura agua mar surf espana latam espana",
+    "temperatura agua mar surf espana latam latinoamerica",
+    "guia practica temperatura agua mar surf espana latam"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"temperatura agua mar surf espana latam\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Rip Curl Dawn Patrol 4/3",
+    "O'Neill Hyperfreak 4/3 Chest Zip"
+  ],
+  "surfSpecBadge": {
+    "category": "Climatología y Equipaje",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "De 10 °C (Chile/Galicia) a 29 °C (Centroamérica)",
+    "systemOrMaterial": "Guía térmica 5/4, 4/3, 3/2 y Licra UPF 50+"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1321,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura del agua en las principales zonas de surf hispanohablantes oscila entre los 11–13 °C del invierno en Galicia o la costa central de Chile (donde hace falta 4/3 o 5/4 mm con escarpines) y los 27–29 °C todo el año en Costa Rica, El Salvador o Puerto Escondido (donde basta bañador y licra UPF 50+). Canarias, Andalucía y Lima marcan la franja intermedia de 17 a 22 °C ideal para un 3/2 mm.",
+  "comparisonTable": {
+    "caption": "Temperatura media del agua (°C) y neopreno recomendado por destino y estación",
+    "headers": [
+      "Costa / País",
+      "Invierno (meses fríos)",
+      "Verano (meses cálidos)",
+      "Traje principal recomendado"
+    ],
+    "rows": [
+      [
+        "Cantábrico y País Vasco (España)",
+        "12 – 13 °C (Ene-Mar)",
+        "20 – 22 °C (Jul-Sep)",
+        "4/3 mm invierno + 3/2 o 2 mm verano"
+      ],
+      [
+        "Galicia Norte / Rías Baixas",
+        "12 – 13 °C (Ene-Mar)",
+        "16 – 19 °C (por afloramiento)",
+        "4/3 mm todo el año + escarpines en invierno"
+      ],
+      [
+        "Canarias (Fuerteventura, Lanzarote, Tenerife)",
+        "18 – 19 °C (Feb-Mar)",
+        "22 – 23 °C (Sep-Oct)",
+        "3/2 mm casi todo el año / licra en verano"
+      ],
+      [
+        "Costa Rica / El Salvador / Oaxaca (México)",
+        "26 – 28 °C",
+        "28 – 30 °C",
+        "Bañador + licra UPF 50+ (top 1.5 mm al alba)"
+      ],
+      [
+        "Lima y Costa Central de Perú",
+        "15 – 17 °C (Jul-Oct)",
+        "20 – 22 °C (Ene-Mar)",
+        "3/2 mm verano / 4/3 mm invierno (Corriente de Humboldt)"
+      ],
+      [
+        "Pichilemu / Zona Central de Chile",
+        "11 – 13 °C (Jun-Sep)",
+        "14 – 16 °C (Ene-Mar)",
+        "4/3 mm sellado en verano / 5/4 con capucha en invierno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rip Curl Dawn Patrol 4/3",
+      "badge": "Estándar Atlántico y Pacífico Sur",
+      "bestFor": "Invierno en España peninsular y todo el año en Perú sur / Chile",
+      "priceRange": "220–270 €/$",
+      "keySpecs": [
+        "Grosor 4 mm en torso y 3 mm en extremidades",
+        "Forro interior térmico Flash Lining en espalda",
+        "Costuras GBS selladas contra entrada de agua",
+        "Cierre frontal Chest Zip o Back Zip"
+      ],
+      "pros": [
+        "Cubre el rango más amplio de temperaturas (11 °C a 17 °C)",
+        "Muy duradero para viajes frecuentes y uso semanal"
+      ],
+      "cons": [
+        "Excesivo para aguas por encima de 20 °C",
+        "Seca algo más lento en climas muy húmedos que un traje sin forro"
+      ],
+      "analysis": "Si tu surf se reparte entre costas templadas-frías como el norte de España, Portugal, Lima o Pichilemu, el grosor 4/3 mm es la pieza central de tu armario. El Rip Curl Dawn Patrol 4/3 ofrece un aislamiento muy honesto entre 12 °C y 16 °C gracias a su panel térmico interior, manteniendo un precio contenido que deja presupuesto para unos buenos escarpines cuando baja de 13 °C.",
+      "queryES": "rip curl dawn patrol 4/3",
+      "queryUS": "rip curl dawn patrol 4/3 wetsuit"
+    },
+    {
+      "name": "O'Neill Hyperfreak 4/3 Chest Zip",
+      "badge": "Máximo Confort en Agua Fría",
+      "bestFor": "Sesiones largas en Galicia, Cantábrico o Chile sin fatiga en hombros",
+      "priceRange": "320–380 €/$",
+      "keySpecs": [
+        "Neopreno TechnoButter 3 ultraligero y elástico",
+        "Costuras selladas con cinta interna TB3X",
+        "Cierre F.U.Z.E. Chest Zip hermético",
+        "Secado rápido entre baños"
+      ],
+      "pros": [
+        "Sensación similar a surfear con un 3/2 mm pero con abrigo de 4/3",
+        "Ideal si pasas más de dos horas seguidas en el pico"
+      ],
+      "cons": [
+        "Inversión más alta que las gamas de entrada",
+        "En días de viento helado de 25 nudos conviene añadir un chaleco cortavientos"
+      ],
+      "analysis": "Cuando el agua ronda los 12–14 °C, la rigidez de un traje grueso suele pasar factura en los hombros tras la primera hora. El O'Neill Hyperfreak 4/3 Chest Zip destaca precisamente por eliminar esa sensación de armadura, permitiéndote remar con soltura en picos exigentes del norte de España o en las largas derechas e izquierdas del Pacífico sudamericano.",
+      "queryES": "oneill hyperfreak 4/3 chest zip",
+      "queryUS": "oneill hyperfreak 4/3 wetsuit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapa-termico-espana-por-regiones",
+      "heading": "España: del frío atlántico de Galicia al contraste del Mediterráneo",
+      "level": 2,
+      "paragraphs": [
+        "En España coexisten cuatro regímenes térmicos muy distintos. El Cantábrico (Asturias, Cantabria, País Vasco) tiene una oscilación marcada: baja a 12 °C en febrero y marzo, sube a 16–18 °C en junio y alcanza 21–22 °C en agosto, permitiendo surfear en bañador o 2 mm corto durante unas semanas.",
+        "Galicia es más fría en verano por el fenómeno del upwelling (afloramiento de aguas profundas con viento norte), por lo que en agosto el agua puede bajar de golpe a 15–16 °C y exigir un 3/2 o 4/3 mm. Por el contrario, Cádiz/Huelva se mueven entre 15 °C y 22 °C, el Mediterráneo oscila de 13 °C en febrero a 27 °C en agosto, y Canarias mantiene un rango privilegiado de 18 °C a 23 °C."
+      ]
+    },
+    {
+      "id": "latinoamerica-pacifico-calido-vs-corriente-humboldt",
+      "heading": "Latinoamérica: aguas tropicales frente a la corriente de Humboldt",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al viajar por Latinoamérica es asumir que todo el continente tiene agua caliente por estar cerca del ecuador. Desde la costa centroamericana (Costa Rica, Nicaragua, El Salvador) hasta el sur de México (Oaxaca, Guerrero, Nayarit), el Pacífico supera los 26–29 °C casi todo el año, aunque en febrero-marzo pueden darse ligeros descensos puntuales por viento offshore en Guanacaste.",
+        "Sin embargo, al bajar hacia Perú y Chile entra en juego la corriente fría de Humboldt. En Lima el agua ronda los 15–16 °C en invierno austral (julio-octubre) y apenas llega a 21 °C en verano; y en Pichilemu o Arica sur el termómetro cae a 11–14 °C todo el año, haciendo obligatorio el traje 4/3 o 5/4 mm con <a href=\"/mejores-escarpines-neopreno-surf/\">escarpines de neopreno</a>."
+      ],
+      "callout": {
+        "label": "Factor Viento (Wind Chill)",
+        "text": "Un agua a 18 °C con sol y calma se surfea cómodo en 3/2 mm; esa misma agua con 20 nudos de viento frío y cielo cubierto se siente como 14 °C en superficie y pide 4/3 mm."
+      }
+    },
+    {
+      "id": "tabla-rapida-grosor-segun-temperatura",
+      "heading": "Equivalencia exacta de grados centígrados a grosor de neopreno",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta referencia rápida para elegir el grosor del traje antes de cerrar la maleta, ajustando medio punto arriba si eres friolero o pasas más de dos horas en el pico:"
+      ],
+      "bullets": [
+        "Más de 23 °C: bañador/bikini + licra UPF 50+ (o chaleco de 1.5 mm para sesiones al amanecer).",
+        "19 °C a 23 °C: shorty 2/2 mm o traje largo fino 2/2 – 3/2 mm si hay viento.",
+        "15 °C a 19 °C: traje largo 3/2 mm con costuras selladas GBS.",
+        "11 °C a 15 °C: traje 4/3 mm + escarpines de 3 mm (añade gorro si baja de 13 °C).",
+        "Menos de 11 °C: traje 5/4 mm con capucha integrada, escarpines 5 mm y guantes."
+      ]
+    },
+    {
+      "id": "como-elegir-tu-primer-traje-polivalente",
+      "heading": "Qué traje comprar si viajas entre varias costas al año",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una ciudad interior y viajas a distintas playas durante el año, un 3/2 mm sellado cubre Canarias, Andalucía, verano en el Cantábrico y entretiempo en Portugal. Si tu foco principal es el norte peninsular de octubre a mayo o la costa del Pacífico sur, prioriza un buen 4/3 mm como el <a href=\"/rip-curl-dawn-patrol-4-3/\">Rip Curl Dawn Patrol 4/3</a> o el <a href=\"/oneill-hyperfreak-chest-zip/\">O'Neill Hyperfreak Chest Zip</a>.",
+        "Puedes comparar todas las gamas actuales y sus sistemas de cierre en nuestra guía de <a href=\"/mejores-trajes-neopreno-surf/\">mejores trajes de neopreno para surf</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejo rápido para acertar con tu equipaje de surf trip",
+    "paragraphs": [
+      "Consulta siempre la temperatura superficial del mar de la semana exacta de tu viaje en lugar de fiarte solo de la media anual, porque fenómenos como El Niño o el afloramiento costero pueden variar el agua 3 o 4 grados en pocos días.",
+      "Llevar una licra térmica fina debajo de un 3/2 mm te da un margen extra de un grado sin tener que facturar un segundo traje pesado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué hace más frío en el agua de Galicia en agosto que en el País Vasco?",
+      "answer": "Por el viento del norte-noroeste en verano, que desplaza el agua superficial cálida mar adentro y provoca el afloramiento (upwelling) de agua profunda fría de unos 15–16 °C cerca de la costa."
+    },
+    {
+      "question": "¿Hace falta neopreno en Costa Rica o Puerto Escondido?",
+      "answer": "No hace falta traje completo; el agua supera los 26 °C todo el año. Solo necesitas una licra UPF 50+ para el sol y evitar rozaduras de parafina, aunque en Costa Rica norte (Guanacaste) entre enero y marzo algunos surfistas usan un top de 1.5 mm al amanecer si entra viento fuerte de tierra."
+    },
+    {
+      "question": "¿Qué traje necesito para surfear en Lima (Perú) en invierno?",
+      "answer": "Entre junio y noviembre el agua en Lima baja a 15–16 °C con alta humedad ambiental, por lo que lo más recomendable es un traje 4/3 mm o un 3/2 mm sellado de gama alta si no eres friolero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-escarpines-neopreno-surf",
+    "mejores-trajes-neopreno-surf",
+    "oneill-hyperfreak-chest-zip",
+    "rip-curl-dawn-patrol-4-3"
+  ]
+}

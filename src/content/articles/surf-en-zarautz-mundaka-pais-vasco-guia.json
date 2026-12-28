@@ -1,0 +1,191 @@
+{
+  "id": 236,
+  "slug": "surf-en-zarautz-mundaka-pais-vasco-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Zarautz, Zurriola y Mundaka (País Vasco): Guía Técnica",
+  "metaDescription": "Comparativa de los spots vascos más buscados: iniciación en Zarautz y Donostia frente a las exigencias de la barra de Mundaka.",
+  "primaryKeyword": "surf en zarautz mundaka pais vasco",
+  "secondaryKeywords": [
+    "surf en zarautz mundaka pais vasco amazon",
+    "surf en zarautz mundaka pais vasco espana",
+    "surf en zarautz mundaka pais vasco latinoamerica",
+    "guia practica surf en zarautz mundaka pais vasco"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en zarautz mundaka pais vasco\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "SurfEars 3.0 Tapones Oídos",
+    "Casio G-Shock G-Lide GBX-100"
+  ],
+  "surfSpecBadge": {
+    "category": "Guía de Spots · País Vasco",
+    "skillLevel": "Iniciación (Zarautz) a Experto (Mundaka)",
+    "waveOrTempRange": "Agua de 11 °C (invierno) a 21 °C (verano)",
+    "systemOrMaterial": "Neopreno 4/3 mm octubre-mayo · 3/2 mm verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1344,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El País Vasco reúne en menos de 90 kilómetros tres referentes distintos: Zarautz es un arenal amplio y consistente ideal para todos los niveles con marea media-baja; La Zurriola (San Sebastián) ofrece picos urbanos rápidos y tuberos con buen swell de noroeste; y Mundaka es una barra de arena mundialmente famosa de izquierda larga y hueca reservada a surfistas expertos en marea baja con swells grandes del NW.",
+  "comparisonTable": {
+    "caption": "Ficha técnica comparativa: Zarautz vs La Zurriola vs Mundaka",
+    "headers": [
+      "Spot",
+      "Tipo de Fondo y Ola",
+      "Marea y Swell Óptimo",
+      "Nivel Recomendado",
+      "Peligros Principales"
+    ],
+    "rows": [
+      [
+        "Zarautz (Gipuzkoa)",
+        "Arenal amplio · Múltiples picos izquierda/derecha",
+        "Media-baja subiendo · Swell NW 1–2,5 m",
+        "Iniciación a Avanzado",
+        "Corrientes de retorno entre picos en días grandes y mucha afluencia"
+      ],
+      [
+        "La Zurriola (Donostia)",
+        "Playa urbana de arena · Picos rápidos y orilleros",
+        "Baja a media · Swell N/NW > 1 m",
+        "Intermedio a Avanzado (principiantes en espuma)",
+        "Shorebreak potente cerca del espigón de Sagüés y localismo respetuoso"
+      ],
+      [
+        "Mundaka (Bizkaia)",
+        "Barra de arena en desembocadura · Izquierda tubular",
+        "Baja (2 h antes a 2 h después) · Swell NW > 2 m y > 13 s",
+        "Experto",
+        "Corriente fortísima de ría, nivel muy alto en el pico y series pesadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SurfEars 3.0 Tapones de Oídos para Surf",
+      "badge": "Salud Imprescindible en el Norte",
+      "bestFor": "Prevenir el oído de surfista (exostosis) en aguas frías y ventosas del Cantábrico",
+      "priceRange": "48–58 € / $",
+      "keySpecs": [
+        "Malla acústica que deja pasar el sonido y bloquea el agua fría",
+        "Cordón de seguridad desmontable para no perderlos en revolcones",
+        "4 tamaños de almohadillas y 2 tamaños de alas intercambiables",
+        "Estuche rígido ventilado"
+      ],
+      "pros": [
+        "Escuchas perfectamente a otros surfistas en picos concurridos como Zarautz o Zurriola",
+        "Sellado cómodo que reduce drásticamente el riesgo de otitis y crecimiento óseo",
+        "No alteran el equilibrio ni la sensación de profundidad"
+      ],
+      "cons": [
+        "Precio elevado frente a tapones genéricos de silicona",
+        "Debes aclararlos con agua dulce tras cada baño para que no se obstruya la malla"
+      ],
+      "analysis": "En el País Vasco el agua ronda entre los 11 °C y los 14 °C desde diciembre hasta abril, a menudo acompañada de viento frío del norte o nordeste. Esa combinación es la causa directa de la exostosis (oído de surfista). Los SurfEars 3.0 son la referencia más utilizada en la costa vasca porque protegen el conducto auditivo sin aislarte acústicamente en picos llenos de gente.",
+      "queryES": "surfears 3.0 tapones surf",
+      "queryUS": "surfears 3.0 surf ear plugs"
+    },
+    {
+      "name": "Casio G-Shock G-Lide GBX-100",
+      "badge": "Control de Mareas en el Pico",
+      "bestFor": "Clavar las ventanas de marea baja en Mundaka, Zurriola y Zarautz sin depender del móvil",
+      "priceRange": "135–165 € / $",
+      "keySpecs": [
+        "Pantalla MIP de altísimo contraste legible incluso con sol rasante",
+        "Gráfico de mareas, horas de pleamar/bajamar y fases lunares preinstaladas",
+        "Resistencia al agua 200 m (20 ATM)",
+        "Correa de uretano blando con drenaje para agua salada"
+      ],
+      "pros": [
+        "Permite controlar exactamente cuánto queda para la bajamar en Mundaka",
+        "Resiste golpes contra la tabla y roces en rocas sin inmutarse",
+        "Autonomía de pila de unos 2 años sin cables diarios"
+      ],
+      "cons": [
+        "No registra GPS de tus olas como un reloj inteligente deportivo",
+        "Requiere configurar la estación de mareas desde la app la primera vez"
+      ],
+      "analysis": "En la costa vasca la amplitud de marea supera los 4 metros en mareas vivas, transformando por completo la calidad de una ola en menos de una hora. Llevar un reloj de mareas fiable como el G-Shock GBX-100 en la muñeca te evita entrar tarde cuando el pico ya ha cerrado en pleamar o perderte la primera hora buena de la bajante.",
+      "queryES": "casio g-shock gbx-100 reloj surf",
+      "queryUS": "casio g-shock gbx-100 tide watch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "zarautz-el-gran-arenal-vasco",
+      "heading": "Zarautz: 2,5 kilómetros de picos para progresar todo el año",
+      "level": 2,
+      "paragraphs": [
+        "Zarautz es la cuna de buena parte del surf vasco y uno de los arenales más agradecidos de Europa para aprender y perfeccionar maniobras. Al estar abierto al noroeste, recoge casi cualquier marejada atlántica incluso en verano, repartiendo a los surfistas a lo largo de sus más de dos kilómetros entre el extremo del pueblo, el centro (zona del Golf y escuelas) y El Canalillo.",
+        "Funciona mejor con marea baja y media subiendo, ya que con pleamar viva la ola tiende a morir contra el muro del paseo marítimo. El viento favorable es el sur (S / SE), que peina los picos con limpieza. Vigila las corrientes laterales paralelas a la orilla y los canales de retorno entre bancos de arena cuando el mar pasa del metro y medio."
+      ]
+    },
+    {
+      "id": "la-zurriola-en-san-sebastian",
+      "heading": "La Zurriola (San Sebastián): potencia urbana junto al espigón",
+      "level": 2,
+      "paragraphs": [
+        "Situada en pleno barrio de Gros en Donostia, La Zurriola ofrece una ola bastante más rápida, vertical y potente que Zarautz con el mismo tamaño de marejada. El espigón de Sagüés en el extremo este y la barra central concentran picos huecos ideales para shortboards y maniobras rápidas, aunque en marea alta la orillera puede ser exigente.",
+        "Al ser una playa urbana con gran densidad de surfistas locales y escuelas, conviene respetar escrupulosamente las prioridades y entrar por los canales adecuados. Si quieres leer bien los partes antes de cruzar la ciudad, repasa nuestra guía sobre <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a> para distinguir cuándo entra mar de fondo limpio con periodo largo."
+      ]
+    },
+    {
+      "id": "mundaka-la-barra-de-izquierda",
+      "heading": "Mundaka: cuándo funciona de verdad y por qué exige respeto",
+      "level": 2,
+      "paragraphs": [
+        "Mundaka no funciona todos los días ni es una playa para probar suerte sin nivel. Su famosa izquierda nace sobre un banco de arena modelado por el flujo de la ría de Urdaibai y necesita tres ingredientes precisos: marejada sólida del noroeste (generalmente a partir de 2 metros en boya exterior), periodo largo (13 segundos o más), viento sur/suroeste y ventana de marea baja.",
+        "Cuando se alinean esos factores, forma secciones tubulares largas y rápidas sobre aguas poco profundas con una corriente muy intensa que te empuja hacia mar abierto por la ría. Antes de remar allí, domina cómo gestionar una corriente fuerte repasando <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a> y asegúrate de no estorbar en la línea de bajada."
+      ],
+      "callout": {
+        "label": "Realidad de la Barra de Mundaka",
+        "text": "Después de temporales muy fuertes o dragados en la ría, el banco de arena de Mundaka puede desplazarse temporalmente. Antes de hacer un viaje exclusivo para surfearla, confirma con reportes locales que la barra está formada ese otoño/invierno."
+      }
+    },
+    {
+      "id": "equipo-y-neoprenos-por-estacion",
+      "heading": "Qué neopreno, tabla y accesorios llevar al País Vasco",
+      "level": 2,
+      "paragraphs": [
+        "El clima cantábrico exige versatilidad. De junio a septiembre el agua sube a 19–21 °C y basta con un traje 3/2 mm (e incluso licra y bañador en olas de agosto cálidas). En octubre y noviembre baja hacia los 15–16 °C, y entre diciembre y abril se mueve entre 11 °C y 13 °C, donde un buen 4/3 mm sellado o un 5/4 mm con escarpines de 3–5 mm es obligatorio.",
+        "Para los baños invernales, proteger los oídos con unos <a href=\"/tapones-oidos-surf-surfears/\">tapones de surf SurfEars</a> y llevar un control exacto de pleamares y bajamares con alguno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> marca la diferencia entre surfear cómodo o pasar frío esperando fuera de hora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Planificación rápida de equipo para un surf trip vasco",
+    "paragraphs": [
+      "Si viajas en otoño o primavera, mete en la funda una tabla diaria polivalente (fish o all-round con algo de volumen) para Zarautz y días medianos en Zurriola, y un step-up estrecho si tienes nivel y previsión de mar grande para Mundaka o Meñakoz.",
+      "No olvides un poncho cambiador grueso y un chubasquero para el parking: la lluvia fina (xirimiri) y el viento en la costa vasca enfrían rápido al salir del agua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor época para surfear en Zarautz y Mundaka?",
+      "answer": "Para aprender en Zarautz, de mayo a octubre hay agua más templada y olas manejables. Para olas de calidad y potencia en Zurriola y para que funcione la barra de Mundaka, la mejor temporada va de septiembre a marzo."
+    },
+    {
+      "question": "¿Qué grosor de neopreno necesito en el País Vasco en invierno?",
+      "answer": "Un traje 4/3 mm de gama media-alta con costuras GBS y forro térmico interior acompañado de escarpines de 3 o 5 mm. Si eres friolero o surfeas en enero-febrero con viento norte, un 5/4 mm con capucha integrada te dará mayor confort."
+    },
+    {
+      "question": "¿Se puede ir en transporte público entre Zarautz, San Sebastián y Mundaka?",
+      "answer": "Sí. Euskotren conecta de forma frecuente San Sebastián (Amara) con Zarautz en unos 30 minutos, y la línea ferroviaria de Urdaibai desde Bilbao llega directamente al centro de Mundaka a pocos metros de la atalaya sobre la ola."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

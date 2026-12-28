@@ -1,0 +1,205 @@
+{
+  "id": 82,
+  "slug": "tipos-costuras-neopreno-flatlock-gbs-sellado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-neopreno-termicos",
+  "title": "Tipos de Costuras en Neoprenos: Flatlock, GBS y Sellado Líquido",
+  "metaDescription": "Qué significa realmente cada sigla en la etiqueta del traje y por qué las costuras pegadas y cosidas marcan la diferencia en agua fría.",
+  "primaryKeyword": "tipos costuras neopreno gbs flatlock",
+  "secondaryKeywords": [
+    "tipos costuras neopreno gbs flatlock amazon",
+    "tipos costuras neopreno gbs flatlock espana",
+    "tipos costuras neopreno gbs flatlock latinoamerica",
+    "guia practica tipos costuras neopreno gbs flatlock"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"tipos costuras neopreno gbs flatlock\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Construcción Térmica de Neoprenos",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Flatlock (+18 °C) · GBS (12–18 °C) · GBS + Sellado (bajo 14 °C)",
+    "systemOrMaterial": "Flatlock vs Glued & Blindstitched (GBS) vs Liquid Seam"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las costuras determinan cuánta agua fría entra en tu traje de surf: las costuras Flatlock (cosido plano que perfora el neopreno) dejan pasar agua y solo sirven para verano o aguas por encima de 18 °C; las GBS (Glued & Blindstitched, pegadas y cosidas sin atravesar) son el estándar estanco para 3/2 mm y 4/3 mm; y las GBS con cinta interna o sellado líquido externo (Liquid Seam) ofrecen máxima estanqueidad en inviernos fríos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los cuatro tipos de costuras en trajes de surf",
+    "headers": [
+      "Tipo de costura",
+      "Cómo se fabrica",
+      "Estanqueidad al agua",
+      "Temp. de agua ideal"
+    ],
+    "rows": [
+      [
+        "Flatlock (Costura plana)",
+        "Los paneles se superponen y la aguja atraviesa de lado a lado",
+        "Baja (entra agua por los microagujeros)",
+        "> 18 °C (verano, shorty o lycras)"
+      ],
+      [
+        "GBS (Glued & Blindstitched)",
+        "Bordes pegados a tope y cosido ciego que no perfora la cara externa",
+        "Alta (mínima filtración con el uso)",
+        "12 °C – 18 °C (3/2 mm y 4/3 mm)"
+      ],
+      [
+        "GBS + Cinta Interna (Taped)",
+        "Costura GBS reforzada por dentro con cinta elástica termosellada",
+        "Muy alta (bloquea microfugas y rozaduras)",
+        "10 °C – 15 °C (4/3 mm de invierno)"
+      ],
+      [
+        "GBS + Sellado Líquido (Liquid Seam)",
+        "Cinta interna + cordón de goma líquida exterior sobre la junta",
+        "Máxima (prácticamente hermética)",
+        "Por debajo de 12 °C (4/3 mm y 5/4 mm frío extremo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Reactor-2 3/2 mm Back Zip (Costura Flatlock)",
+      "badge": "Ejemplo Flatlock Verano",
+      "bestFor": "Baños de verano y aguas templadas por encima de 18 °C con presupuesto contenido",
+      "category": "Neopreno Flatlock 3/2 mm",
+      "priceRange": "135–175 € / $",
+      "keySpecs": [
+        "Costuras Flatlock transpirables y resistentes a tirones",
+        "Neopreno UltraFlex de 3/2 mm cómodo y ligero",
+        "Paneles de goma lisa cortaviento en pecho y espalda",
+        "Cremallera trasera de fácil colocación"
+      ],
+      "pros": [
+        "Muy resistente a uñas y maltrato en escuelas o principiantes",
+        "Precio económico para uso estacional de junio a septiembre",
+        "Fácil de poner y quitar gracias al Back Zip"
+      ],
+      "cons": [
+        "No sirve para invierno: el agua fría entra por las costuras en cada pato",
+        "Menor retención térmica que un 3/2 mm GBS de gama media"
+      ],
+      "analysis": "El O'Neill Reactor-2 3/2 mm ilustra perfectamente dónde brilla una costura Flatlock: en verano y primavera suave, cuando quieres un traje económico, robusto y que evacúe el exceso de calor sin gastar más de 170 euros. Pero si intentas usarlo en noviembre en el norte de España, notarás el agua fría entrando por cada costura.",
+      "queryES": "ONeill Reactor 2 3 2 neopreno",
+      "queryUS": "ONeill Reactor-2 3/2mm wetsuit"
+    },
+    {
+      "name": "Rip Curl Dawn Patrol 4/3 mm Chest Zip (GBS + Cinta E5)",
+      "badge": "Ejemplo GBS Sellado",
+      "bestFor": "Otoño, invierno y primavera en aguas de 11 a 17 °C sin filtraciones",
+      "category": "Neopreno GBS Sellado 4/3 mm",
+      "priceRange": "220–270 € / $",
+      "keySpecs": [
+        "Costuras GBS pegadas y cosidas ciegas en todo el traje",
+        "Cinta interna E5 Tape en zonas críticas de tensión",
+        "Cremallera frontal Chest Zip para minimizar entrada por cuello",
+        "Forro térmico Flash Lining en pecho y espalda"
+      ],
+      "pros": [
+        "Bloquea la entrada de agua fría por rodillas, axilas y entrepierna",
+        "La cinta interna evita rozaduras del hilo sobre la piel húmeda",
+        "Excelente relación calidez-precio para 9 meses al año"
+      ],
+      "cons": [
+        "Requiere aclarado cuidadoso sin agua caliente para no despegar las colas",
+        "Precio superior a trajes básicos con costuras Flatlock"
+      ],
+      "analysis": "El <a href=\"/rip-curl-dawn-patrol-4-3/\">Rip Curl Dawn Patrol 4/3</a> demuestra por qué un traje GBS con cinta interna marca un abismo frente a un Flatlock: aunque ambos tuvieran el mismo grosor de espuma, el sistema GBS sellado mantiene tu calor corporal intacto durante dos horas de baño en invierno.",
+      "queryES": "Rip Curl Dawn Patrol 4 3 Chest Zip",
+      "queryUS": "Rip Curl Dawn Patrol 4/3 Chest Zip"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-mas-que-el-grosor",
+      "heading": "Por qué las costuras importan casi tanto como los milímetros del traje",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes eligen su neopreno mirando únicamente los números '4/3 mm' o '3/2 mm' en la etiqueta, y luego se sorprenden al pasar frío con un traje grueso barato. La explicación está en la unión de los paneles: un traje de surf se construye uniendo entre 15 y 25 piezas de espuma de neopreno. Si esas juntas dejan pasar chorros de agua cada vez que haces el pato, el grosor de la espuma sirve de poco.",
+        "Entender las cuatro siglas habituales que aparecen en las fichas de producto (Flatlock, GBS, Taped y Liquid Seam) te evita comprar un traje de verano disfrazado de invierno."
+      ]
+    },
+    {
+      "id": "costura-flatlock-verano",
+      "heading": "Costura Flatlock: qué es y por qué solo sirve para verano",
+      "level": 2,
+      "paragraphs": [
+        "La costura Flatlock (costura plana) superpone ligeramente los bordes de dos paneles de neopreno y los cose con una máquina de cuatro hilos que atraviesa completamente la goma de lado a lado. Visualmente se reconoce al instante porque ves un cordón ancho y plano de hilo tanto por fuera como por dentro del traje.",
+        "Es una unión muy resistente al estiramiento y muy barata de fabricar, pero al perforar el neopreno deja miles de microagujeros por los que el agua entra y sale libremente. En aguas de 19 a 24 °C eso incluso se agradece porque evita pasar calor; en aguas de menos de 17 °C te deja helado en veinte minutos."
+      ]
+    },
+    {
+      "id": "gbs-glued-and-blindstitched",
+      "heading": "Costura GBS (Glued & Blindstitched): el estándar real de surf",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas GBS significan 'pegado y cosido ciego' (Glued & Blindstitched). Primero, el fabricante aplica pegamento de neopreno en los bordes de los paneles y los une a tope (sin superponerlos). Después, una aguja curva especial cose solo la mitad superior del grosor del neopreno sin llegar a perforar la cara exterior.",
+        "El resultado es una junta prácticamente estanca donde el agua no tiene un túnel directo para entrar. Prácticamente todos los trajes serios de 3/2 mm de gama media y los 4/3 mm de invierno —como el <a href=\"/oneill-hyperfreak-chest-zip/\">O'Neill Hyperfreak</a> o el Dawn Patrol— parten de construcción GBS."
+      ],
+      "callout": {
+        "label": "Cómo comprobar si es GBS",
+        "text": "Si ves puntadas de hilo solo por un lado del neopreno (o un borde liso pegado sin hilo visible por fuera) y el interior lleva cinta termosellada, estás ante una costura GBS real."
+      }
+    },
+    {
+      "id": "cinta-interna-y-sellado-liquido",
+      "heading": "Cinta interna (Taped) y sellado líquido externo (Liquid Seam)",
+      "level": 2,
+      "paragraphs": [
+        "Con cientos de horas de remada y estiramientos en axilas y rodillas, una costura GBS sin refuerzo acaba abriendo microfisuras en el pegamento. Para evitarlo, las marcas añaden una cinta de neopreno muy fina y elástica termosellada por el interior (Internal Taping), bien en puntos críticos de tensión o en el 100 % de las costuras.",
+        "El escalón superior para aguas heladas (por debajo de 12 °C) es el sellado líquido exterior (Liquid Seam o Power Seam): se aplica una banda fina de goma líquida vulcanizada sobre toda la costura externa. Esto bloquea al 100 % cualquier filtración de agua y viento, aunque resta un ligero porcentaje de elasticidad frente a un traje solo con cinta interna ultraligera."
+      ]
+    },
+    {
+      "id": "elegir-segun-tu-playa",
+      "heading": "Qué combinación elegir según tu playa y presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Para elegir con criterio, cruza el tipo de costura con la temperatura de tu costa y tu presupuesto. En nuestra guía de <a href=\"/mejores-trajes-neopreno-surf/\">mejores trajes de neopreno</a> verás cómo cada gama combina estos acabados.",
+        "Si surfeas en aguas frías de enero a marzo, acompaña siempre un traje GBS sellado con unos buenos <a href=\"/mejores-escarpines-neopreno-surf/\">escarpines de neopreno</a> que también incluyan costuras GBS selladas, ya que unos botines Flatlock dejan los pies helados al primer minuto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla rápida antes de añadir un neopreno al carrito",
+    "paragraphs": [
+      "Nunca compres un 4/3 mm o un 5/4 mm que lleve costuras Flatlock: sería tirar el dinero porque el agua fría entrará igualmente por las juntas.",
+      "Exige siempre GBS como mínimo para cualquier traje que vayas a usar por debajo de 17 °C, y busca GBS + cinta interna si surfeas en invierno en el norte de España, Chile, Perú o Argentina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un traje 3/2 mm con costuras GBS abriga más que un 4/3 mm Flatlock?",
+      "answer": "En la práctica sí suele resultar más cálido en sesiones de más de media hora, porque el 3/2 mm GBS impide el intercambio constante de agua fría en el torso, mientras que el Flatlock renueva el agua helada en cada ola."
+    },
+    {
+      "question": "¿Se despega la cinta interna o el sellado líquido con el tiempo?",
+      "answer": "Con los años y el uso intenso puede despegarse alguna esquina en zonas de mucha flexión como las axilas o detrás de las rodillas, especialmente si se aclara con agua caliente o se seca al sol. Si ocurre pronto, se repara fácilmente con cola de neopreno (Black Witch / Aquasure)."
+    },
+    {
+      "question": "¿Qué es mejor: sellado líquido por fuera o cinta elástica por dentro?",
+      "answer": "La cinta interna ofrece mayor elasticidad en la remada y protege la piel del roce, mientras que el sellado líquido externo aporta la máxima impermeabilidad y durabilidad frente al viento frío. Los trajes tope de gama de invierno suelen combinar ambos."
+    },
+    {
+      "question": "¿Por qué algunos trajes dicen 'GBS en zonas críticas' o '100 % GBS'?",
+      "answer": "Los modelos muy económicos a veces combinan GBS en el pecho/espalda y Flatlock en brazos o piernas para abaratar costes. Para invierno busca siempre '100 % GBS' (o 'Full GBS')."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-escarpines-neopreno-surf",
+    "mejores-trajes-neopreno-surf",
+    "oneill-hyperfreak-chest-zip",
+    "rip-curl-dawn-patrol-4-3"
+  ]
+}

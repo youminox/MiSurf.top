@@ -1,0 +1,174 @@
+{
+  "id": 50,
+  "slug": "como-leer-windguru-partes-olas-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Cómo Leer Windguru y Partes de Olas Paso a Paso para Surf",
+  "metaDescription": "Interpreta altura del swell, periodo en segundos, dirección de mar de fondo y viento offshore/onshore para elegir la playa perfecta.",
+  "primaryKeyword": "como leer windguru surf",
+  "secondaryKeywords": [
+    "como leer windguru surf amazon",
+    "como leer windguru surf espana",
+    "como leer windguru surf latinoamerica",
+    "guia practica como leer windguru surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como leer windguru surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Previsión y Lectura del Mar",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Swells de 0,5 m a 4 m | Periodos de 6 s a 18 s",
+    "systemOrMaterial": "Modelos GFS / ECMWF / Wavewatch III"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para leer Windguru y acertar un parte de olas, fíjate en cuatro filas clave: la altura del mar de fondo (Wave height en metros), el periodo en segundos (Wave period —por encima de 11 s trae olas limpias y con fuerza—), la dirección del swell (flecha apuntando hacia tu playa) y la velocidad más dirección del viento (viento flojo o terral/offshore soplando de tierra hacia el mar).",
+  "comparisonTable": {
+    "caption": "Interpretación práctica del periodo de ola (Wave Period) en segundos para surfistas",
+    "headers": [
+      "Periodo (segundos)",
+      "Tipo de mar de fondo",
+      "Calidad y energía de la ola",
+      "Comportamiento en la playa"
+    ],
+    "rows": [
+      [
+        "5 – 7 segundos",
+        "Mar de viento local (windswell)",
+        "Olas desordenadas, juntas y sin fuerza",
+        "Rompe muy cerca de la orilla, difícil remontar"
+      ],
+      [
+        "8 – 10 segundos",
+        "Swell medio de corto recorrido",
+        "Olas divertidas y manejables",
+        "Ideal para iniciación, softboards y baños relajados"
+      ],
+      [
+        "11 – 14 segundos",
+        "Mar de fondo limpio (groundswell)",
+        "Olas ordenadas, con buena pared y empuje",
+        "Tamaño real en la orilla igual o superior al parte"
+      ],
+      [
+        "15 – 18+ segundos",
+        "Groundswell oceánico lejano",
+        "Mucha energía submarina y series largas",
+        "Las olas pueden doblar la altura marcada en boya"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rip Curl Search GPS 2 Surf Watch",
+      "badge": "Control de Mareas y Swell en Muñeca",
+      "bestFor": "Surfistas que quieren consultar la marea exacta de su playa, viento y registrar sus olas sin sacar el móvil en el parking",
+      "category": "Reloj de Mareas y Surf",
+      "priceRange": "260–310 € / $",
+      "keySpecs": [
+        "Tablas de mareas preprogramadas de más de 1,400 playas mundiales",
+        "Información en tiempo real de altura de swell, periodo y dirección de viento",
+        "GPS integrado para medir velocidad máxima y distancia de cada ola",
+        "Resistencia al agua de 100 m (10 ATM) con carcasa ultraligera"
+      ],
+      "pros": [
+        "Te muestra el punto exacto de marea (subiendo o bajando) antes de cambiarte",
+        "Registro automático de número de olas y velocidad en cada sesión",
+        "Muy cómodo bajo la manga del neopreno"
+      ],
+      "cons": [
+        "Precio elevado frente a relojes digitales de mareas básicos",
+        "La batería en modo GPS continuo requiere recarga cada pocas sesiones"
+      ],
+      "analysis": "Interpretar Windguru en casa es solo la mitad del trabajo; la otra mitad ocurre en la orilla observando cómo interactúa ese swell con la marea local. El Rip Curl Search GPS 2 te permite ver al instante en qué hora de la marea estás entrando y cruzar esos datos con tu registro de baños anteriores en el mismo spot. Si buscas opciones más económicas solo con tablas de mareas, revisa nuestra guía de <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a>.",
+      "queryES": "Rip Curl Search GPS 2 reloj surf",
+      "queryUS": "Rip Curl Search GPS 2 surf watch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "altura-del-mar-de-fondo-vs-tamano-real",
+      "heading": "Altura del mar de fondo (Wave Height): por qué 1 metro no siempre es igual",
+      "level": 2,
+      "paragraphs": [
+        "En Windguru, la fila de altura de ola (Wave height en metros) refleja la altura media de las olas más altas en aguas profundas frente a la costa, no la altura exacta a la que romperá la ola en tu banco de arena. Aquí es donde muchos principiantes se confunden: un parte de «1,2 m» puede producir olas por la cintura un día y paredes por encima de la cabeza al día siguiente.",
+        "La razón es que la energía de una ola depende tanto de su altura como de su periodo y de la orientación de la playa. Un metro con 7 segundos de periodo apenas tiene fuerza y rompe débil; en cambio, un metro con 15 segundos trae muchísima masa de agua profunda que se levanta de golpe al tocar los bajos de arena o roca."
+      ]
+    },
+    {
+      "id": "el-periodo-en-segundos-el-dato-mas-valioso",
+      "heading": "El periodo en segundos: el secreto mejor guardado del parte",
+      "level": 2,
+      "paragraphs": [
+        "El periodo (Wave period) mide cuántos segundos pasan entre la cresta de una ola y la siguiente. Es el mejor indicador para saber si las olas serán desordenadas o limpias. Periodos cortos (de 5 a 8 segundos) indican mar generado por viento cercano: olas muy seguidas, revueltas y difíciles de remontar.",
+        "A partir de 11 o 12 segundos hablamos de mar de fondo real (groundswell), generado por borrascas lejanas en el océano. Estas olas viajan ordenadas en series de 4 a 7 olas con pausas de calma entre ellas, abren paredes limpias para maniobrar y conservan mucha más potencia."
+      ],
+      "callout": {
+        "label": "Fórmula Mental Rápida",
+        "text": "Multiplica mentalmente la altura por el periodo (en una escala relativa): 1,2 m × 14 s siempre tendrá mucha más fuerza y tamaño real en el pico que 1,8 m × 7 s."
+      }
+    },
+    {
+      "id": "direccion-del-swell-y-orientacion-de-la-playa",
+      "heading": "Dirección del swell (Wave Direction) y cómo afecta a cada costa",
+      "level": 2,
+      "paragraphs": [
+        "La flecha de dirección de ola en Windguru señala hacia dónde se dirige el mar de fondo, no de dónde viene (aunque si pasas el ratón verás los grados exactos: por ejemplo, NW / 315°). Para saber si un swell entra en tu playa, dibuja una línea perpendicular desde la arena hacia el mar.",
+        "Si tu playa mira hacia el Norte-Noroeste y entra un swell puro del Oeste (270°), un cabo o espigón cercano puede bloquear parte de esa energía, dejando la playa mucho más pequeña y ordenada que las playas abiertas de la zona —el refugio perfecto cuando el mar está demasiado grande."
+      ]
+    },
+    {
+      "id": "viento-offshore-onshore-y-rachas",
+      "heading": "Viento Offshore, Onshore y Cross-shore: qué flecha buscar",
+      "level": 2,
+      "paragraphs": [
+        "El viento es el factor que decide si un baño será épico o frustrante. Busca siempre viento flojo (por debajo de 8–10 nudos, colores azul claro o blanco en Windguru) o viento offshore (terral), que sopla desde la tierra hacia el mar.",
+        "El viento offshore frena ligeramente la cresta de la ola al levantarse, aguanta el labio abierto más tiempo y limpia la superficie de la pared dejándola cristalina (glassy). Por el contrario, el viento onshore (de mar hacia tierra) empuja las crestas haciéndolas caer antes de tiempo, desordena el pico y genera corrientes laterales."
+      ],
+      "bullets": [
+        "Offshore (de tierra a mar): olas ordenadas, limpias y más huecas.",
+        "Onshore (de mar a tierra): olas picadas, espumosas y menos definidas.",
+        "Cross-shore (lateral paralelo a la costa): crea deriva y corriente hacia un extremo de la playa."
+      ]
+    },
+    {
+      "id": "mareas-y-seguridad-en-el-agua",
+      "heading": "No olvides la marea, las corrientes y la etiqueta antes de entrar",
+      "level": 2,
+      "paragraphs": [
+        "Windguru te da el estado del swell y del viento, pero cada playa funciona solo en un rango concreto de marea (marea baja, media subiendo o pleamar). Cruza siempre el parte con la tabla de mareas local y verifica si el periodo alto activará corrientes fuertes en el canal; si es así, repasa nuestra guía sobre <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo identificar y salir de una corriente de resaca</a>.",
+        "Y una vez que hayas elegido el pico perfecto gracias al parte, recuerda respetar las <a href=\"/reglas-prioridad-etiqueta-surf-pico/\">reglas de prioridad y etiqueta en el surf</a> para disfrutar de la sesión con seguridad. Si surfeas en aguas frías con viento terral fuerte, protege también tus oídos con tapones específicos como los <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué modelo de Windguru es más fiable para prever olas: GFS, ECMWF o ICON?",
+      "answer": "Para previsión de viento a 2–3 días vista en Europa y costas atlánticas, los modelos de alta resolución como ICON-EU, AROME o WRF suelen ser mucho más precisos que el GFS general de 13 km, especialmente en zonas con cabos o montañas costeras."
+    },
+    {
+      "question": "¿Qué significan las estrellas en Windguru?",
+      "answer": "Las estrellas de Windguru están pensadas originalmente para windsurf y kitesurf: miden la fuerza del viento en nudos (a más viento, más estrellas). Para surf, muchas estrellas suelen significar demasiado viento y mar revuelto, salvo que sea viento offshore moderado."
+    },
+    {
+      "question": "¿Por qué a veces marca 1,5 m en Windguru y al llegar a la playa está plato?",
+      "answer": "Suele ocurrir por dos motivos: o bien la dirección del swell queda bloqueada por un cabo o isla cercana que hace sombra a esa playa concreta, o el parte mezcla un swell principal lejano que aún no ha llegado con una estimación de modelo que falla en altura local."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-salir-corriente-resaca-rip-current-surf",
+    "reglas-prioridad-etiqueta-surf-pico"
+  ]
+}

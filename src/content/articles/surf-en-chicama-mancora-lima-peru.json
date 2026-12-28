@@ -1,0 +1,203 @@
+{
+  "id": 282,
+  "slug": "surf-en-chicama-mancora-lima-peru",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Perú: Chicama, Costa Verde de Lima y Norte (Máncora/Lobitos)",
+  "metaDescription": "Cómo surfear la izquierda más larga del mundo en Chicama, elegir neopreno para la corriente de Humboldt y spots en Lima y Piura.",
+  "primaryKeyword": "surf en chicama mancora lima peru",
+  "secondaryKeywords": [
+    "surf en chicama mancora lima peru amazon",
+    "surf en chicama mancora lima peru espana",
+    "surf en chicama mancora lima peru latinoamerica",
+    "guia practica surf en chicama mancora lima peru"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en chicama mancora lima peru\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Rip Curl Dawn Patrol 4/3 Chest Zip",
+    "SurfEars 3.0 Tapones Oído Surf"
+  ],
+  "surfSpecBadge": {
+    "category": "Destino de Surf",
+    "skillLevel": "Todos los niveles según spot",
+    "waveOrTempRange": "Agua de 15 °C (Lima/Chicama) a 24 °C (Máncora)",
+    "systemOrMaterial": "Neopreno 3/2 o 4/3 + Protección solar y oídos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Perú ofrece olas consistentes todo el año gracias a las marejadas del Pacífico Sur, con dos zonas térmicas muy distintas: en Lima y Puerto Chicama la corriente fría de Humboldt exige traje 3/2 mm en verano y 4/3 mm en invierno (15–19 °C), mientras que en el norte de Piura (Máncora y Lobitos) el agua sube a 20–24 °C y permite surfear en lycra, shorty o 2/2 mm según el viento.",
+  "comparisonTable": {
+    "caption": "Guía rápida de spots, temperatura del agua y neopreno recomendado en Perú",
+    "headers": [
+      "Zona / Spot",
+      "Tipo de Ola y Fondo",
+      "Temperatura del Agua",
+      "Neopreno Recomendado",
+      "Nivel Ideal"
+    ],
+    "rows": [
+      [
+        "Puerto Chicama (La Libertad)",
+        "Point break de izquierda ultra larga (arena/piedra)",
+        "16–19 °C",
+        "3/2 mm verano / 4/3 mm invierno",
+        "Intermedio y Avanzado (recorridos largos)"
+      ],
+      [
+        "Costa Verde de Lima (Makaha / Waikiki)",
+        "Beachbreak y point de canto rodado",
+        "15–19 °C",
+        "3/2 mm verano / 4/3 mm + escarpines invierno",
+        "Principiante a Intermedio"
+      ],
+      [
+        "Lobitos (Piura)",
+        "Points de izquierda rápidos y tuberos",
+        "19–22 °C",
+        "Shorty 2/2 mm o 3/2 mm fino",
+        "Intermedio y Avanzado"
+      ],
+      [
+        "Máncora (Piura)",
+        "Izquierda suave sobre arena y roca plana",
+        "21–24 °C",
+        "Bañador + lycra o top 1,5 mm",
+        "Principiante e Intermedio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rip Curl Dawn Patrol 4/3 mm Chest Zip",
+      "badge": "Esencial en Lima y Chicama",
+      "bestFor": "Sesiones largas en la corriente de Humboldt de mayo a noviembre",
+      "priceRange": "210–265 €/$",
+      "keySpecs": [
+        "Neopreno E5 elástico para remadas largas",
+        "Paneles internos Flash Lining en torso",
+        "Costuras selladas GBS",
+        "Cierre frontal estanco"
+      ],
+      "pros": [
+        "Aguanta el viento frío de la tarde en Chicama sin calar",
+        "Elasticidad cómoda para remar contra la corriente del point",
+        "Muy polivalente para todo el litoral central peruano"
+      ],
+      "cons": [
+        "Demasiado abrigado para Máncora en verano",
+        "Requiere endulzado cuidadoso tras bañarse en zonas con arena fina"
+      ],
+      "analysis": "Quien viaja a Perú pensando en clima tropical suele sorprenderse al entrar al agua en Lima o Chicama: la corriente de Humboldt mantiene el mar fresco incluso bajo el sol. Un 4/3 mm sellado como el Rip Curl Dawn Patrol marca la diferencia entre salir temblando a los cuarenta minutos o aguantar tres horas enlazando olas de un kilómetro.",
+      "queryES": "rip curl dawn patrol 4 3 chest zip",
+      "queryUS": "rip curl dawn patrol 4 3 chest zip wetsuit"
+    },
+    {
+      "name": "SurfEars 3.0 Tapones de Oído para Surf",
+      "badge": "Salud en Agua Fría y Viento",
+      "bestFor": "Prevenir el oído de surfista en Chicama y Lima",
+      "priceRange": "48–58 €/$",
+      "keySpecs": [
+        "Malla acústica que deja oír en el pico",
+        "Bloqueo total de agua fría y viento",
+        "Cordón de seguridad desmontable",
+        "Varios tamaños de almohadilla incluidos"
+      ],
+      "pros": [
+        "Evitan exostosis tras semanas surfeando con viento sur",
+        "No aíslan del entorno ni del ruido de las series",
+        "Ajuste muy seguro en caídas"
+      ],
+      "cons": [
+        "Precio superior a tapones de silicona básicos",
+        "Exigen limpieza con agua dulce tras cada baño"
+      ],
+      "analysis": "En Chicama y la Costa Verde el viento frío constante combinado con agua a 16 °C dispara la incidencia de oído de surfista. Los SurfEars 3.0 protegen el canal auditivo sin perder capacidad de escucha en el pico.",
+      "queryES": "tapones surfears 3 0",
+      "queryUS": "surfears 3 0 earplugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chicama-la-izquierda-mas-larga",
+      "heading": "Puerto Chicama: Cómo Surfear la Izquierda Más Larga del Mundo",
+      "level": 2,
+      "paragraphs": [
+        "Ubicada al norte de Trujillo, Puerto Chicama es una maquinaria de izquierdas ordenadas que pueden enlazar hasta dos kilómetros de recorrido en un buen swell del sur-suroeste. La ola se divide en varias secciones —El Cape, La Punta, El Hombre y el Muelle— que conectan entre sí cuando el periodo supera los 14 segundos.",
+        "El mayor reto físico de Chicama no es el tamaño de la ola sino la corriente lateral constante que te arrastra hacia el muelle. Para aprovechar el viaje sin agotar los hombros remontando por la arena, muchos surfistas utilizan el servicio local de botes zodiac (panga) que te devuelven directamente al point tras cada ola larga."
+      ],
+      "bullets": [
+        "Mejor época: de abril a octubre entran los swells más largos del Pacífico Sur.",
+        "Tabla ideal: shortboard con algo de volumen extra o mid-length para pasar secciones planas.",
+        "Marea: funciona mejor en marea media subiendo o bajando según el banco de arena."
+      ]
+    },
+    {
+      "id": "costa-verde-lima-y-sur-chico",
+      "heading": "Costa Verde de Lima y Escapadas al Sur Chico",
+      "level": 2,
+      "paragraphs": [
+        "Lima es una de las pocas capitales del mundo donde puedes surfear antes de trabajar. La Costa Verde reúne spots accesibles como Makaha y Waikiki —ideales para iniciación, longboard y progresión sobre fondos de canto rodado— junto a olas más exigentes como La Pampilla o Punta Roquitas.",
+        "Al salir de la ciudad hacia el sur (Punta Hermosa) aparecen rompientes de clase mundial como Señoritas, Caballeros y Pico Alto. Para planificar tus sesiones según el periodo de ola y el viento local, conviene dominar las herramientas descritas en nuestra guía sobre <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a> y llevar control de mareas con alguno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a>."
+      ]
+    },
+    {
+      "id": "norte-de-peru-lobitos-y-mancora",
+      "heading": "Norte de Perú: Lobitos, Cabo Blanco y Máncora",
+      "level": 2,
+      "paragraphs": [
+        "Al volar hacia Piura o Talara el paisaje desértico se mantiene, pero la temperatura del agua sube varios grados gracias a la confluencia de corrientes cálidas. Lobitos ofrece izquierdas largas, huecas y con bastante viento offshore por la tarde, siendo un imán para surfistas intermedios y avanzados que buscan tubos.",
+        "Unos kilómetros más al norte, Máncora presenta una izquierda mucho más noble y predecible sobre fondo mixto, perfecta para mejorar el backside o disfrutar en familia sin pasar frío. Eso sí, presta atención a las corrientes de retorno en marea vaciante repasando <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>."
+      ],
+      "callout": {
+        "label": "Equipo de Salud",
+        "text": "Aunque el cielo limeño esté nublado (la clásica garúa) o el agua esté fresca, la radiación UV en Perú es muy alta por su latitud; usa protector solar resistente al agua y cuida tus oídos con <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a>."
+      }
+    },
+    {
+      "id": "quiver-y-logistica-viaje-peru",
+      "heading": "Qué Tablas y Neopreno Meter en el Boardbag",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a recorrer la ruta clásica Lima–Chicama–Lobitos, un quiver de dos tablas cubre el 95 % de los baños: tu shortboard o fish diario con un par de litros extra para las secciones de Chicama, y un step-up de 6'2\" a 6'6\" si piensas entrar en Lobitos o Punta Hermosa en días grandes.",
+        "En cuanto a neopreno, un 3/2 mm elástico es suficiente entre diciembre y abril en todo el país, mientras que de mayo a noviembre un 4/3 mm es casi obligatorio para disfrutar Lima y Chicama sin tiritar tras la primera hora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de Equipamiento para Surfear en Perú",
+    "paragraphs": [
+      "Revisa la temperatura exacta de la semana de tu viaje: un fenómeno de El Niño puede subir el agua 3 °C en pocas semanas, mientras que La Niña enfría el litoral central por debajo de los 15 °C.",
+      "No olvides llevar un juego de escarpines finos de 2 o 3 mm si planeas surfear en playas de cantos rodados de la Costa Verde o zonas con erizos en marea baja, además de crema solar mineral y parafina para agua fría/fresca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor época para surfear Chicama y el norte de Perú?",
+      "answer": "Entre abril y octubre entran las marejadas más consistentes y largas del Pacífico Sur para Chicama y Lima. Para Lobitos y Máncora, tanto esa época como noviembre-marzo (cuando llegan swells del norte) ofrecen olas frecuentes."
+    },
+    {
+      "question": "¿Necesito neopreno en Máncora todo el año?",
+      "answer": "En verano (enero a abril) basta con bañador y lycra de protección solar. Entre julio y septiembre, si sopla viento fuerte por la tarde, un top de neopreno de 1,5 mm o un shorty 2/2 mm resulta muy cómodo."
+    },
+    {
+      "question": "¿Es Chicama apta para principiantes?",
+      "answer": "La ola es suave y noble, pero la corriente lateral es intensa y las distancias caminando por la playa son largas. Los principiantes pueden disfrutarla en la zona del muelle o contratando instructor y panga para no agotarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

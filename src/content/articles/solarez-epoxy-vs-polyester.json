@@ -1,0 +1,237 @@
+{
+  "id": 36,
+  "slug": "solarez-epoxy-vs-polyester",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "Solarez Epoxy vs Solarez Polyester: Cuál Elegir sin Fallar",
+  "metaDescription": "Diferencias químicas críticas entre ambos tubos reparadores, cómo identificar si tu tabla es EPS o PU y por qué el Epoxy es la compra más segura.",
+  "primaryKeyword": "solarez epoxy vs polyester",
+  "secondaryKeywords": [
+    "diferencia solarez epoxy y poliester",
+    "que solarez comprar tabla surf",
+    "como saber si mi tabla es epoxi o poliester",
+    "solarez uv cure epoxy vs polyester"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"solarez epoxy vs polyester\" explicando compatibilidad química PU vs EPS, tiempos de curado y qué tubo comprar.",
+  "amazonBrandsModels": [
+    "Solarez UV Cure Epoxy",
+    "Solarez UV Cure Polyester"
+  ],
+  "surfSpecBadge": {
+    "category": "Comparativa Resinas Reparación UV",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Reparaciones rápidas en 3 minutos al sol",
+    "systemOrMaterial": "Resina Epoxi UV (universal) vs Poliéster UV (solo PU)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1523,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia crítica entre Solarez Epoxy y Solarez Polyester es su compatibilidad con el núcleo de tu tabla: el Solarez Polyester (tubo azul/amarillo clásico) contiene estireno y derrite literalmente el foam EPS de las tablas de epoxi, mientras que el Solarez Epoxy (tubo rojo/negro) es seguro tanto en tablas de epoxi (EPS) como en tablas tradicionales de poliuretano (PU). Por seguridad, si tienes dudas o varias tablas, el Solarez Epoxy es siempre la compra más versátil y segura.",
+  "comparisonTable": {
+    "caption": "Comparativa química y práctica: Solarez UV Cure Epoxy frente a Solarez UV Cure Polyester",
+    "headers": [
+      "Característica",
+      "Solarez UV Cure Epoxy",
+      "Solarez UV Cure Polyester"
+    ],
+    "rows": [
+      [
+        "Compatible con tablas PU (Poliuretano)",
+        "Sí (100 % compatible y resistente)",
+        "Sí (su uso tradicional específico)"
+      ],
+      [
+        "Compatible con tablas EPS (Epoxi)",
+        "Sí (no daña el foam)",
+        "NO (derrite el núcleo de poliestireno)"
+      ],
+      [
+        "Tiempo de curado al sol",
+        "~3 minutos con luz UV directa",
+        "~3 minutos con luz UV directa"
+      ],
+      [
+        "Olor y toxicidad",
+        "Bajo olor, sin estireno agresivo",
+        "Olor químico fuerte a estireno"
+      ],
+      [
+        "Dureza y lijado final",
+        "Algo más duro al lijar, acabado muy tenaz",
+        "Lijado muy rápido y acabado cristalino"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Solarez UV Cure Epoxy",
+      "badge": "Compra Más Segura (Universal)",
+      "bestFor": "Cualquier surfista con tablas EPS/Epoxi, tablas de carbono o un quiver mixto de PU y Epoxi",
+      "priceRange": "15–22 € / $",
+      "keySpecs": [
+        "Resina epoxi UV reforzada con fibra de vidrio picada",
+        "Compatible 100 % con núcleos EPS (poliestireno expandido) y PU (poliuretano)",
+        "Cura en unos 3 minutos bajo luz solar directa o lámpara UV",
+        "Sin estireno ni olores químicos fuertes"
+      ],
+      "pros": [
+        "Cero riesgo de derretir tu tabla aunque no sepas de qué material está hecha",
+        "Reparación muy resistente a impactos y flexión",
+        "Ideal para llevar de viaje como tubo único en el coche o mochila"
+      ],
+      "cons": [
+        "Ligeramente más duro de lijar que el poliéster (conviene usar lija de grano 80-120 primero)",
+        "Puede quedar un tono ligeramente más ámbar que el poliéster puro"
+      ],
+      "analysis": "El Solarez UV Cure Epoxy (identificable habitualmente por su envase rojo y negro o etiqueta Epoxy) es el tubo que debería llevar todo surfista en su guantera. ¿El motivo? A diferencia de hace veinte años, hoy en día muchísimas tablas comerciales (Firewire, Torq, NSP, Lib Tech, Channel Islands Spine-Tek o tablas de surf de gama media) están fabricadas con núcleo de EPS y resina epoxi. Si aplicas un reparador de poliéster sobre una grieta profunda en una de esas tablas, el estireno disolverá el núcleo interior formando un cráter hueco en segundos. Con el Solarez Epoxy ese riesgo desaparece por completo: adhiere con enorme fuerza sobre epoxi y también sobre tablas tradicionales de poliuretano (PU). Si quieres ver paso a paso cómo aplicarlo y lijarlo, lee nuestra guía específica del <a href=\"/solarez-uv-cure-epoxy-repair/\">Solarez UV Cure Epoxy Ding Repair</a>.",
+      "queryES": "Solarez UV Cure Epoxy reparador",
+      "queryUS": "Solarez UV Cure Epoxy ding repair"
+    },
+    {
+      "name": "Solarez UV Cure Polyester",
+      "badge": "Solo para Tablas PU Clásicas",
+      "bestFor": "Surfistas con tablas artesanales tradicionales de poliuretano (PU) con stringer de madera que buscan lijado rápido",
+      "priceRange": "13–19 € / $",
+      "keySpecs": [
+        "Resina de poliéster UV con fibra de vidrio picada",
+        "Curado ultrarrápido al sol (3 minutos)",
+        "Acabado transparente fácil de lijar e igualar",
+        "Exclusivo para núcleos de poliuretano (PU)"
+      ],
+      "pros": [
+        "Se lija con mucha facilidad y queda muy transparente sobre tablas blancas",
+        "Precio ligeramente inferior al tubo Epoxy",
+        "Excelente unión química con laminados antiguos de poliéster"
+      ],
+      "cons": [
+        "PELIGRO: derrite instantáneamente el foam EPS de cualquier tabla de epoxi",
+        "Olor intenso a disolvente/estireno al abrir el tubo"
+      ],
+      "analysis": "El Solarez UV Cure Polyester es el tubo clásico que los surfistas llevan usando décadas en sus tablas blancas de poliuretano. Su gran ventaja frente al Epoxy está en la estética y el lijado: cuando se endurece al sol, se lija más rápido y deja un acabado ligeramente más cristalino sobre tablas PU blancas. Sin embargo, su uso exige estar 100 % seguro de que tu tabla es de poliuretano tradicional. Si tienes la más mínima duda, o si prestas el tubo a un amigo en el aparcamiento, el riesgo de estropear una tabla EPS hace que el Solarez Epoxy sea mucho más recomendable.",
+      "queryES": "Solarez UV Cure Polyester reparador",
+      "queryUS": "Solarez UV Cure Polyester ding repair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-poliester-derrite-el-epoxi",
+      "heading": "Por qué el Solarez Polyester derrite las tablas de epoxi (EPS)",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de esta incompatibilidad química está en el núcleo de espuma interior. Las tablas clásicas llevan un núcleo de espuma de poliuretano (PU), que es químicamente resistente a los disolventes. En cambio, las tablas modernas ligeras llevan espuma de poliestireno expandido (EPS, similar al corcho blanco de embalaje pero de alta densidad).",
+        "La resina de poliéster contiene estireno como disolvente reactivo. En cuanto el estireno toca el foam EPS a través de un golpe o fisura, disuelve las bolitas de poliestireno al instante, convirtiendo un toque pequeño en un agujero enorme difícil de reparar. La resina epoxi no contiene estireno, por lo que respeta ambos tipos de núcleo."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Epoxi pega sobre Epoxi y sobre Poliéster. Poliéster SOLO pega sobre Poliéster. Si no estás 100 % seguro del material de tu tabla, compra siempre Solarez Epoxy."
+      }
+    },
+    {
+      "id": "como-saber-si-tu-tabla-es-pu-o-eps",
+      "heading": "Cómo saber en 30 segundos si tu tabla es de Epoxi (EPS) o Poliéster (PU)",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista dos tablas blancas pintadas pueden parecer idénticas, pero hay pistas muy fiables para identificar su construcción antes de aplicar resina.",
+        "Revisa el logotipo del shaper o las siglas junto a las medidas en el bottom: si pone 'EPS', 'Epoxy', 'FST', 'LFT', 'Helium', 'Carbon' o 'Tuflite', es epoxi seguro. También fíjate en el alma (stringer) de madera central: la mayoría de tablas PU llevan una tira de madera visible de punta a cola, mientras que muchas tablas EPS prescinden del stringer o usan tiras de carbono."
+      ],
+      "table": {
+        "caption": "Guía rápida para identificar si tu tabla es PU (Poliéster) o EPS (Epoxi)",
+        "headers": [
+          "Pista visual / táctil",
+          "Tabla PU (Poliéster)",
+          "Tabla EPS (Epoxi)"
+        ],
+        "rows": [
+          [
+            "Peso en mano",
+            "Algo más pesada y sólida",
+            "Muy ligera y flotante"
+          ],
+          [
+            "Sonido al dar golpecitos con los nudillos",
+            "Sonido sordo y denso",
+            "Sonido más hueco o plástico"
+          ],
+          [
+            "Color del foam en el golpe",
+            "Espuma fina uniforme y densa",
+            "Se ven pequeñas bolitas fusionadas (como corcho)"
+          ],
+          [
+            "Marcas habituales",
+            "Tablas custom artesanales tradicionales",
+            "Torq, NSP, Firewire, Lib Tech, Softech rígidas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-de-curado-y-lijado",
+      "heading": "Diferencias prácticas al aplicar, curar al sol y lijar",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Solarez Epoxy como el Polyester funcionan con fotoiniciadores sensibles a la radiación ultravioleta (UV). Eso significa que mientras los trabajas a la sombra puedes moldearlos con tranquilidad con un palito o plástico, y en cuanto sacas la tabla al sol directo la pasta endurece en unos 3 minutos.",
+        "La diferencia aparece al lijar: el Solarez Polyester queda ligeramente más blando al tacto de la lija y se alisa en dos minutos con grano 120 y 220. El Solarez Epoxy cura con una dureza superficial muy tenaz; conviene no pasarse poniendo un pegote gigante, cubrirlo con un plástico transparente tensado mientras se seca al sol para dejarlo ya casi plano, y luego rematar con lija."
+      ],
+      "bullets": [
+        "Trabaja siempre en la sombra antes de exponer la mezcla al sol.",
+        "Limpia y seca bien el golpe antes de aplicar (nunca encierres agua salada dentro).",
+        "Usa cinta de carrocero alrededor del toque para no manchar la tabla."
+      ]
+    },
+    {
+      "id": "alternativas-para-golpes-grandes",
+      "heading": "Cuándo basta con un tubo Solarez y cuándo necesitas un kit completo",
+      "level": 2,
+      "paragraphs": [
+        "Los tubos Solarez UV Cure (tanto Epoxy como Polyester) llevan fibra picada mezclada en la pasta, lo que los hace ideales para toques en cantos, grietas en la cola o fisuras pequeñas de hasta el tamaño de una moneda. En ese rango, son imbatibles para no perder un día de olas durante un viaje.",
+        "Si el golpe ha arrancado un cajetín de quillas, ha partido el canto en varios centímetros o falta un trozo grande de foam, necesitarás tela de fibra de vidrio y resina de dos componentes. Puedes ver qué opciones existen en nuestra guía de <a href=\"/kits-reparacion-tablas-surf-solarez/\">kits de reparación de tablas de surf Solarez</a>."
+      ]
+    },
+    {
+      "id": "veredicto-solarez-epoxy-vs-polyester",
+      "heading": "Veredicto final: cuál comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes solo tablas artesanales de poliuretano y quieres el lijado más rápido y transparente posible, el Solarez UV Cure Polyester cumple de maravilla. En cualquier otro escenario —si tienes una tabla de epoxi, si combinas tablas de distinto material o si quieres un único tubo de emergencia para prestar a amigos en la playa—, elige sin dudarlo el <a href=\"/solarez-uv-cure-epoxy-repair/\">Solarez UV Cure Epoxy</a>.",
+        "Y recuerda que después de reparar y lijar un golpe en la cubierta, conviene repasar esa zona con parafina limpia de nuestra guía de <a href=\"/mejores-ceras-parafinas-surf/\">mejores ceras y parafinas de surf</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el tubo Solarez correcto en Amazon",
+    "paragraphs": [
+      "Fíjate bien en el color y el texto del envase antes de añadir al carrito: busca explícitamente 'EPOXY' (normalmente envase rojo/negro o etiqueta blanca/roja) si quieres compatibilidad universal con todas las tablas, o 'POLYESTER' (envase azul/amarillo) exclusivamente para tablas PU tradicionales.",
+      "Encuentra más guías de mantenimiento y ceras en la categoría <a href=\"/categoria/ceras-parafinas-reparacion/\">ceras, parafinas y reparación</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar Solarez Epoxy en una tabla de poliéster (PU) tradicional?",
+      "answer": "Sí, al 100 %. La resina epoxi adhiere perfectamente sobre fibra de vidrio y espuma de poliuretano sin dañarlas ni reaccionar químicamente."
+    },
+    {
+      "question": "¿Qué pasa si puse por error Solarez Polyester en una tabla de epoxi?",
+      "answer": "Si ya tocó el foam EPS expuesto, verás que la espuma empieza a deshacerse o hundirse. Retíralo enseguida con un trapo, limpia el hueco y rellena con Solarez Epoxy o espuma Q-cell de epoxi."
+    },
+    {
+      "question": "¿Caduca el tubo de Solarez si lo guardo en el coche?",
+      "answer": "Aguanta meses o incluso más de un año si lo guardas bien cerrado y alejado de la luz solar directa y del calor extremo. Si le entra luz UV por la boquilla, se endurecerá el tapón."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-uv-cure-epoxy-repair"
+  ]
+}

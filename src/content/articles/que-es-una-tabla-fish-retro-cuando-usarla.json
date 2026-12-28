@@ -1,0 +1,190 @@
+{
+  "id": 208,
+  "slug": "que-es-una-tabla-fish-retro-cuando-usarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablas-softboards-surfskate",
+  "title": "Qué es una Tabla Fish en Surf y Cuándo Te Conviene Usarla",
+  "metaDescription": "Características del shape fish (punta ancha, rocker bajo y cola swallow), litros recomendados y diferencias entre retro twin y fish moderno.",
+  "primaryKeyword": "que es una tabla surf fish",
+  "secondaryKeywords": [
+    "que es una tabla surf fish amazon",
+    "que es una tabla surf fish espana",
+    "que es una tabla surf fish latinoamerica",
+    "guia practica que es una tabla surf fish"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"que es una tabla surf fish\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Diseño de Tablas y Shapes",
+    "skillLevel": "Intermedio a Avanzado (y Progresión)",
+    "waveOrTempRange": "Olas Pequeñas y Medias (0,5–1,8 m)",
+    "systemOrMaterial": "Cola Swallow, Rocker Plano y Twin / Quad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1256,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tabla fish es un diseño corto y ancho caracterizado por su punta generosa, su rocker plano, un volumen concentrado bajo el pecho y una cola en forma de golondrina (swallow tail). Nació a finales de los años sesenta para generar velocidad inmediata en olas fofas y pequeñas, permitiendo surfear de cuatro a seis pulgadas más corto que con un shortboard convencional sin perder flotabilidad en la remada.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre un Fish Retro Twin y un Fish Moderno",
+    "headers": [
+      "Elemento de diseño",
+      "Fish Retro (Twin Keel)",
+      "Fish Moderno (Performance)",
+      "Impacto en el agua"
+    ],
+    "rows": [
+      [
+        "Rocker de entrada",
+        "Muy plano",
+        "Ligero a medio",
+        "Más velocidad de planeo en el retro; mejor entrada en olas huecas en el moderno"
+      ],
+      [
+        "Cola (Tail)",
+        "Swallow tail profundo y ancho",
+        "Swallow tail más estrecho y refinado",
+        "El retro mantiene agarre en línea recta; el moderno gira más cerrado en el pocket"
+      ],
+      [
+        "Configuración de quillas",
+        "Twin fin con quillas Keel anchas",
+        "Quad o Twin + estabilizador (2+1)",
+        "Sensación más fluida y suelta en el retro; mayor mordida en giros verticales en el moderno"
+      ],
+      [
+        "Cantos (Rails)",
+        "Llenos y suaves hacia la cola",
+        "Más afilados (pinched) en el tercio trasero",
+        "El retro perdona fallos; el moderno clava mejor el canto en pared rápida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Catch Surf Odysea Skipper Quad",
+      "badge": "Fish Softboard Polivalente",
+      "bestFor": "Surfistas que quieren la remada y diversión de un fish ancho en formato seguro y duradero",
+      "priceRange": "360–420 € / $",
+      "keySpecs": [
+        "Shape fish con cola swallow y configuración de 4 quillas (quad)",
+        "Medidas populares de 5'6 a 6'6 con alto volumen de flotación",
+        "Doble o triple stringer interno de madera para mantener rigidez"
+      ],
+      "pros": [
+        "Coge olas minúsculas de verano donde un shortboard ni planea",
+        "Resiste golpes cotidianos y resulta muy noble en los giros"
+      ],
+      "cons": [
+        "Los cantos gruesos de espuma no muerden como la fibra en olas huecas",
+        "Pesa algo más que un fish de epoxi equivalente"
+      ],
+      "analysis": "La Catch Surf Odysea Skipper traslada las proporciones de un fish ancho —mucha superficie bajo el pecho y cola swallow— a una construcción soft-top reforzada con stringers. Es una puerta de entrada estupenda para entender cómo planea una tabla corta con rocker plano en olas de verano sin gastar el presupuesto de un shaper tradicional ni sufrir en playas con mucha gente.",
+      "queryES": "Catch Surf Odysea Skipper tabla surf",
+      "queryUS": "Catch Surf Odysea Skipper surfboard"
+    },
+    {
+      "name": "FCS II Modern Keel Twin Fins",
+      "badge": "Quillas Clásicas de Fish",
+      "bestFor": "Exprimir la velocidad y el giro amplio de un fish twin fin con sistema FCS II",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Base extra ancha y perfil bajo diseñado específicamente para colas swallow",
+        "Construcción Performance Glass con flexión progresiva",
+        "Compatible con cajetines FCS II sin necesidad de tornillos"
+      ],
+      "pros": [
+        "Generan una aceleración inmediata nada más ponerte de pie",
+        "Mantienen el agarre en giros largos sin frenar la tabla"
+      ],
+      "cons": [
+        "Menos indicadas para giros cerrados en vertical que un juego thruster",
+        "Requieren cajetines FCS II específicos"
+      ],
+      "analysis": "Un fish retro pierde la mitad de su magia si lo montas con quillas pequeñas de shortboard. Las FCS II Modern Keel ofrecen la superficie de base necesaria para estabilizar una cola ancha y transformar cada bombeo suave en velocidad pura por la pared, manteniendo la sensación fluida y deslizante propia de un twin fin.",
+      "queryES": "FCS II Modern Keel quillas twin fin",
+      "queryUS": "FCS II Modern Keel twin fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-del-shape-fish",
+      "heading": "Anatomía de un fish: por qué corre tanto en olas pequeñas",
+      "level": 2,
+      "paragraphs": [
+        "Creado en San Diego por Steve Lis en 1967 para surfear rodillas en olas rápidas de reef, el fish combina tres decisiones de diseño que trabajan juntas. La primera es un rocker muy plano: al no frenar el agua en la entrada, la tabla empieza a planear con el mínimo impulso de la ola.",
+        "La segunda es la anchura adelantada hacia el nose, que aporta flotación justo debajo del pecho para remar con facilidad. La tercera es la cola swallow o de golondrina: al dividir la cola en dos puntas independientes, crea un doble punto de pivote que aporta agarre en giros largos pese a tener una parte trasera ancha."
+      ],
+      "bullets": [
+        "Outline ancho entre 20 y 22 pulgadas según medida.",
+        "Grosor generoso que se mantiene hasta cerca de los cantos.",
+        "Cóncavo simple o en V hacia la cola para facilitar la transición de canto a canto."
+      ]
+    },
+    {
+      "id": "cuando-usar-un-fish-y-cuando-no",
+      "heading": "Cuándo te conviene sacar el fish (y cuándo dejarlo en la funda)",
+      "level": 2,
+      "paragraphs": [
+        "El fish brilla en olas de medio metro a metro y medio con poca pendiente, secciones fofas que suelen frenar a un shortboard y point breaks largos donde prima enlazar giros amplios con estilo fluido. En días flojos de verano multiplica tu número de olas por sesión.",
+        "En cambio, no es la tabla ideal para días grandes y muy huecos con viento offshore fuerte: su rocker plano y su anchura delantera tienden a clavar la punta en bajadas verticales tardías, y la cola ancha puede resultar difícil de controlar cuando la ola supera el tamaño de cabeza y media."
+      ],
+      "callout": {
+        "label": "Nota sobre Nivel",
+        "text": "Aunque rema fácil, un fish corto de fibra no es una tabla para el primer día de clase; si estás empezando desde cero, conviene consolidar antes el take-off con una tabla de nuestra guía de <a href=\"/mejores-tablas-surf-principiantes/\">tablas para principiantes</a>."
+      }
+    },
+    {
+      "id": "medidas-y-litros-recomendados",
+      "heading": "Qué medida y litros elegir respecto a tu shortboard habitual",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al comprar el primer fish es pedirlo tan largo como tu tabla de diario. Al tener más ancho y grosor, un fish suele llevarse entre 4 y 6 pulgadas más corto que tu shortboard estándar, manteniendo entre 2 y 5 litros adicionales de volumen.",
+        "Por ejemplo, un surfista de 75 kg que surfea habitualmente con un shortboard 6'0 de 30 litros encontrará su punto dulce en un fish de 5'6 a 5'8 con unos 32–34 litros. Si dudas con el cálculo exacto para tu peso y forma física, utiliza nuestra <a href=\"/calculadora-volumen-tabla/\">calculadora de volumen de tabla de surf</a>."
+      ]
+    },
+    {
+      "id": "twin-fin-vs-quad-en-un-fish",
+      "heading": "Configuración de quillas: twin keel o quad",
+      "level": 2,
+      "paragraphs": [
+        "Los fish retro clásicos montan dos quillas anchas (twin keel) que ofrecen una sensación inconfundible: mínima resistencia al avance, línea de surf fluida y giros dibujados con mucho arco. Sin embargo, pueden sentirse algo sueltos si intentas pisar fuerte el tail en un giro cerrado.",
+        "Los fish modernos suelen incluir cajetines para cuatro quillas (quad) o twin + estabilizador central pequeño. En configuración quad ganas mordida en la pared de la ola y capacidad para atacar el labio con más control, acercando el comportamiento al de una tabla híbrida de alto rendimiento como la <a href=\"/catch-surf-odysea-skipper/\">Catch Surf Odysea Skipper</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterio práctico antes de sumar un fish a tu quiver",
+    "paragraphs": [
+      "Si ya tienes una tabla evolutiva o un shortboard y sientes que en días pequeños te cuesta pasar secciones planas, un fish es el complemento más divertido que puedes añadir a tu quiver. Decide primero si buscas la experiencia pura de deslizamiento (retro twin fin con quillas keel) o mayor polivalencia en giros verticales (fish moderno en quad)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un surfista principiante puede usar una tabla fish?",
+      "answer": "Un principiante absoluto sufrirá con un fish corto de fibra porque la falta de longitud reduce la estabilidad direccional en la espuma. En cambio, un surfista que ya hace el take-off en pared verde y quiere bajar de tamaño encontrará en un fish con volumen un gran aliado, o bien en un softboard fish como el Odysea Skipper."
+    },
+    {
+      "question": "¿Por qué los fish llevan la cola partida en V (swallow tail)?",
+      "answer": "La cola swallow permite mantener mucha superficie de planeo en una tabla corta, pero divide la salida del agua en dos puntas que actúan como pequeños pivotes al inclinar el canto, evitando que la tabla derrape sin control."
+    },
+    {
+      "question": "¿Se puede entrenar la técnica de giro de un fish fuera del agua?",
+      "answer": "Sí, los giros amplios de cadera y el bombeo fluido de un twin fin tienen una transferencia directa sobre el asfalto usando un <a href=\"/mejores-surfskates-entrenar-surf/\">surfskate para entrenar surf</a>, especialmente con ejes de giro progresivo."
+    }
+  ],
+  "relatedSlugs": [
+    "catch-surf-odysea-log",
+    "mejores-surfskates-entrenar-surf",
+    "mejores-tablas-surf-principiantes",
+    "catch-surf-odysea-skipper"
+  ]
+}

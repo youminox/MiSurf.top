@@ -1,0 +1,174 @@
+{
+  "id": 60,
+  "slug": "thruster-vs-quad-vs-twin-fin-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Thruster vs Quad vs Twin Fin: Cómo Cambia el Comportamiento",
+  "metaDescription": "Guía práctica de configuraciones de 1, 2, 3 y 4 quillas: cuándo ganar velocidad en olas lentas y cuándo priorizar control en paredes huecas.",
+  "primaryKeyword": "thruster vs quad vs twin fin",
+  "secondaryKeywords": [
+    "thruster vs quad vs twin fin amazon",
+    "thruster vs quad vs twin fin espana",
+    "thruster vs quad vs twin fin latinoamerica",
+    "guia practica thruster vs quad vs twin fin"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"thruster vs quad vs twin fin\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Hidrodinámica y Configuraciones",
+    "skillLevel": "Intermedio a Avanzado",
+    "waveOrTempRange": "De olas pequeñas veraniegas a tubos potentes",
+    "systemOrMaterial": "Configuraciones Twin (2), Thruster (3) y Quad (4)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1202,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal está en el equilibrio entre velocidad y control: el Thruster (3 quillas) es la configuración más equilibrada y predecible para maniobras verticales y todo tipo de olas; el Quad (4 quillas) elimina la quilla central para generar mayor velocidad y agarre en el canto tanto en olas blandas como en tubos; y el Twin Fin (2 quillas) ofrece máxima velocidad, fluidez y soltura en cola para olas limpias.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de rendimiento entre Twin Fin, Thruster, Quad y Single Fin",
+    "headers": [
+      "Configuración",
+      "Velocidad en línea recta",
+      "Control / Estabilidad en giro",
+      "Condiciones ideales"
+    ],
+    "rows": [
+      [
+        "Twin Fin (2 quillas)",
+        "Muy alta (mínimo arrastre central)",
+        "Media-baja (cola suelta, derrapa fácil)",
+        "Olas pequeñas-medias limpias y con pared"
+      ],
+      [
+        "Thruster (3 quillas)",
+        "Media-alta",
+        "Muy alta (pivote central equilibrado)",
+        "Todo tipo de olas, maniobras verticales"
+      ],
+      [
+        "Quad (4 quillas)",
+        "Máxima (canaliza flujo por los cantos)",
+        "Alta en línea de pared, menos pivote cerrado",
+        "Olas lentas/blandas o tubos rápidos"
+      ],
+      [
+        "Single Fin (1 quilla central)",
+        "Alta con línea limpia",
+        "Giros amplios y clásicos, cero bombeo nervioso",
+        "Longboards y mid-lengths en olas tendidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Accelerator PC Tri-Quad Set (5 Quillas)",
+      "badge": "Set Versátil 3 o 4 Quillas",
+      "bestFor": "Surfistas con tablas de 5 cajetines (5-fin) que quieren alternar entre Thruster y Quad según las condiciones del mar",
+      "category": "Juego 5 Quillas Tri-Quad",
+      "priceRange": "155–190 € / $",
+      "keySpecs": [
+        "Set completo de 5 quillas en Performance Core (PC)",
+        "Permite montar configuración Thruster (3) o Quad (4) con el mismo juego",
+        "Plantilla Accelerator diseñada para velocidad, flujo y respuesta en olas críticas",
+        "Disponible en tallas S, M y L según peso corporal"
+      ],
+      "pros": [
+        "Con una sola compra pruebas ambos mundos (Thruster y Quad) en tu tabla híbrida",
+        "Las quillas traseras de quad están calibradas para equilibrar el set delantero",
+        "Montaje instantáneo sin tornillos en cajetines FCS II"
+      ],
+      "cons": [
+        "Inversión inicial mayor que un juego thruster estándar de 3 quillas",
+        "Solo aprovechable al 100 % si tu tabla tiene 5 cajetines"
+      ],
+      "analysis": "Si tu tabla híbrida o fish viene con 5 cajetines (5-fin setup), comprar un juego Tri-Quad como el FCS II Accelerator PC te permite adaptar la tabla en diez segundos según el parte del día. Montas configuración Quad los días flojos de verano para volar sobre secciones planas, y cambias a Thruster cuando el mar sube y quieres hacer giros cerrados en el labio. Amplía detalles en la ficha de las <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator PC</a> y en <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf</a>.",
+      "queryES": "FCS II Accelerator PC Tri Quad 5 quillas",
+      "queryUS": "FCS II Accelerator PC Tri Quad fin set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "thruster-el-estandar-desde-1980",
+      "heading": "Thruster (3 quillas): por qué sigue siendo el rey del control y el giro vertical",
+      "level": 2,
+      "paragraphs": [
+        "Inventado por Simon Anderson en 1980, el Thruster combina dos quillas laterales ligeramente anguladas hacia el centro (toe-in) y una quilla central simétrica en la cola. Esa quilla trasera central actúa como un timón estabilizador: genera un leve freno en línea recta respecto a un twin fin, pero a cambio te da un punto de apoyo sólido justo bajo el pie trasero.",
+        "Gracias a ese apoyo central, puedes presionar con fuerza en el bottom turn, proyectarte hacia el labio y cerrar el giro (snap o cutback) sin que la cola derrape de golpe. Si buscas un juego neutro de referencia en esta configuración, revisa las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer Thruster</a>."
+      ]
+    },
+    {
+      "id": "quad-velocidad-pura-en-dos-extremos",
+      "heading": "Quad (4 quillas): el doble efecto en olas blandas y en tubos rápidos",
+      "level": 2,
+      "paragraphs": [
+        "El Quad elimina la quilla central (desaparece el freno trasero en el eje del stringer) y reparte el área en dos parejas de quillas laterales colocadas cerca de los cantos. Al deslizar por la pared, el agua se canaliza entre las dos quillas del canto que va clavado en la ola, generando un efecto de aceleración notable.",
+        "Por eso el Quad brilla en dos escenarios aparentemente opuestos: en olas pequeñas y lentas (donde te ayuda a pasar secciones planas sin perder velocidad) y en olas grandes y tuberas (donde necesitas máxima velocidad en línea recta y dos puntos de agarre mordiendo la pared inclinada). A cambio, cuesta un poco más cerrar giros cortos de radio muy estrecho en comparación con un Thruster."
+      ],
+      "callout": {
+        "label": "Dato Hidrodinámico",
+        "text": "Al no tener quilla en el centro del tail, un Quad gira siguiendo un arco más amplio y fluido sobre el canto; exige ajustar ligeramente el peso hacia el canto en lugar de pivotar solo sobre el talón trasero."
+      }
+    },
+    {
+      "id": "twin-fin-y-twin-plus-one",
+      "heading": "Twin Fin (2 quillas) y Twin + 1: sensación de skate sobre el agua",
+      "level": 2,
+      "paragraphs": [
+        "El Twin Fin monta únicamente dos quillas laterales grandes (keels anchas o upright twins más verticales). Al eliminar por completo cualquier resistencia trasera en la cola, la tabla sale disparada nada más hacer el take-off y ofrece una sensación suelta, juguetona y rápida para dibujar líneas amplias y suaves.",
+        "Su punto débil aparece cuando la ola se vuelve muy hueca o potente: al pisar fuerte en el giro, la cola tiende a derrapar. Para evitarlo sin perder esa chispa, muchas tablas modernas usan la configuración Twin + 1 (dos quillas laterales grandes más un estabilizador central minúsculo llamado trailer), que añade justo el punto de control necesario en el labio."
+      ],
+      "bullets": [
+        "Keel Twin (base ancha y baja): líneas largas, velocidad continua en fish retro.",
+        "Upright Twin (más alta y vertical): giros más vivos y modernos en tablas performance twin.",
+        "Twin + Trailer: lo mejor de dos mundos si quieres soltura sin sustos en la bajada."
+      ]
+    },
+    {
+      "id": "single-fin-y-2-mas-1",
+      "heading": "Single Fin (1 quilla) y 2+1: la fluidez clásica en tablones y mid-lengths",
+      "level": 2,
+      "paragraphs": [
+        "Aunque menos habitual en tablas cortas actuales, el Single Fin (una única quilla central grande) sigue siendo insustituible en longboards clásicos y muchos mid-lengths o bonzers. Al no tener quillas laterales frenando el flujo en línea recta, el tablón planea con suavidad, dibuja arcos limpios y largos, y mantiene la cola estable cuando caminas hacia la punta (noseriding).",
+        "En longboards modernos más maniobrables se suele usar el esquema 2+1: una quilla central algo más pequeña (6,5\" a 7,5\") acompañada de dos estabilizadores laterales pequeños (side bites) para ganar agarre en olas con pared."
+      ]
+    },
+    {
+      "id": "como-elegir-tu-configuracion-segun-tu-tabla",
+      "heading": "Cómo elegir configuración (y talla) según tu tabla y tu nivel",
+      "level": 2,
+      "paragraphs": [
+        "Si estás en nivel intermedio y tienes una única tabla diaria, quédate con Thruster para desarrollar técnica sólida de giro y control, o prueba Quad en tablas fish/híbridas si surfeas habitualmente olas pequeñas de verano con poca fuerza.",
+        "Recuerda que tan importante como el número de quillas es elegir la talla correcta para tu peso (consulta nuestra guía <a href=\"/como-elegir-talla-quillas-surf-segun-peso/\">talla de quillas según tu peso</a>) y asegurarte de la compatibilidad de cajetín en <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner 2 quillas (Twin Fin) en una tabla diseñada para Thruster?",
+      "answer": "Puedes probarlo puntualmente, pero la posición de los cajetines laterales en un Thruster está algo más adelantada respecto a la cola que en un Twin Fin puro, y la tabla suele quedar demasiado inestable salvo que uses quillas Twin específicas para caja Thruster con un pequeño estabilizador central."
+    },
+    {
+      "question": "¿Qué configuración es mejor para un surfista principiante?",
+      "answer": "El Thruster (3 quillas blandas en softboard o quillas estándar en evolutiva) es siempre la mejor opción para aprender: ofrece estabilidad direccional al remar, agarre predecible al bajar la ola y no derrapa de forma inesperada."
+    },
+    {
+      "question": "¿Si mi tabla tiene 5 cajetines, puedo surfear con las 5 quillas puestas a la vez?",
+      "answer": "No se recomienda: 5 cajetines existen para elegir entre montar 3 quillas (Thruster) o 4 quillas (Quad). Poner las 5 a la vez genera un arrastre enorme que frena la tabla y vuelve los giros pesados e innecesariamente rígidos."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

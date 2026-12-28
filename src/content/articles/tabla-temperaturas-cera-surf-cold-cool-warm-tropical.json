@@ -1,0 +1,197 @@
+{
+  "id": 120,
+  "slug": "tabla-temperaturas-cera-surf-cold-cool-warm-tropical",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "Guía de Temperaturas de Cera de Surf: Cold, Cool, Warm y Tropical",
+  "metaDescription": "Tabla exacta de grados °C y °F para elegir entre parafina Cold, Cool, Warm o Tropical según tu playa, además de cuándo usar Basecoat.",
+  "primaryKeyword": "tabla temperaturas cera surf",
+  "secondaryKeywords": [
+    "tabla temperaturas cera surf amazon",
+    "tabla temperaturas cera surf espana",
+    "tabla temperaturas cera surf latinoamerica",
+    "guia practica tabla temperaturas cera surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"tabla temperaturas cera surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Parafina y Tracción",
+    "skillLevel": "Todos los Niveles",
+    "waveOrTempRange": "De < 14 °C (Cold) hasta > 24 °C (Tropical)",
+    "systemOrMaterial": "Basecoat + Topcoat (Cold, Cool, Warm, Tropical)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1197,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elegir la cera de surf correcta depende de la temperatura del agua, no de la del aire: usa Cold por debajo de 14–15 °C, Cool entre 14 °C y 19 °C, Warm entre 19 °C y 24 °C, y Tropical por encima de 24 °C. Aplicar primero una capa dura de Basecoat ayuda a formar los bultitos (bumps) y evita que la parafina blanda resbale.",
+  "comparisonTable": {
+    "caption": "Tabla de temperaturas para elegir la parafina de surf correcta según la estación y la costa",
+    "headers": [
+      "Tipo de Cera",
+      "Rango en °C",
+      "Rango en °F",
+      "Ejemplos de Uso en España y Latam"
+    ],
+    "rows": [
+      [
+        "Cold (Agua Fría)",
+        "< 14–15 °C",
+        "< 58 °F",
+        "Invierno en Cantábrico, Galicia, Chile centro-sur, sur de Perú"
+      ],
+      [
+        "Cool (Agua Fresca)",
+        "14 – 19 °C",
+        "58 – 68 °F",
+        "Primavera/otoño en norte de España, Portugal, Cádiz invierno, Lima"
+      ],
+      [
+        "Warm (Agua Templada)",
+        "19 – 24 °C",
+        "66 – 75 °F",
+        "Verano en Cantábrico, Canarias todo el año, Mediterráneo, Baja California"
+      ],
+      [
+        "Tropical (Agua Cálida)",
+        "> 24 °C",
+        "> 75 °F",
+        "Costa Rica, Nicaragua, Puerto Escondido, Caribe, verano Mediterráneo"
+      ],
+      [
+        "Basecoat (Capa Base)",
+        "Todas",
+        "Todas",
+        "Primera capa obligatoria sobre tabla limpia para crear agarre duradero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mr. Zog's Sex Wax Quick Humps Pack (Base + Topcoat)",
+      "badge": "Estándar Universal",
+      "bestFor": "Llevar siempre la dureza exacta combinada con Basecoat de larga duración",
+      "priceRange": "12–18 € / $",
+      "keySpecs": [
+        "Fórmula clásica Quick Humps de agarre rápido y bultos definidos",
+        "Escala numérica clara: 1X (Extra Soft Cold) a 6X (Extra Hard Tropical/Base)",
+        "Pack múltiple ideal para cambios de estación o viajes"
+      ],
+      "pros": [
+        "Forma bumps firmes que no se aplastan en los primeros baños",
+        "Fácil de encontrar en packs combinados con Basecoat"
+      ],
+      "cons": [
+        "Su numeración (1X–6X) puede despistar al principio si estás acostumbrado a nombres",
+        "Si se deja al sol en verano sin funda, la versión Cold se derrite rápido"
+      ],
+      "analysis": "Como detallamos en nuestra reseña de <a href=\"/mr-zogs-sex-wax-quick-humps/\">Mr. Zog's Sex Wax Quick Humps</a>, tener a mano un pack con Basecoat (6X) y la temperatura de tu estación evita el error más común en la playa: aplicar cera demasiado dura en invierno y resbalar en el take-off, o cera demasiado blanda en verano y acabar con una pasta pegajosa en el neopreno.",
+      "queryES": "Sex Wax Quick Humps pack surf",
+      "queryUS": "Mr Zogs Sex Wax Quick Humps"
+    },
+    {
+      "name": "Sticky Bumps Original / Basecoat Surf Wax",
+      "badge": "Alternativa Clásica",
+      "bestFor": "Surfistas que prefieren nomenclatura directa (Cold, Cool, Warm, Tropical) y aroma dulce",
+      "priceRange": "10–15 € / $",
+      "keySpecs": [
+        "Etiquetado directo por temperatura (Cold, Cool, Warm, Tropical)",
+        "Fórmula no tóxica de alta adherencia",
+        "Pastillas de 85 g fáciles de aplicar"
+      ],
+      "pros": [
+        "Muy intuitiva de elegir por nombre de temperatura",
+        "Se aplica con suavidad sobre la capa base"
+      ],
+      "cons": [
+        "La versión Cool/Cold se desgasta algo más rápido si no pones Basecoat debajo",
+        "El aroma intenso puede atraer arena si no la guardas en funda de cera"
+      ],
+      "analysis": "Sticky Bumps es la otra gran referencia histórica en Amazon y surf shops. Su punto fuerte es la claridad de sus etiquetas por temperatura y lo fácil que crea textura sobre una buena capa de Basecoat.",
+      "queryES": "Sticky Bumps cera surf",
+      "queryUS": "Sticky Bumps surf wax"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-temperatura-del-agua",
+      "heading": "Por qué la parafina cambia según la temperatura del agua",
+      "level": 2,
+      "paragraphs": [
+        "La parafina funciona por fricción controlada: cuando está a la temperatura correcta, se mantiene lo bastante firme para conservar sus bultitos (bumps), pero ligeramente maleable para que tus pies y escarpines se agarren a ella. Si usas una cera Tropical (muy dura) en agua fría a 13 °C, la cera se queda como un cristal resbaladizo y te caerás al ponerte de pie.",
+        "Al revés ocurre igual: si aplicas cera Cold (muy blanda) en verano con el agua a 22 °C, se ablandará tanto que al remar se hará una pasta plana, ensuciará tu licra y perderá todo el relieve de tracción."
+      ]
+    },
+    {
+      "id": "el-papel-clave-del-basecoat",
+      "heading": "El truco que pocos respetan: por qué usar siempre Basecoat",
+      "level": 2,
+      "paragraphs": [
+        "Muchos surfistas aplican directamente una pastilla de Cold o Cool sobre la tabla recién limpiada. El resultado es una capa uniforme y resbaladiza que se desplaza al primer apoyo fuerte. El Basecoat es una cera extra dura (equivalente a Tropical) pensada para crear la estructura de puntos de anclaje sobre la fibra.",
+        "Una vez que has frotado en círculos suaves el Basecoat hasta ver cientos de puntitos blancos uniformes, aplicas encima la cera de la temperatura del agua (Topcoat). De ese modo, la capa blanda de arriba se agarra a los picos duros del Basecoat y dura el doble de baños. Puedes repasar otras opciones en nuestro ranking de <a href=\"/mejores-ceras-parafinas-surf/\">mejores ceras y parafinas de surf</a>."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si te quedaste sin Basecoat y necesitas encerar ya, puedes usar una pastilla Tropical como capa base y aplicar encima tu cera Cold o Cool habitual."
+      }
+    },
+    {
+      "id": "que-cera-usar-en-cada-epoca-espana-latam",
+      "heading": "Qué cera llevar según tu región en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En España, un surfista del Cantábrico o Galicia necesitará Cold (o Cool muy blanda) de diciembre a abril, Cool en primavera y otoño, y Warm en pleno julio-agosto. En Canarias o el sur peninsular, la cera Warm cubre casi todo el año salvo algún mes de invierno donde la Cool da un extra de agarre.",
+        "En Latinoamérica el abanico es igual de amplio: en Lima, el sur de Perú y Chile central mandarás con Cold y Cool todo el año; en Baja California oscilarás entre Cool y Warm; y en Costa Rica, Nicaragua, Panamá o el Caribe necesitarás Tropical pura para que no se derrita al primer baño. Si estás preparando el coche o el kit de viaje, aprovecha para revisar también nuestra comparativa <a href=\"/solarez-epoxy-vs-polyester/\">Solarez Epoxy vs Polyester</a> y los <a href=\"/kits-reparacion-tablas-surf-solarez/\">kits de reparación Solarez</a>."
+      ],
+      "bullets": [
+        "Agua entre 14 y 15 °C (frontera Cold/Cool): si usas escarpines gruesos, funciona bien la Cool; si surfeas descalzo, pasa a Cold",
+        "Si viajas a un destino tropical: lleva siempre una funda térmica o quita la cera vieja antes de volar para que no se derrita dentro de la funda",
+        "Lleva una cajita porta-parafina (wax box) para no llenar la mochila ni el coche de arena pegada"
+      ]
+    },
+    {
+      "id": "cada-cuanto-peinar-y-reponer-la-cera",
+      "heading": "Cada cuánto pasar el peine y cuándo cambiar la cama de cera",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cada sesión, da una pasada rápida y ligera con una pastilla fresca de la temperatura del día (solo dos o tres trazos suaves, sin apretar) y pasa el peine de cera en diagonal cada cuatro o cinco baños para reabrir los surcos aplastados.",
+        "Cuando la cera acumule mucha arena negra, pierda relieve o cambies radicalmente de estación (de verano a invierno), ráspala por completo con el lado liso del peine y empieza de cero con Basecoat nuevo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo organizar tu kit de parafina sin gastar de más",
+    "paragraphs": [
+      "En lugar de comprar pastillas sueltas en la tienda de la playa al doble de precio, lo más práctico es pedir en Amazon un pack de 3 o 4 pastillas que incluya al menos 1 Basecoat y 2–3 de tu temperatura principal.",
+      "Guarda las pastillas sobrantes en una bolsa hermética o cajita de plástico en un armario fresco de casa: la parafina bien guardada no caduca y conserva intacto su agarre de un año para otro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar cera Warm encima de cera Cold?",
+      "answer": "No es recomendable. Si pones una cera dura encima de una blanda, la capa inferior cede bajo el sol o el peso del pie y la capa superior se resquebraja y se desprende en placas."
+    },
+    {
+      "question": "¿Por qué se me cae la cera en placas grandes?",
+      "answer": "Suele ocurrir por tres motivos: no haber limpiado restos de grasa/silicona antes de encerar, haber apretado demasiado fuerte al frotar (calentando la cera en lugar de formar bultos) o no haber puesto Basecoat."
+    },
+    {
+      "question": "¿Qué temperatura de agua cuenta: la del aire o la del mar?",
+      "answer": "Siempre manda la temperatura del agua del mar, ya que la tabla está en contacto directo con ella. Solo en días de calor extremo fuera del agua conviene vigilar que el sol directo no derrita una cera muy blanda en la arena."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-epoxy-vs-polyester"
+  ]
+}

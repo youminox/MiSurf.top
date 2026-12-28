@@ -1,0 +1,283 @@
+{
+  "id": 195,
+  "slug": "tablas-surf-espuma-ninos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tablas-softboards-surfskate",
+  "title": "Mejores Tablas de Surf de Espuma para Niños y Juniors",
+  "metaDescription": "Guía de compra de tablas softboard seguras de 5'6 a 7'0 para niños según edad y peso, con quillas blandas flexibles y cantos redondeados.",
+  "primaryKeyword": "tablas de surf para niños",
+  "secondaryKeywords": [
+    "tablas de surf para niños amazon",
+    "tablas de surf para niños espana",
+    "tablas de surf para niños latinoamerica",
+    "comparativa tablas de surf para niños"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"tablas de surf para niños\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Catch Surf Odysea 6'0",
+    "Tahe Paint Easy 6'6",
+    "Osprey Foam 6ft",
+    "CBC Slasher Junior"
+  ],
+  "surfSpecBadge": {
+    "category": "Softboards Infantiles y Junior",
+    "skillLevel": "Iniciación e Intermedio Junior",
+    "waveOrTempRange": "Espumas y olas de 0,3 m a 1,2 m",
+    "systemOrMaterial": "Núcleo EPS + Cubierta IXPE blanda + Quillas flexibles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1851,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor tabla de surf de espuma para niños debe combinar suficiente ancho y volumen (entre 35 y 60 litros según el peso del menor) con un largo manejable entre 5'6\" y 6'6\" para que pueda transportarla bajo el brazo y girarla en la orilla, siempre equipada con quillas blandas flexibles de seguridad. Modelos como la Tahe Paint Easy 6'6\", la Osprey Foam 6'0\" o la Catch Surf Odysea 6'0\" ofrecen el mejor equilibrio entre flotabilidad y resistencia.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores tablas de surf de espuma para niños y juniors",
+    "headers": [
+      "Modelo",
+      "Medidas y Litros",
+      "Edad / Peso Recomendado",
+      "Quillas",
+      "Punto Fuerte"
+    ],
+    "rows": [
+      [
+        "Catch Surf Odysea Log / Skipper 6'0\"",
+        "6'0\" (57 L en Log / 48 L en Skipper)",
+        "8–14 años (30–55 kg) con algo de experiencia",
+        "Propietarias semiblandas o intercambio rápido",
+        "Triple stringer de madera y rendimiento real en olas verdes"
+      ],
+      [
+        "Tahe Paint Easy 6'6\"",
+        "6'6\" (~55 L)",
+        "8–13 años (25–50 kg) principiantes",
+        "Quillas blandas seguras con tornillo pasante",
+        "Muy estable, ligera y fácil de remar desde el primer día"
+      ],
+      [
+        "Osprey Foam 6'0\" / 6'6\"",
+        "6'0\" (~38 L) / 6'6\" (~46 L)",
+        "6–12 años (20–45 kg)",
+        "3 quillas blandas flexibles incluidas",
+        "Mejor precio de iniciación veraniega + invento incluido"
+      ],
+      [
+        "CBC Slasher / Fish Junior 5'6\"–6'0\"",
+        "5'8\"–6'0\" (~38–44 L)",
+        "7–12 años (22–45 kg)",
+        "3 quillas flexibles de goma",
+        "Muy ligera para que el niño la cargue solo hasta el agua"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tahe Paint Easy 6'6\" Softboard",
+      "badge": "Mejor Para Aprender",
+      "bestFor": "Niños y niñas de 8 a 13 años que empiezan desde cero en escuela o en familia",
+      "priceRange": "260–320 € / $",
+      "keySpecs": [
+        "Longitud de 6'6\" (198 cm) con ancho generoso y cantos redondeados",
+        "Núcleo impermeable de EPS con doble stringer de refuerzo",
+        "Cubierta de espuma EVA/IXPE acolchada sin necesidad obligatoria de parafina",
+        "Incluye 3 quillas blandas de seguridad con cantos romos"
+      ],
+      "pros": [
+        "Estabilidad sobresaliente en espumas y primeras olas verdes",
+        "Peso contenido que permite a un niño de 10 años llevarla sin arrastrar la cola",
+        "Construcción muy duradera heredada de las escuelas de surf europeas"
+      ],
+      "cons": [
+        "Menos ágil que una 6'0\" cuando el niño ya empieza a girar en pared",
+        "El invento no siempre viene incluido según el vendedor en Amazon"
+      ],
+      "analysis": "Tahe (antes Bic Sport) fabrica algunas de las tablas de escuela más resistentes de Europa, y su serie Paint Easy en medida 6'6\" está perfectamente dimensionada para el público infantil y junior. A diferencia de los corchopanes de 8'0\" pensados para adultos (que resultan inmanejables para un niño de 35 kilos con viento en la orilla), esta 6'6\" mantiene el ancho y el volumen necesarios para ponerse de pie con facilidad pero en un tamaño proporcionado a sus brazos. Sus quillas flexibles reducen al mínimo el riesgo de cortes en revolcones orilleros.",
+      "queryES": "Tahe Paint Easy 6 6 tabla surf",
+      "queryUS": "Tahe Paint Easy 6 6 softboard"
+    },
+    {
+      "name": "Catch Surf Odysea Log / Skipper 6'0\"",
+      "badge": "Mejor Evolución Junior",
+      "bestFor": "Niños y preadolescentes que ya cogen espumas solos y quieren surfear olas de pared",
+      "priceRange": "330–395 € / $",
+      "keySpecs": [
+        "Medida 6'0\" (183 cm) con 57 litros (Log) o 48 litros (Skipper)",
+        "Triple stringer de madera de arce que da rigidez de tabla real",
+        "Slick inferior de HDPE de alta velocidad para cruzar secciones",
+        "Compatible con quillas blandas de seguridad o quillas de rendimiento"
+      ],
+      "pros": [
+        "No se queda pequeña cuando el niño aprende a girar y bombear la ola",
+        "Resiste golpes de años de uso intensivo en playa y piscina de olas",
+        "Reventa altísima en el mercado de segunda mano"
+      ],
+      "cons": [
+        "Precio superior al de softboards básicos de supermercado",
+        "Requiere aplicar un poco de parafina en la cubierta para máximo agarre"
+      ],
+      "analysis": "La gama <a href=\"/catch-surf-odysea-log/\">Catch Surf Odysea Log</a> y su hermana <a href=\"/catch-surf-odysea-skipper/\">Odysea Skipper</a> en medida 6'0\" son la inversión inteligente cuando tu hijo ya ha pasado el primer verano poniéndose de pie y quiere progresar de verdad. Gracias al triple stringer de madera interna, la tabla no flanea ni se dobla al girar en la pared de la ola, permitiendo aprender maniobras reales con la seguridad de unos cantos completamente acolchados.",
+      "queryES": "Catch Surf Odysea 6 0 tabla surf",
+      "queryUS": "Catch Surf Odysea 6 0 surfboard"
+    },
+    {
+      "name": "Osprey Foam Surfboard 6'0\" / 6'6\"",
+      "badge": "Mejor Presupuesto",
+      "bestFor": "Familias que buscan una primera tabla económica para vacaciones de verano",
+      "priceRange": "135–185 € / $",
+      "keySpecs": [
+        "Núcleo ligero EPS con refuerzo longitudinal interno",
+        "Cubierta superior de espuma IXPE suave anti-rozaduras",
+        "Incluye juego completo de 3 quillas blandas e invento básico",
+        "Disponible en 6'0\" (hasta ~45 kg) y 6'6\" (hasta ~55 kg)"
+      ],
+      "pros": [
+        "Pack completo listo para entrar al agua por menos de 180 euros",
+        "Muy ligera para que los niños pequeños la manejen solos",
+        "Cantos suaves seguros en orillas con más bañistas"
+      ],
+      "cons": [
+        "Menor rigidez estructural que Tahe o Catch Surf en olas de más de 1 metro",
+        "El invento incluido es básico y conviene sustituirlo si surfean a menudo"
+      ],
+      "analysis": "Si buscas comprobar si a tu hijo le engancha el surf durante las vacaciones sin hacer un gran desembolso inicial, la Osprey Foam de 6'0\" o 6'6\" cumple perfectamente. Trae todo lo necesario en la caja (quillas flexibles e invento), pesa poquísimo y flota de sobra para niños de 25 a 45 kg en espumas de verano. No tiene la durabilidad ni el deslizamiento de una Catch Surf para olas serias, pero para las primeras veinte sesiones de aprendizaje ofrece una relación calidad-precio excelente.",
+      "queryES": "Osprey tabla surf espuma 6ft ninos",
+      "queryUS": "Osprey foam surfboard 6ft kids"
+    },
+    {
+      "name": "CBC (California Board Company) Slasher / Fish Junior 5'8\"–6'0\"",
+      "badge": "Muy Ligera",
+      "bestFor": "Niños pequeños de 6 a 10 años (20 a 38 kg) que necesitan una tabla corta y manejable",
+      "priceRange": "150–210 € / $",
+      "keySpecs": [
+        "Longitud compacta entre 5'8\" y 6'0\" con cola ancha estable",
+        "Doble stringer moldeado para evitar deformaciones al sol",
+        "Cubierta texturizada antideslizante y quillas de goma blanda",
+        "Asa integrada o perfil fino fácil de agarrar con brazos cortos"
+      ],
+      "pros": [
+        "Su tamaño compacto facilita que niños de 7 u 8 años entren al mar sin ayuda",
+        "Muy estable en espumas gracias a su anchura proporcional",
+        "Acabado resistente al agua salada sin absorción"
+      ],
+      "cons": [
+        "Se queda corta rápido si el niño pega un estirón hacia los 11–12 años",
+        "Suele requerir algo de cera si el niño lleva licra o bañador resbaladizo"
+      ],
+      "analysis": "Uno de los errores más frecuentes de los padres es comprar una tabla de 7'0\" u 8'0\" pensando que cuanto más grande mejor. Para un niño de 7 años y 24 kilos, un 7'0\" es literalmente inmanejable cuando hay viento o espuma en la orilla. Una tabla compacta como la CBC Junior de 5'8\" o 6'0\" tiene litros de sobra para su peso (más de 35 litros) y le permite coger autonomía desde el primer día.",
+      "queryES": "CBC tabla surf espuma junior",
+      "queryUS": "CBC Slasher foam surfboard kids"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-comprar-tabla-adulto-a-un-nino",
+      "heading": "El error típico: darle a un niño una tabla de 8'0\" de adulto",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un adulto aprende a surfear necesita un 7'6\" o un 8'0\" de 70–80 litros para compensar sus 75 kilos de peso. Pero un niño de 9 años pesa entre 28 y 35 kilos: darle una tabla de 8 pies es como darle a un adulto una puerta de 3 metros. En cuanto sopla un poco de brisa o llega una espuma a la orilla, el niño no tiene fuerza ni envergadura de brazos para sujetar la tabla ni para girarla hacia la playa.",
+        "La proporción correcta busca una tabla que sea unos 30–40 cm más alta que el niño y lo bastante estrecha en el centro para que pueda abrazarla bajo el brazo sin que le arrastre por la arena."
+      ],
+      "table": {
+        "caption": "Guía rápida de medidas de softboard infantil según edad y peso del niño",
+        "headers": [
+          "Edad Aproximada",
+          "Peso del Niño",
+          "Medida Ideal",
+          "Volumen Recomendado"
+        ],
+        "rows": [
+          [
+            "5 – 7 años",
+            "18 – 25 kg",
+            "5'0\" – 5'8\"",
+            "30 – 38 litros"
+          ],
+          [
+            "8 – 10 años",
+            "26 – 38 kg",
+            "5'10\" – 6'4\"",
+            "38 – 48 litros"
+          ],
+          [
+            "11 – 13 años",
+            "39 – 52 kg",
+            "6'4\" – 6'8\"",
+            "48 – 58 litros"
+          ],
+          [
+            "14+ años (Junior alto)",
+            "53 – 65 kg",
+            "7'0\"",
+            "55 – 65 litros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-quillas-blandas-y-cantos",
+      "heading": "Seguridad en el agua: quillas blandas flexibles y cantos acolchados",
+      "level": 2,
+      "paragraphs": [
+        "En las primeras sesiones, los niños pasan mucho tiempo cayéndose cerca de la orilla, saltando sobre la tabla y rodeados de otros bañistas. Por eso es innegociable que la tabla sea de espuma (softboard) con cantos gruesos redondeados y que monte quillas blandas de goma o plástico flexible sin bordes afilados.",
+        "Evita por completo las tablas de fibra de vidrio o epoxi rígidas para niños que están empezando, incluso aunque sean baratas de segunda mano. Un golpe con la punta afilada o las quillas rígidas de una tabla tradicional puede cortar la piel con facilidad y quitarle las ganas de volver al agua."
+      ],
+      "callout": {
+        "label": "Supervisión y Uso de Invento",
+        "text": "Comprueba que el invento (leash) sea de la misma longitud que la tabla (unos 6 pies) y que la correa de tobillo ajuste bien en tobillos infantiles finos sin soltarse. En espumas de orilla con niños muy pequeños, muchos monitores prefieren que surfeen sin invento con el adulto al lado para evitar enredos en los pies."
+      }
+    },
+    {
+      "id": "cubierta-eva-vs-parafina-en-ninos",
+      "heading": "Cubierta acolchada sin cera o con un poco de parafina",
+      "level": 2,
+      "paragraphs": [
+        "Muchos softboards infantiles anuncian que no necesitan cera porque tienen superficie texturizada. Aunque es cierto que en seco ofrecen agarre, en el agua salada con bañador o neopreno mojado la espuma lisa suele resbalar cuando el niño intenta ponerse de pie rápido.",
+        "Para evitar resbalones frustrantes, aplica una capa ligera de parafina blanda especial para softboards (o cera de agua fría) en la zona donde apoya los pies. Recuerda también que el niño debe llevar siempre una licra de surf (rashguard) si surfea en bañador para evitar rozaduras en el pecho y la barriga contra la espuma."
+      ]
+    },
+    {
+      "id": "cuando-pasar-a-una-tabla-rigida",
+      "heading": "Cuándo dar el salto del corchopán infantil a una tabla evolutiva rígida",
+      "level": 2,
+      "paragraphs": [
+        "No hay prisa por abandonar la tabla de espuma. Mientras el niño siga aprendiendo a leer las series, a remar por su cuenta hacia el pico y a recorrer la pared de la ola en diagonal, el softboard sigue siendo su mejor aliado.",
+        "El momento de plantearse una tabla rígida (como un fish o shortboard junior adaptado) llega cuando ya gira con soltura arriba y abajo de la pared verde y empieza a notar que los cantos gruesos de la espuma le frenan en olas más verticales. Puedes ampliar criterios en nuestra guía general de <a href=\"/mejores-tablas-surf-principiantes/\">mejores tablas de surf para principiantes</a> o complementar su equilibrio en tierra con alguno de los <a href=\"/mejores-surfskates-entrenar-surf/\">mejores surfskates para entrenar surf</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos finales para acertar con la tabla de tu hijo",
+    "paragraphs": [
+      "Guíate siempre por el peso real del niño y su altura, nunca por tallas de adulto. Una 6'0\" o 6'6\" con buen volumen y quillas flexibles es la medida mágica para casi todos los niños entre 7 y 13 años.",
+      "No dejes la tabla de espuma al sol directo dentro del coche ni tumbada en la arena al mediodía: el calor extremo hincha el núcleo EPS y despega la cubierta exterior en una sola tarde."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una tabla de 6'0\" para dos hermanos de distinta edad (8 y 12 años)?",
+      "answer": "Sí, una 6'0\" o 6'4\" de unos 45–50 litros es un punto intermedio fantástico que el pequeño podrá usar como tabla muy estable y el mayor como tabla ágil para empezar a girar en olas verdes."
+    },
+    {
+      "question": "¿Se puede usar un bodyboard para que el niño aprenda a ponerse de pie?",
+      "answer": "No funciona bien: un bodyboard mide entre 38 y 42 pulgadas (1 metro), no tiene quillas ni estabilidad direccional y se hunde en cuanto intentan apoyar las rodillas o los pies."
+    },
+    {
+      "question": "¿Hay que poner cera (parafina) a las tablas de espuma de niños?",
+      "answer": "Sí es muy recomendable dar una capa fina en la zona de los pies, incluso en las que traen cubierta texturizada, porque mejora muchísimo la confianza al levantarse."
+    }
+  ],
+  "relatedSlugs": [
+    "catch-surf-odysea-log",
+    "mejores-surfskates-entrenar-surf",
+    "mejores-tablas-surf-principiantes",
+    "catch-surf-odysea-skipper"
+  ]
+}

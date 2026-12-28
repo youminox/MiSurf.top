@@ -1,0 +1,193 @@
+{
+  "id": 114,
+  "slug": "como-reparar-agujero-corte-neopreno-cola",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-neopreno-termicos",
+  "title": "Cómo Reparar un Corte o Uñazo en tu Neopreno con Cola Negra",
+  "metaDescription": "Tutorial paso a paso para arreglar cortes de quilla, uñazos y costuras abiertas en tu traje de surf usando cola de neopreno sin que vuelva a abrirse.",
+  "primaryKeyword": "como reparar neopreno surf",
+  "secondaryKeywords": [
+    "como reparar neopreno surf amazon",
+    "como reparar neopreno surf espana",
+    "como reparar neopreno surf latinoamerica",
+    "guia practica como reparar neopreno surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como reparar neopreno surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Mantenimiento y Reparación de Neopreno",
+    "skillLevel": "Todos los Niveles",
+    "waveOrTempRange": "Trajes 2 mm a 6 mm, Escarpines y Guantes",
+    "systemOrMaterial": "Adhesivo Policloropreno (Cola Negra) + Parche Termoadhesivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reparar un corte o uñazo en un traje de neopreno debes limpiar y secar la zona por completo, aplicar una capa fina de cola negra de neopreno en ambas caras del corte, esperar entre 5 y 10 minutos hasta que esté seca al tacto pero pegajosa, y presionar con fuerza los bordes enfrentados durante 30 segundos. Deja curar el traje 24 horas antes de volver al agua.",
+  "comparisonTable": {
+    "caption": "Qué tipo de reparación aplicar según el daño que tenga tu traje de surf",
+    "headers": [
+      "Tipo de Daño",
+      "Solución Recomendada",
+      "Tiempo de Curado",
+      "Durabilidad"
+    ],
+    "rows": [
+      [
+        "Uñazo superficial en pecho o piernas (smoothskin)",
+        "Cola negra de neopreno (policloropreno) en dos capas",
+        "12–24 horas",
+        "Alta, mantiene elasticidad original"
+      ],
+      [
+        "Corte limpio de quilla que atraviesa el tejido",
+        "Cola negra + parche interior de neopreno / cinta térmica",
+        "24 horas",
+        "Muy alta si se sella por dentro y fuera"
+      ],
+      [
+        "Costura GBS despegada en axila o entrepierna",
+        "Cola negra + refuerzo líquido Aquasure en punto de tensión",
+        "24 horas",
+        "Alta, frena la entrada de agua fría"
+      ],
+      [
+        "Rotura grande en rodillera o zona de flexión extrema",
+        "Parche de neopreno con plancha o reparación profesional cosida",
+        "24 horas",
+        "Media-alta según acabado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Black Witch Neoprene Repair Glue",
+      "badge": "Estándar del Surf",
+      "bestFor": "Arreglar uñazos, cortes limpios de quilla y grietas en goma lisa en minutos",
+      "priceRange": "9–14 € / $",
+      "keySpecs": [
+        "Adhesivo de contacto de policloropreno de color negro de secado rápido",
+        "Mantiene la elasticidad del traje sin crear costras rígidas",
+        "Tubo metálico de 28 g fácil de dosificar"
+      ],
+      "pros": [
+        "Acabado flexible que no roza la piel ni se parte al estirar el traje",
+        "Color negro discreto que disimula la reparación en casi cualquier neopreno"
+      ],
+      "cons": [
+        "Si se guarda mal cerrado en el coche, el tubo puede espesarse con los meses",
+        "Desprende olor fuerte a disolvente: aplicar siempre en lugar ventilado"
+      ],
+      "analysis": "Black Witch es el tubo de cola negra que todo surfista acaba teniendo en su caja de herramientas. A diferencia del pegamento instantáneo tipo Loctite —que cristaliza, vuelve rígido el neopreno y acaba rajando el tejido alrededor—, la cola de policloropreno vulcaniza en frío conservando la elasticidad de la goma. Aplicada siguiendo el tiempo de oreo correcto, deja la unión prácticamente tan fuerte como el panel original.",
+      "queryES": "Black Witch pegamento neopreno",
+      "queryUS": "Black Witch neoprene adhesive"
+    },
+    {
+      "name": "Gear Aid Aquasure NEO (antes McNett Seal Cement)",
+      "badge": "Para Costuras y Parches",
+      "bestFor": "Sellar costuras abiertas en escarpines, guantes y zonas de alta tensión",
+      "priceRange": "12–18 € / $",
+      "keySpecs": [
+        "Fórmula de neopreno líquido de alta adherencia con pincel aplicador",
+        "Apto para trajes, escarpines, licras y guantes de surf",
+        "Resistente al agua salada y a la abrasión"
+      ],
+      "pros": [
+        "El tapón con pincel facilita mucho rellenar costuras estrechas",
+        "Muy fiable para sellar uniones entre goma y suela en escarpines"
+      ],
+      "cons": [
+        "Tarda algo más en tirar que la Black Witch en cortes profundos",
+        "Bote algo más voluminoso para llevar en viajes ligeros"
+      ],
+      "analysis": "Gear Aid Aquasure NEO es la alternativa perfecta cuando el problema no es un simple uñazo, sino una costura de axila o un empeine de escarpín que empieza a filtrar agua helada. Su pincel integrado permite llegar al fondo de la unión y crear una capa sellante uniforme.",
+      "queryES": "Gear Aid Aquasure NEO pegamento neopreno",
+      "queryUS": "Gear Aid Aquasure NEO neoprene cement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-superglue",
+      "heading": "Por qué jamás debes usar superglue o silicona en tu traje",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente en el parking es intentar cerrar un uñazo rápido con cianoacrilato (superglue). Al secar, el superglue se convierte en un plástico duro y quebradizo: en cuanto te pones el traje y estiras el hombro o la rodilla, esa zona rígida actúa como una cuchilla y desgarra el neopreno sano alrededor.",
+        "Tampoco sirve la silicona doméstica, que no adhiere sobre la espuma de neopreno sometida a flexión constante en agua salada. Solo los adhesivos de contacto base policloropreno (cola negra) o uretano flexible mantienen la elasticidad necesaria para acompañar tus movimientos al remar."
+      ]
+    },
+    {
+      "id": "paso-a-paso-reparar-unazo-corte",
+      "heading": "Paso a paso: cómo pegar un corte o uñazo para que no se abra",
+      "level": 2,
+      "paragraphs": [
+        "La clave de una reparación invisible y definitiva no está en echar mucha cantidad de pegamento, sino en respetar la limpieza y el tiempo de evaporación del disolvente antes de juntar los bordes."
+      ],
+      "bullets": [
+        "1. Lava y seca al 100%: aclara la zona con agua dulce para quitar sal, arena y restos de parafina; deja secar el traje por completo al menos varias horas.",
+        "2. Abre ligeramente el corte: sujeta el neopreno doblándolo un poco para exponer las dos caras internas de la espuma rota.",
+        "3. Aplica cola en ambas caras: extiende una película fina y uniforme en ambos bordes con un palillo o la boquilla del tubo.",
+        "4. Espera de 5 a 10 minutos (paso crítico): no pegues de inmediato. Deja que el disolvente se evapore hasta que la cola parezca seca al tacto pero pegajosa.",
+        "5. Presiona con firmeza: junta ambos bordes alineados con precisión y aprieta con los dedos durante 30–45 segundos. Si el corte es largo, ve cerrándolo por tramos de dos centímetros.",
+        "6. Deja curar 24 horas: no estires la zona ni entres al agua hasta el día siguiente."
+      ],
+      "callout": {
+        "label": "Truco del Segundo Pase",
+        "text": "En cortes profundos donde la espuma absorbe parte de la primera capa, aplica una capa fina, espera 5 minutos, aplica una segunda capa muy ligera, espera otros 5 minutos y entonces une los bordes."
+      }
+    },
+    {
+      "id": "cortes-pasantes-y-parches-interiores",
+      "heading": "Cómo reforzar cortes pasantes de quilla o costuras abiertas",
+      "level": 2,
+      "paragraphs": [
+        "Si una quilla te ha hecho un corte que atraviesa tanto el forro exterior como el interior de un traje como el <a href=\"/oneill-hyperfreak-chest-zip/\">O'Neill Hyperfreak</a> o el <a href=\"/rip-curl-dawn-patrol-4-3/\">Rip Curl Dawn Patrol 4/3</a>, pegar solo los bordes puede no bastar si el corte mide más de tres centímetros.",
+        "En esos casos, tras pegar los bordes con cola negra, añade por la cara interior un parche de tela termoadhesiva para neopreno (Melco tape) aplicando calor moderado con una plancha protegida con papel de horno durante 10 segundos. Esto distribuye la tensión y evita que el corte vuelva a abrirse al desvestirte."
+      ]
+    },
+    {
+      "id": "como-prevenir-unazos-al-ponerse-traje",
+      "heading": "Cómo evitar uñazos al ponerte y quitarte el neopreno",
+      "level": 2,
+      "paragraphs": [
+        "Más de la mitad de las reparaciones en paneles de pecho y espalda no las causan las quillas, sino las propias uñas al tirar de la goma seca o húmeda en el parking. Cuando te vistas, utiliza siempre las yemas de los dedos y las palmas, nunca las puntas de los dedos.",
+        "Un truco clásico con trajes ajustados o con los <a href=\"/mejores-escarpines-neopreno-surf/\">mejores escarpines de neopreno</a> es meter primero una bolsa de plástico fina en el pie o la mano para que el tejido deslice sin tirones. Y si vas a renovar equipo pronto, revisa nuestra comparativa de <a href=\"/mejores-trajes-neopreno-surf/\">mejores trajes de neopreno</a> para valorar modelos con costuras selladas internamente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit básico de reparación de neopreno para llevar en la mochila",
+    "paragraphs": [
+      "Un tubo pequeño de Black Witch o Aquasure NEO cuesta alrededor de 10 € y puede alargar dos temporadas la vida útil de un traje de 300 €. Guárdalo en un lugar fresco —incluso en la nevera si vives en climas muy cálidos— con el tapón bien limpio para que no se seque entre usos.",
+      "Si el corte supera los 8–10 centímetros o afecta a la cremallera estanca del pecho, entonces sí merece la pena llevarlo a un taller especializado de reparación de neoprenos para que lo cosan en punto ciego y lo sellen con cinta líquida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tengo que esperar para surfear después de pegar el neopreno?",
+      "answer": "Lo ideal es esperar 24 horas completas para que el adhesivo vulcanice y alcance su máxima resistencia elástica. Si es una emergencia en un viaje, espera al menos 8 horas."
+    },
+    {
+      "question": "¿La cola negra sirve también para arreglar escarpines y guantes?",
+      "answer": "Sí, funciona perfectamente en escarpines, guantes y gorros de neopreno, tanto en cortes de la goma como en uniones despegadas con la suela."
+    },
+    {
+      "question": "¿Puedo pegar el neopreno si todavía está un poco húmedo?",
+      "answer": "No. La humedad impide que el adhesivo de policloropreno agarre y hará que el parche se suelte en el primer baño. El traje debe estar completamente seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-escarpines-neopreno-surf",
+    "mejores-trajes-neopreno-surf",
+    "oneill-hyperfreak-chest-zip",
+    "rip-curl-dawn-patrol-4-3"
+  ]
+}

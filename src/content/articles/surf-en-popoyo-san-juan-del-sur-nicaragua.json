@@ -1,0 +1,203 @@
+{
+  "id": 294,
+  "slug": "surf-en-popoyo-san-juan-del-sur-nicaragua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Popoyo y San Juan del Sur (Nicaragua): Viento Offshore Todo el Día",
+  "metaDescription": "El efecto del Lago Cocibolca que mantiene el mar limpio más de 300 días al año, spots para todos los niveles y tablas recomendadas.",
+  "primaryKeyword": "surf en popoyo nicaragua",
+  "secondaryKeywords": [
+    "surf en popoyo nicaragua amazon",
+    "surf en popoyo nicaragua espana",
+    "surf en popoyo nicaragua latinoamerica",
+    "guia practica surf en popoyo nicaragua"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en popoyo nicaragua\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "O'Neill Basic Skins Lycra UV50+",
+    "Mr. Zog's Sex Wax Tropical"
+  ],
+  "surfSpecBadge": {
+    "category": "Destino de Surf",
+    "skillLevel": "Todos los niveles según spot",
+    "waveOrTempRange": "Agua de 25 °C a 29 °C (viento offshore constante)",
+    "systemOrMaterial": "Bañador + Lycra UV50+ + Parafina tropical"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La costa pacífica sur de Nicaragua (Popoyo y San Juan del Sur) disfruta de viento terral (offshore) más de 300 días al año gracias al corredor térmico entre el Lago Cocibolca y el océano. Con agua cálida entre 25 °C y 29 °C (salvo ligeros afloramientos frescos en febrero-marzo), basta con bañador, lycra solar UV50+ y un shortboard o fish versátil para aprovechar sus beachbreaks y reefs.",
+  "comparisonTable": {
+    "caption": "Spots imprescindibles entre Popoyo y San Juan del Sur (Rivas, Nicaragua)",
+    "headers": [
+      "Spot (Nicaragua)",
+      "Tipo de Ola y Fondo",
+      "Marea Ideal",
+      "Nivel Recomendado"
+    ],
+    "rows": [
+      [
+        "Popoyo Main Break",
+        "A-frame (izquierda y derecha) sobre reef plano",
+        "Media subiendo a alta",
+        "Intermedio y Avanzado"
+      ],
+      [
+        "Playa Santana",
+        "Beachbreak rápido, hueco y tubero",
+        "Todas las mareas (mejor media)",
+        "Intermedio y Avanzado"
+      ],
+      [
+        "Playa Guasacate / Beginners Bay",
+        "Beachbreak suave y noble de arena",
+        "Baja a media",
+        "Principiante e Intermedio"
+      ],
+      [
+        "Playa Maderas (San Juan del Sur)",
+        "Beachbreak constante con picos de derecha/izquierda",
+        "Media a alta",
+        "Principiante a Avanzado"
+      ],
+      [
+        "Playa Hermosa",
+        "Playa amplia con múltiples picos de arena",
+        "Todas las mareas",
+        "Todos los niveles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Basic Skins Camiseta de Surf UV50+ Manga Larga",
+      "badge": "Escudo Solar y Viento",
+      "bestFor": "Evitar quemaduras y enfriamiento por viento offshore fuerte",
+      "priceRange": "32–44 €/$",
+      "keySpecs": [
+        "Protección solar UPF 50+",
+        "Tejido elástico de secado rápido",
+        "Costuras planas antirozaduras",
+        "Ajuste ceñido que no flamea con viento"
+      ],
+      "pros": [
+        "Protege de la radiación intensa en sesiones de mediodía",
+        "Corta ligeramente la sensación térmica cuando el offshore sopla fuerte",
+        "Evita irritación en el pecho con la cera tropical"
+      ],
+      "cons": [
+        "En febrero-marzo si hay afloramiento frío (21 °C) puede quedarse justa",
+        "Requiere enjuague tras cada baño"
+      ],
+      "analysis": "Aunque Nicaragua es puro trópico, el viento offshore constante puede enfriar la piel mojada mientras esperas en el pico, y el sol pega vertical desde media mañana. Una lycra UV50+ de manga larga te permite alargar la sesión hasta la tarde sin quemarte.",
+      "queryES": "camiseta surf oneill basic skins uv50",
+      "queryUS": "oneill basic skins upf 50 long sleeve rash guard"
+    },
+    {
+      "name": "Mr. Zog's Sex Wax Tropical (Pack 3)",
+      "badge": "Agarre en Agua Cálida",
+      "bestFor": "Mantener tracción firme sobre el deck a 28 °C",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Fórmula Tropical extra dura (> 24 °C)",
+        "No se derrite fácilmente bajo el sol",
+        "Textura firme para olas rápidas",
+        "Formato compacto de viaje"
+      ],
+      "pros": [
+        "Aguanta sesiones largas sin volverse pastosa",
+        "Fácil de aplicar sobre capa base",
+        "Económica para llevar de repuesto en el boardbag"
+      ],
+      "cons": [
+        "Puede resultar dura si hay un día puntual de upwelling frío",
+        "Conviene guardar la tabla a la sombra entre baños"
+      ],
+      "analysis": "En playas expuestas al viento seco de Rivas, una cera blanda se convierte en aceite antes de que entres al agua. Llevar varias pastillas de fórmula Tropical asegura agarre sólido en los drops verticales de Santana o Popoyo.",
+      "queryES": "parafina surf sex wax tropical",
+      "queryUS": "mr zogs sex wax tropical"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fenomeno-lago-cocibolca-viento-offshore",
+      "heading": "El Secreto de Nicaragua: Por Qué Hay Viento Offshore Todo el Día",
+      "level": 2,
+      "paragraphs": [
+        "En casi todo el mundo, la brisa marina (onshore) arruina las olas a partir de las diez de la mañana. En el istmo de Rivas, al sur de Nicaragua, ocurre un fenómeno geográfico único: el enorme Lago Cocibolca (Lago de Nicaragua) está separado del Pacífico por apenas veinte kilómetros de tierra baja.",
+        "El contraste térmico y los vientos alisios del Caribe cruzan el lago y salen hacia el océano Pacífico como un viento terral limpio (offshore) durante más de 300 días al año. Eso permite entrar al agua a las dos de la tarde y encontrar tubos perfectos y paredes peinadas como si fuera el amanecer."
+      ],
+      "bullets": [
+        "Estación seca (noviembre a abril): offshore más fuerte y constante, agua ocasionalmente más fresca (21–24 °C en febrero-marzo por afloramiento).",
+        "Estación verde (mayo a octubre): swells del sur más grandes, viento más suave y agua muy cálida (27–29 °C)."
+      ]
+    },
+    {
+      "id": "popoyo-santana-y-guasacate",
+      "heading": "Zona Norte: Popoyo Main Break, Santana y Guasacate",
+      "level": 2,
+      "paragraphs": [
+        "La región de Tola y Popoyo ofrece una variedad brutal en apenas diez minutos de camino. Popoyo Main Break es un reef plano que lanza una izquierda y una derecha en pico A-frame muy consistentes, mientras que a pocos minutos hacia el sur Playa Santana entrega tubos rápidos sobre fondo de arena.",
+        "Si viajas con nivel de iniciación o quieres un baño relajado en marea baja, Beginners Bay y Playa Guasacate ofrecen olas nobles sin el estrés del reef. Para acertar con la marea exacta de cada pico, lleva contigo uno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> y analiza los periodos del swell en <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>."
+      ],
+      "callout": {
+        "label": "Nota Térmica de Estación Seca",
+        "text": "Si viajas entre enero y marzo, mete un top de neopreno de 1,5 mm o un chaleco térmico por si coincide un episodio de upwelling (agua fría de fondo) combinado con viento fuerte."
+      }
+    },
+    {
+      "id": "san-juan-del-sur-maderas-y-hermosa",
+      "heading": "Zona Sur: San Juan del Sur, Playa Maderas y Playa Hermosa",
+      "level": 2,
+      "paragraphs": [
+        "Más al sur, San Juan del Sur sirve como base animada con restaurantes y alquiler de tablas, conectada por pistas de tierra con varias bahías excelentes. Playa Maderas es la más popular: un beachbreak escénico con una roca icónica en el centro que divide picos para todos los niveles.",
+        "Si buscas menos gente y más espacio, Playa Hermosa ofrece kilómetros de arena con múltiples bancos donde siempre hay una ola sola, aunque conviene respetar las corrientes en marea vaciante repasando <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>. En días de viento muy seco, proteger los oídos con <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a> también evita irritaciones."
+      ]
+    },
+    {
+      "id": "que-tablas-llevar-a-nicaragua",
+      "heading": "Quiver Recomendado para Exprimir Rivas",
+      "level": 2,
+      "paragraphs": [
+        "Debido a que el viento offshore frena ligeramente el labio de la ola y hace los drops un poco más verticales, una tabla con un pelín de rocker en la punta y buen agarre en la cola funciona de maravilla. Tu shortboard diario (26–32 L según peso) cubre el 80 % de los baños.",
+        "Añade un fish o groveler para días pequeños de noviembre a enero, o un step-up si planeas acercarte a Outer Reef en Popoyo cuando el swell del sur supera los tres metros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipaje Ligero para Surfear en Nicaragua",
+    "paragraphs": [
+      "Viajar a Nicaragua es sinónimo de maleta ligera: dos bañadores cómodos, una lycra UV50+ de manga larga, crema solar resistente al agua (zinc para cara y nariz) y parafina tropical dura.",
+      "No olvides un juego de quillas de repuesto y un invento nuevo de 6'0\" o 6'5\" mm; en las playas más remotas de Tola puede ser caro o difícil encontrar exactamente tu modelo de quilla si rompes una contra el reef."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta traje de neopreno en Popoyo o San Juan del Sur?",
+      "answer": "La mayor parte del año se surfea en bañador y lycra (26–29 °C). Únicamente entre enero y marzo puede bajar puntualmente a 21–23 °C por vientos fuertes, donde un top de neopreno de 1,5 mm se agradece."
+    },
+    {
+      "question": "¿Cuál es la mejor época para ir a Nicaragua según el nivel?",
+      "answer": "De noviembre a marzo las olas son más pequeñas y limpias, perfectas para principiantes e intermedios. De mayo a octubre entran marejadas del sur más grandes y potentes para surfistas intermedios-avanzados."
+    },
+    {
+      "question": "¿Es difícil llegar a las playas desde San Juan del Sur o Popoyo?",
+      "answer": "Desde San Juan del Sur salen shuttles diarios a Maderas y Hermosa en 20–30 minutos. En Popoyo conviene alojarse cerca de Guasacate o Santana, o alquilar moto/4x4 en época de lluvias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

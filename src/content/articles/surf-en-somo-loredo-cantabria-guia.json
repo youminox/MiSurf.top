@@ -1,0 +1,197 @@
+{
+  "id": 190,
+  "slug": "surf-en-somo-loredo-cantabria-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Somo y Loredo (Cantabria): Olas, Mareas y Neopreno",
+  "metaDescription": "Todo sobre la primera reserva de surf de España: zonas para principiantes, picos de barra, mejor época del año y equipo necesario.",
+  "primaryKeyword": "surf en somo cantabria guia",
+  "secondaryKeywords": [
+    "surf en somo cantabria guia amazon",
+    "surf en somo cantabria guia espana",
+    "surf en somo cantabria guia latinoamerica",
+    "guia practica surf en somo cantabria guia"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en somo cantabria guia\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Rip Curl Search GPS 2 / Garmin Instinct Surf",
+    "SurfEars 3.0 Tapones de Oídos"
+  ],
+  "surfSpecBadge": {
+    "category": "Guía de Spot — Cantabria",
+    "skillLevel": "Todos los niveles (Iniciación a Avanzado)",
+    "waveOrTempRange": "Agua 12 °C (invierno) a 21 °C (verano) · Swell NO/N",
+    "systemOrMaterial": "Playa de arena de 4 km · Picos de barra y El Puntal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Somo y Loredo forman un arenal continuo de casi 4 kilómetros en la bahía de Santander y constituyen la primera Reserva de Surf de España. Su orientación abierta al Cantábrico capta casi cualquier marejada del norte y noroeste, ofreciendo desde espumas suaves para principiantes en El Puntal y la zona central hasta picos huecos y rápidos frente a las dunas de Somo y el Barco en Loredo cuando entran periodos de 12 segundos o más.",
+  "comparisonTable": {
+    "caption": "Zonas principales del arenal de Somo–Loredo según nivel, marea y condiciones",
+    "headers": [
+      "Sector",
+      "Nivel Ideal",
+      "Mejor Marea",
+      "Tipo de Ola y Características"
+    ],
+    "rows": [
+      [
+        "El Puntal (extremo oeste)",
+        "Iniciación y Longboard",
+        "Media subiendo a alta",
+        "Más resguardado del mar grande; olas ordenadas y largas cuando entra mucho mar"
+      ],
+      [
+        "Somo Centro (frente al pueblo)",
+        "Iniciación e Intermedio",
+        "Todas (mejor media)",
+        "Bancos de arena cambiantes con picos de izquierdas y derechas accesibles"
+      ],
+      [
+        "Las Dunas / Camping",
+        "Intermedio y Avanzado",
+        "Baja a media subiendo",
+        "Picos de barra más potentes y huecos con menos masificación que el centro"
+      ],
+      [
+        "Loredo / El Barco",
+        "Intermedio y Avanzado",
+        "Media a baja",
+        "Paredes más rápidas, tubos puntuales en otoño-invierno con buen fondo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rip Curl Search GPS 2 / Reloj de Mareas Surf",
+      "badge": "Control de Mareas",
+      "bestFor": "Controlar los coeficientes de marea y el punto exacto de pleamar en la bahía",
+      "priceRange": "180–260 € / $",
+      "keySpecs": [
+        "Tablas de mareas locales preinstaladas (incluye Santander/Somo)",
+        "Registro GPS de olas cogidas, velocidad punta y distancia remada",
+        "Resistencia al agua 100 m y carcasa ligera sellada",
+        "Sincronización rápida con app móvil"
+      ],
+      "pros": [
+        "En Somo los bancos cambian mucho entre marea baja y alta: ver la curva en la muñeca evita entrar fuera de punto",
+        "Muy útil para controlar la duración real de las sesiones en invierno",
+        "Pantalla de alto contraste legible incluso con sol o niebla"
+      ],
+      "cons": [
+        "Requiere carga semanal si usas el GPS en cada baño",
+        "Precio superior al de un reloj de mareas digital básico sin GPS"
+      ],
+      "analysis": "En un beach break tan amplio y dependiente de la marea como Somo-Loredo, entrar dos horas antes o después cambia por completo el tamaño y la forma de los picos. Contar con uno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> te permite saber de un vistazo cuánto falta para el repunte o la bajamar sin tener que salir del agua a mirar el móvil.",
+      "queryES": "Rip Curl Search GPS 2 reloj surf",
+      "queryUS": "Rip Curl Search GPS 2 surf watch"
+    },
+    {
+      "name": "SurfEars 3.0 Tapones de Oídos para Surf",
+      "badge": "Salud Auditiva",
+      "bestFor": "Proteger los oídos del agua fría (12 °C) y el viento nordeste de Cantabria",
+      "priceRange": "50–60 € / $",
+      "keySpecs": [
+        "Malla acústica que deja pasar el sonido y bloquea agua y aire frío",
+        "Varias tallas de puntas de silicona y aletas intercambiables",
+        "Cordón de seguridad incluido para no perderlos en revolcones",
+        "Estuche rígido ventilado"
+      ],
+      "pros": [
+        "Previenen el oído de surfista (exostosis), muy común en el Cantábrico",
+        "Permiten escuchar con claridad a otros surfistas en picos concurridos como Somo centro",
+        "Ajuste muy cómodo incluso bajo capucha o gorro de neopreno"
+      ],
+      "cons": [
+        "Precio más alto que tapones de silicona básicos",
+        "Hay que aclararlos con agua dulce tras el baño para mantener limpia la malla"
+      ],
+      "analysis": "El agua del Cantábrico entre noviembre y mayo oscila entre 12 °C y 14 °C, y los vientos fríos del norte aceleran la aparición de exostosis en surfistas habituales de Somo y Loredo. Los <a href=\"/tapones-oidos-surf-surfears/\">tapones de oídos SurfEars</a> bloquean la entrada de agua helada sin aislarte acústicamente del entorno, algo clave en un pico con escuelas y bastante ambiente en el agua.",
+      "queryES": "SurfEars 3.0 tapones surf",
+      "queryUS": "SurfEars 3.0 surf earplugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geografia-y-bancos-de-arena",
+      "heading": "Cómo funciona el arenal de Somo y Loredo",
+      "level": 2,
+      "paragraphs": [
+        "La playa de Somo-Loredo se extiende de oeste a este desde la lengua de arena de El Puntal (justo frente a la ciudad de Santander) hasta los acantilados de Loredo. Al ser un fondo 100% de arena muy expuesto al Atlántico, es uno de los spots más consistentes del norte de España: casi siempre hay alguna ola surfeable incluso en pleno verano.",
+        "La calidad de las olas depende de cómo las corrientes de invierno hayan colocado los bancos de arena. Cuando las barras están bien formadas, la bahía ofrece picos múltiples repartidos a lo largo de cuatro kilómetros, lo que permite caminar apenas diez minutos hacia las dunas para encontrar picos mucho más vacíos que los situados frente al paseo marítimo."
+      ]
+    },
+    {
+      "id": "mejor-epoca-prevision-y-vientos",
+      "heading": "Mejor época del año, viento ideal y lectura de partes",
+      "level": 2,
+      "paragraphs": [
+        "De junio a septiembre predominan marejadas pequeñas y medianas (0,5 a 1,2 m) con periodos cortos de 7 a 10 segundos, ideales para principiantes, longboard y tablas híbridas. Entre octubre y abril entran los swells potentes del Atlántico norte con periodos de 12 a 16 segundos que encienden los picos exteriores y generan tubos rápidos en Loredo y las Dunas.",
+        "El viento óptimo es el sur o suroeste (terral / offshore), que alisa la pared de la ola. Con vientos moderados del noroeste o norte el mar se desordena rápido, aunque en días de temporal grande la zona de El Puntal y la esquina oeste de Somo suelen quedar algo más protegidas gracias a la orientación de la bahía. Si quieres afinar tus previsiones antes de viajar, revisa nuestra guía para <a href=\"/como-leer-windguru-partes-olas-surf/\">leer Windguru y partes de olas</a>."
+      ],
+      "callout": {
+        "label": "Seguridad con Corrientes",
+        "text": "Con marea media bajando y swell superior a 1,5 metros, se forman canales de corriente (rip currents) visibles entre los bancos de arena, especialmente hacia El Puntal y Loredo. Si te atrapa una corriente hacia fuera, mantén la calma y rema en paralelo a la playa siguiendo los pasos de nuestra guía sobre <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>."
+      }
+    },
+    {
+      "id": "neopreno-por-estaciones-cantabria",
+      "heading": "Qué neopreno necesitas en Somo según el mes",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura del agua en Cantabria varía notablemente entre el invierno y finales de verano, por lo que conviene ajustar el grosor del traje para no pasar frío ni asarte remando:"
+      ],
+      "bullets": [
+        "Invierno (diciembre a abril, 12–13,5 °C): imprescindible un 4/3 mm bien sellado (GBS) con escarpines de 3 a 5 mm; en días de viento norte frío se agradece gorro.",
+        "Primavera y otoño (mayo-junio y octubre-noviembre, 14–17 °C): un 4/3 mm cómodo sin escarpines en días soleados, o un 3/2 mm de gama alta si no eres friolero.",
+        "Verano (julio a septiembre, 19–21 °C): traje 3/2 mm o shorty de 2 mm en agosto durante las horas centrales del día."
+      ]
+    },
+    {
+      "id": "logistica-parking-y-tablas-recomendadas",
+      "heading": "Logística en tierra y qué tabla llevar en el coche",
+      "level": 2,
+      "paragraphs": [
+        "Somo cuenta con aparcamiento amplio junto a la playa, duchas públicas operativas gran parte del año y numerosas escuelas, tiendas de alquiler y talleres de reparación a pie de calle. En julio y agosto conviene madrugar antes de las 10:00 para aparcar cerca del centro, o desplazarse directamente hacia el aparcamiento de Loredo y la zona de las dunas.",
+        "En cuanto al quiver, Somo premia las tablas versátiles. En verano y días pequeños, un softboard de 7'0\" a 8'0\", un longboard o un fish con buen volumen te garantizarán coger decenas de olas. Para otoño e invierno con marea media, un shortboard all-round o un step-up ligero te dará el control necesario en las bajadas más verticales de las barras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo esencial para exprimir un fin de semana en Somo y Loredo",
+    "paragraphs": [
+      "Si planeas una escapada de surf a Cantabria fuera de julio y agosto, mete en el maletero un buen neopreno 4/3 mm, escarpines por si refresca al amanecer, parafina de agua fría/templada (Cool/Cold) y un poncho cambiador grueso para el viento del aparcamiento.",
+      "Llevar tapones de oídos y consultar la tabla de mareas antes de bajar a la arena te permitirá elegir el sector exacto del arenal que mejor esté rompiendo en cada franja horaria."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor marea para surfear en Somo?",
+      "answer": "En general, la marea media subiendo suele ser la más noble y ordenada en casi todo el arenal. Con marea muy baja las olas tienden a cerrar rápido (cerrotes) si el periodo es alto, y con marea muy alta en verano la ola pierde fuerza en la orilla."
+    },
+    {
+      "question": "¿Hay demasiada gente en el agua en Somo?",
+      "answer": "Frente al pueblo (Somo centro) hay bastante concentración de escuelas y surfistas los fines de semana y en verano. Sin embargo, caminando apenas 10 o 15 minutos hacia la zona de las dunas en dirección Loredo suele haber picos muy buenos con mucha menos gente."
+    },
+    {
+      "question": "¿Se puede ir en transporte público desde Santander?",
+      "answer": "Sí, las lanchas tradicionales (Los Reginas) cruzan la bahía desde el centro de Santander hasta el embarcadero de Somo en unos 15–20 minutos, dejándote a pocos minutos a pie de la playa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

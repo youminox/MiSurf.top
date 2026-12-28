@@ -1,0 +1,167 @@
+{
+  "id": 54,
+  "slug": "como-reparar-toque-ding-tabla-surf-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "Cómo Reparar un Toque (Ding) en tu Tabla de Surf Paso a Paso",
+  "metaDescription": "Guía completa de diagnóstico, secado del núcleo, saneado, aplicación de resina solar UV y lijado progresivo hasta dejarlo estanco.",
+  "primaryKeyword": "como reparar toque ding tabla surf",
+  "secondaryKeywords": [
+    "como reparar toque ding tabla surf amazon",
+    "como reparar toque ding tabla surf espana",
+    "como reparar toque ding tabla surf latinoamerica",
+    "guia practica como reparar toque ding tabla surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como reparar toque ding tabla surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Reparación de Tablas (Ding Repair)",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Compatible con Poliuretano (PU) y Epoxy (EPS)",
+    "systemOrMaterial": "Resina Solar UV + Fibra de vidrio picada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reparar un toque (ding) en casa, deja secar la tabla por completo si entró agua (1 a 3 días en lugar cálido y ventilado), retira los fragmentos de fibra suelta con un cúter, lija suavemente los bordes del golpe, identifica si tu tabla es de poliéster o epoxy para usar la resina compatible (nunca poliéster sobre EPS), aplica resina solar UV en capas finas a la sombra, cúbrela con plástico transparente y expón al sol 3–5 minutos antes de lijar al agua.",
+  "comparisonTable": {
+    "caption": "Compatibilidad crítica de resinas según el núcleo y construcción de tu tabla",
+    "headers": [
+      "Tipo de tabla",
+      "Núcleo interno",
+      "Resina compatible",
+      "Qué pasa si te equivocas"
+    ],
+    "rows": [
+      [
+        "Poliéster tradicional (PU)",
+        "Espuma de poliuretano (con alma de madera)",
+        "Resina Poliéster o Resina Epoxy",
+        "La epoxy pega bien en PU, pero el PU es más rápido y económico"
+      ],
+      [
+        "Epoxy / EPS (Ej. Torq, NSP, Firewire)",
+        "Poliestireno expandido (corcho blanco)",
+        "ÚNICAMENTE Resina Epoxy",
+        "La resina poliéster derrite y devora el núcleo EPS al instante"
+      ],
+      [
+        "Softboard (Corchopán)",
+        "Espuma EPS/PE laminada",
+        "Pegamento caliente / Epoxy flexible / Cola marina",
+        "Las resinas rígidas se agrietan al flexar la espuma"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Solarez Epoxy Ding Repair Kit (2 oz)",
+      "badge": "Universal Seguro PU y Epoxy",
+      "bestFor": "Reparaciones rápidas y estancas en casa o surftrips sin riesgo de derretir núcleos EPS",
+      "category": "Kit Reparación Solar UV",
+      "priceRange": "16–24 € / $",
+      "keySpecs": [
+        "Resina Epoxy UV mezclada con fibra de vidrio picada de refuerzo",
+        "Curado total en 3–5 minutos bajo luz solar directa (UV)",
+        "Compatible de forma segura tanto con tablas Epoxy (EPS) como Poliéster (PU)",
+        "Incluye lija de doble grano y espátula aplicadora en tubo de 2 oz (59 ml)"
+      ],
+      "pros": [
+        "Elimina el riesgo de equivocarte y derretir una tabla EPS con poliéster",
+        "No requiere mezclar catalizador en proporciones exactas ni esperar horas",
+        "Acabado muy duro y estanco ideal para toques en cantos, punta o cola"
+      ],
+      "cons": [
+        "Si el toque es muy profundo requiere rellenar antes con masilla ligera o Q-Cell",
+        "En días muy nublados tarda más en curar por falta de radiación UV"
+      ],
+      "analysis": "El tubo de Solarez Epoxy es la opción más inteligente para el botiquín de cualquier surfista porque sirve tanto para tablas de poliéster tradicionales como para tablas modernas de epoxy/EPS sin riesgo de accidente químico. Al venir premezclada con fibra picada y activarse solo con radiación ultravioleta, puedes moldear la reparación con calma a la sombra y endurecerla en tres minutos al sol. Amplía detalles en nuestra guía de <a href=\"/kits-reparacion-tablas-surf-solarez/\">kits de reparación Solarez</a> y en <a href=\"/solarez-epoxy-vs-polyester/\">Solarez Epoxy vs Polyester</a>.",
+      "queryES": "Solarez Epoxy Ding Repair Kit reparacion tabla surf",
+      "queryUS": "Solarez Epoxy ding repair kit 2 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-prueba-de-la-una-y-succion",
+      "heading": "Paso 1: Diagnóstico — cuándo necesita reparación urgente y cuándo es solo estético",
+      "level": 2,
+      "paragraphs": [
+        "No todo golpe requiere sacar la resina. Si ves una marca blanca interna en la fibra (spider crack o golpe de presión en el deck) pero al pasar la uña por encima la superficie sigue completamente lisa y sin escalón ni grieta abierta, el laminado sigue estanco y puedes seguir surfeando vigilándolo.",
+        "En cambio, si la uña se engancha en una fisura, falta un trozo de resina o notas olor a espuma húmeda y burbujitas al presionar suavemente con el dedo o hacer una ligera succión, ha entrado agua y debes reparar antes del próximo baño. Seguir surfeando con una grieta abierta pudre el núcleo, amarillea la espuma y multiplica el peso de la tabla."
+      ]
+    },
+    {
+      "id": "secado-y-saneado-del-golpe",
+      "heading": "Paso 2: Secado completo del núcleo y saneado de bordes",
+      "level": 2,
+      "paragraphs": [
+        "Si el toque ocurrió en el agua y la tabla absorbió humedad, jamás la selles en húmedo: atraparías el agua dentro y la presión del calor acabará reventando la reparación. Coloca la tabla en un lugar seco, a la sombra y bien ventilado con el golpe mirando hacia abajo durante 24 a 72 horas (en tablas EPS puede tardar algo más) hasta que no salga ni una gota ni humedad al tacto.",
+        "Una vez seca, limpia la zona de parafina usando alcohol isopropílico o siguiendo los pasos de <a href=\"/como-quitar-parafina-vieja-tabla-surf/\">cómo quitar la parafina vieja</a>. Después, con un cúter afilado recorta los hilillos de fibra de vidrio suelta o levantada y pasa una lija de grano 120–180 alrededor del cráter (unos 2 cm por fuera) para crear rugosidad donde agarre la nueva resina."
+      ],
+      "callout": {
+        "label": "Regla de Oro Química",
+        "text": "Si no estás 100 % seguro de si tu tabla es Poliéster (PU) o Epoxy (EPS), utiliza siempre resina Epoxy. La resina Epoxy pega perfectamente sobre ambos materiales; la de poliéster destruye el núcleo EPS."
+      }
+    },
+    {
+      "id": "aplicacion-de-resina-solar-uv-y-plastico",
+      "heading": "Paso 3: Aplicación a la sombra y el truco de la lámina de plástico",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja siempre dentro de casa o a la sombra total para que la resina solar UV no empiece a endurecer antes de tiempo. Rellena el hueco saneado con la masilla/resina dejando un ligero sobrante de apenas un milímetro por encima del nivel de la tabla.",
+        "El secreto para evitar horas de lijado posterior es cubrir inmediatamente la resina húmeda con un trozo de plástico transparente limpio (como un trozo de bolsa de congelar o film de acetato) y estirarlo con cinta de carrocero siguiendo la curva del canto o del deck. El plástico moldea la resina exactamente con la forma de tu tabla, expulsa burbujas de aire y deja una superficie casi lisa lista para curar."
+      ],
+      "bullets": [
+        "Saca la tabla al sol directo con el plástico puesto durante 3 a 5 minutos hasta que la resina esté dura como una piedra.",
+        "En días nublados, déjala 10–15 minutos o utiliza una linterna UV específica.",
+        "Retira el plástico una vez que la resina se haya enfriado tras el curado."
+      ]
+    },
+    {
+      "id": "lijado-progresivo-hasta-dejarlo-estanco",
+      "heading": "Paso 4: Lijado progresivo (grano 120 -> 220 -> 400 al agua)",
+      "level": 2,
+      "paragraphs": [
+        "Al quitar el plástico, te quedará un pequeño reborde alrededor del parche. Envuelve una lija de grano medio (120 o 180) alrededor de un taco de goma o madera plano —nunca lijes solo con la punta de los dedos o crearás surcos— y rebaja suavemente el sobrante hasta nivelar con el laminado original, procurando no comer la fibra sana de alrededor.",
+        "Pasa después a grano 220 en seco para borrar las rayas gruesas y remata con lija al agua de grano 400 o 600 humedecida en un cuenco con agua limpia. Al pasar la mano con los ojos cerrados no deberías notar ningún escalón."
+      ]
+    },
+    {
+      "id": "cuando-llevarla-al-shaper",
+      "heading": "Cuándo NO hacerlo en casa y acudir a un taller profesional",
+      "level": 2,
+      "paragraphs": [
+        "Los kits solares caseros resuelven de maravilla el 80 % de los toques cotidianos en cantos, nariz o cola menores al tamaño de una moneda o un huevo. Sin embargo, si se ha arrancado un cajetín de quillas (FCS II o Futures), si la tabla tiene una grieta transversal que afecta al alma (stringer) o si es un agujero grande con espuma hundida en el deck, llévala a un taller de reparación profesional: reconstruir la estructura interna requiere tela de fibra tejida en varias capas y resina catalizada de taller."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tapar un toque urgente en la playa con cinta americana (duct tape) para seguir surfeando?",
+      "answer": "Solo como emergencia puntual si es un golpe pequeño y quieres terminar ese baño concreto o estás en un viaje sin kit, usando cinta impermeable aluminizada o adhesivo de aluminio/Ding Tape tras secar la zona. Al llegar a casa, retírala y repara con resina real."
+    },
+    {
+      "question": "¿Por qué la resina sigue pegajosa después de ponerla al sol?",
+      "answer": "La resina de poliéster sin parafina añadida (lamination resin) cura pegajosa en contacto con el oxígeno, y algunas resinas epoxy también dejan una capa superficial cerosa si no se cubren con plástico durante el curado. Limpia esa fina película con alcohol o líjala suavemente tras asegurarte de que debajo está dura."
+    },
+    {
+      "question": "¿Cuánto cuesta reparar un toque pequeño en un taller frente a hacerlo en casa?",
+      "answer": "Un toque sencillo en taller suele costar entre 25 y 45 €/$ y tarda varios días. Un tubo de Solarez de 20 €/$ te da para entre 6 y 10 reparaciones pequeñas en menos de media hora."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-epoxy-vs-polyester"
+  ]
+}

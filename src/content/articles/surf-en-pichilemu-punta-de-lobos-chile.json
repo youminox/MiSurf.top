@@ -1,0 +1,192 @@
+{
+  "id": 284,
+  "slug": "surf-en-pichilemu-punta-de-lobos-chile",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Pichilemu y Punta de Lobos (Chile): Aguas Frías y Swell Sur",
+  "metaDescription": "Guía de equipamiento 4/3 y 5/4 mm, escarpines y diferenciación entre La Puntilla/Infiernillo y el acantilado de Punta de Lobos.",
+  "primaryKeyword": "surf en pichilemu punta de lobos chile",
+  "secondaryKeywords": [
+    "surf en pichilemu punta de lobos chile amazon",
+    "surf en pichilemu punta de lobos chile espana",
+    "surf en pichilemu punta de lobos chile latinoamerica",
+    "guia practica surf en pichilemu punta de lobos chile"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en pichilemu punta de lobos chile\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "O'Neill Psycho Tech 5/4 Hooded",
+    "SurfEars 3.0 Tapones Oído Surf"
+  ],
+  "surfSpecBadge": {
+    "category": "Destino de Surf",
+    "skillLevel": "Intermedio a Experto (según spot)",
+    "waveOrTempRange": "Agua fría de 11 °C a 15 °C todo el año",
+    "systemOrMaterial": "Neopreno 4/3 o 5/4 con capucha + Escarpines 3–5 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pichilemu es la capital del surf chileno gracias a sus izquierdas interminables alimentadas por swells del Pacífico Sur y la corriente fría de Humboldt. Debido a que el agua oscila entre 11 °C en invierno y 15 °C en verano, es imprescindible surfear con traje 4/3 mm sellado en época cálida y 5/4 mm con capucha y escarpines de 3–5 mm entre mayo y octubre.",
+  "comparisonTable": {
+    "caption": "Spots clave de Pichilemu: nivel técnico, acceso y equipamiento térmico",
+    "headers": [
+      "Spot en Pichilemu",
+      "Tipo de Ola y Fondo",
+      "Nivel Recomendado",
+      "Neopreno y Accesorios"
+    ],
+    "rows": [
+      [
+        "La Puntilla",
+        "Izquierda larga y amigable sobre arena",
+        "Principiante e Intermedio",
+        "4/3 mm verano / 5/4 mm invierno + escarpines"
+      ],
+      [
+        "Infiernillo",
+        "Izquierda más rápida y vertical sobre roca/arena",
+        "Intermedio y Avanzado",
+        "4/3 mm sellado + escarpines obligatorios"
+      ],
+      [
+        "Punta de Lobos (El Diamante)",
+        "Point break de clase mundial frente a morros",
+        "Avanzado y Experto (en días grandes)",
+        "5/4 mm con capucha + botas 5 mm + tapones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Psycho Tech 5/4 mm Hooded Chest Zip",
+      "badge": "Armadura para Invierno Chileno",
+      "bestFor": "Punta de Lobos y sesiones largas con viento sur",
+      "priceRange": "410–480 €/$",
+      "keySpecs": [
+        "Neopreno TechnoButter 3 y 3X de alta elasticidad",
+        "Capucha integrada con visera antigoteo",
+        "Costuras selladas con fluido externo (Single Fluid Seam Weld)",
+        "Forro interno TechnoButter Firewall térmico"
+      ],
+      "pros": [
+        "Retención de calor sobresaliente en aguas de 11–13 °C",
+        "Permite remar en Punta de Lobos sin rigidez en hombros",
+        "La capucha integrada evita filtraciones por la nuca al hacer patos"
+      ],
+      "cons": [
+        "Precio elevado de gama alta",
+        "Demasiado caluroso si viajas en pleno enero sin viento"
+      ],
+      "analysis": "En Punta de Lobos las remadas para remontar el point son largas y el agua rara vez supera los 14 °C. Un 5/4 mm con capucha integrada como el O'Neill Psycho Tech marca la diferencia entre aguantar dos horas de serie o tener que salir con los dedos entumecidos antes de coger las mejores olas del día.",
+      "queryES": "oneill psycho tech 5 4 hooded",
+      "queryUS": "oneill psycho tech 5 4 hooded wetsuit"
+    },
+    {
+      "name": "SurfEars 3.0 Tapones de Oído para Surf",
+      "badge": "Prevención Exostosis",
+      "bestFor": "Evitar oído de surfista en aguas frías de Chile",
+      "priceRange": "48–58 €/$",
+      "keySpecs": [
+        "Filtro acústico sin pérdida de orientación",
+        "Sello hermético de silicona médica",
+        "Cordón de sujeción incluido",
+        "Estuche rígido ventilado"
+      ],
+      "pros": [
+        "Protegen eficazmente contra agua a 12 °C y viento sur",
+        "Te permiten escuchar avisos y series en el pico",
+        "Ajuste personalizable en segundos"
+      ],
+      "cons": [
+        "Conviene comprobar su colocación bajo la capucha",
+        "Requieren enjuague tras cada baño"
+      ],
+      "analysis": "Pichilemu es famoso por la incidencia de exostosis (crecimiento óseo en el canal auditivo por frío y viento). Llevar unos SurfEars 3.0 protege tus oídos sin aislarte acústicamente en un pico tan exigente como Punta de Lobos.",
+      "queryES": "tapones surfears 3 0",
+      "queryUS": "surfears 3 0 earplugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "punta-de-lobos-vs-la-puntilla",
+      "heading": "La Puntilla, Infiernillo y el Acantilado de Punta de Lobos",
+      "level": 2,
+      "paragraphs": [
+        "Pichilemu ofrece una progresión natural extraordinaria en menos de diez kilómetros de costa. En el centro del pueblo, La Puntilla ofrece una izquierda muy noble sobre fondo de arena donde los principiantes e intermedios pueden surfear olas largas sin el estrés de las rocas.",
+        "Avanzando hacia el sur aparece Infiernillo, una ola con más fuerza y sección rápida, hasta llegar al icono nacional: Punta de Lobos. Allí, los morros de piedra marcan una izquierda poderosa que aguanta desde un metro hasta marejadas gigantes de más de seis metros, exigiendo respeto absoluto al entrar y salir por las rocas."
+      ],
+      "bullets": [
+        "La Puntilla: mejor con marea media-alta y swells medianos.",
+        "Infiernillo: ideal cuando La Puntilla está demasiado pequeña o plana.",
+        "Punta de Lobos: entrada clásica saltando desde el sector de las rocas en el canal."
+      ]
+    },
+    {
+      "id": "guia-termica-agua-fria-humboldt",
+      "heading": "Guía Térmica: Qué Traje Llevar Según la Temporada",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otros destinos latinoamericanos, en Chile no existe temporada de bañador. La corriente de Humboldt mantiene el océano frío los doce meses del año, acentuado por el viento suroeste que suele levantarse a media tarde.",
+        "Entre diciembre y marzo, un buen 4/3 mm sellado GBS es el estándar cómodo para la mayoría de surfistas (con escarpines opcionales al amanecer). De mayo a noviembre, el salto a un 4/3 mm térmico con capucha o directamente a un 5/4 mm completo con botas de 3 a 5 mm resulta indispensable para mantener el rendimiento muscular y proteger los oídos con <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a>."
+      ],
+      "callout": {
+        "label": "Seguridad en Punta de Lobos",
+        "text": "Si el mar supera los 2,5 metros en Punta de Lobos, la corriente del canal hacia las rocas del mirador es muy traicionera; repasa <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a> antes de entrar y observa el timing de las series."
+      }
+    },
+    {
+      "id": "lectura-swells-y-tablas-recomendadas",
+      "heading": "Lectura de Swells del Sur y Elección de Tabla",
+      "level": 2,
+      "paragraphs": [
+        "Las borrascas antárticas envían marejadas de largo periodo (14 a 20 segundos) de forma muy regular entre abril y octubre. En verano, los swells suelen ser más cortos y de tamaño moderado, ideales para tablas fish, mid-lengths o shortboards diarios.",
+        "Para anticipar qué días romperá limpio La Puntilla sin cerrar, revisa el periodo y la dirección SSW en tu previsión siguiendo nuestra guía de <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a> y coordina las ventanas de marea con los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a>."
+      ]
+    },
+    {
+      "id": "consejos-practicos-acceso-y-respeto",
+      "heading": "Consejos de Acceso, Escarpines y Etiqueta Local",
+      "level": 2,
+      "paragraphs": [
+        "El acceso por las rocas en Punta de Lobos se vuelve resbaladizo con el musgo húmedo; unos escarpines de suela vulcanizada te darán tracción al caminar y evitarán cortes con choritos (mejillones) y rocas volcánicas.",
+        "La comunidad local de Pichilemu es acogedora con quienes respetan el orden del pico, no reman por dentro saltándose la prioridad y cuidan el entorno natural del Parque Punta de Lobos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué No Puede Faltar en tu Maleta para Pichilemu",
+    "paragraphs": [
+      "Prioriza un neopreno con costuras completamente selladas y capucha (integrada o suelta) si viajas fuera del verano austral. El viento frío fuera del agua enfría el cuerpo más rápido que el propio mar si tu traje tiene filtraciones.",
+      "Lleva un leash de repuesto de 6,5 mm a 7 mm (especialmente para días medianos-grandes en Punta de Lobos), parafina de agua fría (Cold Water) y escarpines de 3 o 5 mm con buena suela."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede surfear en Pichilemu con traje 3/2 mm?",
+      "answer": "Solo en días muy puntuales de pleno verano sin viento y en sesiones cortas en La Puntilla. La inmensa mayoría de surfistas locales usa 4/3 mm en verano y 5/4 mm con capucha en invierno."
+    },
+    {
+      "question": "¿Es obligatorio usar escarpines en Punta de Lobos?",
+      "answer": "Es altamente recomendable tanto por el frío del agua (11–14 °C) como para caminar con seguridad sobre las rocas húmedas y resbaladizas en la entrada y salida del canal."
+    },
+    {
+      "question": "¿Cuál es la mejor época para principiantes en Pichilemu?",
+      "answer": "De diciembre a marzo, cuando los swells son más moderados, el clima exterior es soleado y las olas de La Puntilla ofrecen paredes limpias y accesibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

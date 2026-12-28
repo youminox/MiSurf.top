@@ -1,0 +1,192 @@
+{
+  "id": 196,
+  "slug": "como-lijar-reparar-borde-quilla-mellada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Cómo Suavizar un Golpe o Muesca en el Borde de tus Quillas",
+  "metaDescription": "Cuidados tras rozar roca o arrecife: lijado fino progresivo para recuperar la hidrodinámica y evitar filos cortantes peligrosos.",
+  "primaryKeyword": "reparar borde quilla surf mellada",
+  "secondaryKeywords": [
+    "reparar borde quilla surf mellada amazon",
+    "reparar borde quilla surf mellada espana",
+    "reparar borde quilla surf mellada latinoamerica",
+    "guia practica reparar borde quilla surf mellada"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"reparar borde quilla surf mellada\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Pack Lijas al Agua Grano 240 / 400 / 800 / 1200",
+    "FCS II Performer PC Thruster (Repuesto)"
+  ],
+  "surfSpecBadge": {
+    "category": "Mantenimiento de Quillas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Quillas de Fibra, Performance Core y Carbono",
+    "systemOrMaterial": "Lijas al agua (grano 240 a 1200) + Resina epoxi puntual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1344,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una quilla se mella tras rozar una roca o el fondo en la orilla, debes desmontarla y lijar la muesca con lija al agua de forma progresiva (empezando con grano 240 para eliminar astillas y filos cortantes, pasando por 400 y rematando con 800–1200) respetando siempre la curva del foil original. Si la muesca supera los 3–4 mm de profundidad, rellénala antes con resina epoxi o solar UV antes de lijar.",
+  "comparisonTable": {
+    "caption": "Guía de actuación según la gravedad del golpe en el borde de la quilla",
+    "headers": [
+      "Tipo de Daño",
+      "Riesgo en el Agua",
+      "Solución Técnica",
+      "Granos de Lija"
+    ],
+    "rows": [
+      [
+        "Roce superficial / astilla leve (< 1 mm)",
+        "Silbido hidrodinámico y micro-filo cortante",
+        "Lijado al agua directo suavizando el borde",
+        "400 → 800 → 1200"
+      ],
+      [
+        "Muesca media en borde de ataque o punta (1–3 mm)",
+        "Turbulencia y peligro de corte en piel/neopreno",
+        "Lijado progresivo redondeando la transición",
+        "240 → 400 → 800"
+      ],
+      [
+        "Muesca profunda (> 3–4 mm) o fibra abierta",
+        "Pérdida de agarre y entrada de agua al núcleo",
+        "Rellenar con resina solar UV/epoxi + lijado fino",
+        "120 (forma) → 400 → 800"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pack Surtido Lijas al Agua (Grano 240 / 400 / 800 / 1200)",
+      "badge": "Kit Esencial",
+      "bestFor": "Suavizar quillas melladas y rematar reparaciones pequeñas de resina",
+      "priceRange": "8–14 € / $",
+      "keySpecs": [
+        "Hojas de carburo de silicio impermeables para lijado húmedo",
+        "Progresión completa desde desbaste fino (240) hasta pulido suave (1200)",
+        "Aptas para fibra de vidrio, composite, honeycomb y carbono",
+        "Se cortan fácilmente en tiras estrechas para rodear el borde de la quilla"
+      ],
+      "pros": [
+        "El lijado en húmedo evita que el polvo tóxico de fibra de vidrio vuele al aire",
+        "Deja el borde de fuga y ataque suave al tacto sin filos peligrosos",
+        "Sirve para decenas de reparaciones por menos de lo que cuesta una pastilla de cera"
+      ],
+      "cons": [
+        "No repara grietas estructurales en la base o pestañas de la quilla",
+        "Requiere trabajar con cuidado para no comerse más material de un lado que del otro"
+      ],
+      "analysis": "Tener un sobre surtido de lijas al agua en la caja de herramientas de surf te ahorra tener que comprar un juego nuevo de quillas de 100 euros por un simple toque contra una piedra. Al usarlas mojadas bajo el grifo o con un cubo de agua, el polvo de fibra queda atrapado en el agua en lugar de flotar en el ambiente, y el acabado final queda igual de sedoso que el borde original de fábrica.",
+      "queryES": "pack lijas al agua 240 400 800 1200",
+      "queryUS": "wet dry sandpaper assortment 240 400 800 1200"
+    },
+    {
+      "name": "FCS II Performer PC Thruster (Juego o Quilla Suelta)",
+      "badge": "Repuesto Estándar",
+      "bestFor": "Sustituir una quilla partida o irreparablemente astillada",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Construcción Performance Core (núcleo de espuma RTM ligero)",
+        "Plantilla equilibrada válida para todo tipo de olas",
+        "Bordes redondeados de fábrica con acabado pulido",
+        "Disponible en tallas S, M y L según peso del surfista"
+      ],
+      "pros": [
+        "FCS y Futures permiten en muchos casos adquirir quillas sueltas de repuesto si una quedó inutilizable",
+        "Equilibrio ideal entre velocidad, flujo y respuesta en giros",
+        "Muy resistentes a golpes leves frente a quillas huecas baratas"
+      ],
+      "cons": [
+        "Precio elevado si tienes que cambiar el juego completo de tres quillas",
+        "Exclusivas para cajetines FCS II"
+      ],
+      "analysis": "Si el golpe en la roca ha partido la punta entera o ha doblado la base de encaje, ningún lijado devolverá la simetría hidrodinámica. En ese caso, puedes consultar nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf FCS y Futures</a> o revisar el análisis de las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer Thruster</a>, que destacan precisamente por ser el repuesto más polivalente y fácil de encontrar.",
+      "queryES": "FCS II Performer PC quillas",
+      "queryUS": "FCS II Performer PC thruster fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-quilla-mellada-es-peligrosa",
+      "heading": "Más allá de la hidrodinámica: el peligro real de los filos cortantes",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una quilla de fibra de vidrio o carbono roza una roca o el fondo duro en la orilla, el borde suele astillarse creando un diente afilado como una cuchilla de sierra. Muchos surfistas ignoran esa pequeña muesca porque piensan que la tabla sigue girando igual, pero surfeando con una quilla mellada asumes dos problemas claros.",
+        "El primero es de seguridad pura: en un revolcón donde la tabla pase cerca de tus piernas, de tus manos o de tu neopreno nuevo, ese filo dentado corta la goma del traje y la piel con mucha más facilidad que un borde redondeado de fábrica. El segundo es hidrodinámico: una muesca en el borde de ataque rompe el flujo laminar del agua, generando cavitación, silbidos molestos a alta velocidad y una ligera pérdida de agarre en giros críticos."
+      ]
+    },
+    {
+      "id": "paso-a-paso-lijado-al-agua",
+      "heading": "Cómo lijar una quilla mellada paso a paso sin estropear el perfil",
+      "level": 2,
+      "paragraphs": [
+        "El proceso de reparación lleva menos de diez minutos, pero conviene hacerlo siempre con la quilla desmontada de la tabla y sobre una mesa estable. Trabajar en húmedo con lija al agua es imprescindible para evitar respirar polvo fino de fibra de vidrio o resina."
+      ],
+      "bullets": [
+        "Paso 1 (Desmontar y limpiar): saca la quilla del cajetín y lávala con agua dulce y jabón para quitar arena o parafina.",
+        "Paso 2 (Eliminar el escalón): con un trozo de lija al agua grano 240 mojada, haz pasadas suaves siguiendo la curva del borde (de abajo hacia la punta) para borrar los picos afilados de la muesca.",
+        "Paso 3 (Unificar la transición): cambia a grano 400 mojado y alarga las pasadas unos 3 centímetros por encima y por debajo del golpe para que la transición sea progresiva y no quede un escalón brusco.",
+        "Paso 4 (Pulido final): termina con grano 800 y 1200 mojados envolviendo el borde entre los dedos pulgar e índice. El borde de ataque debe quedar ligeramente redondeado, nunca afilado como un cuchillo."
+      ],
+      "callout": {
+        "label": "Precaución de Seguridad",
+        "text": "Nunca lijes fibra de vidrio ni carbono en seco dentro de casa sin mascarilla. Al mojar constantemente la lija y la quilla en un cuenco con agua, todo el polvillo queda atrapado en el líquido y se limpia con una servilleta de papel."
+      }
+    },
+    {
+      "id": "cuando-rellenar-con-resina-antes-de-lijar",
+      "heading": "Qué hacer si la muesca es profunda (> 3 mm) o deja el núcleo a la vista",
+      "level": 2,
+      "paragraphs": [
+        "Si el golpe ha arrancado un trozo grande de más de 3 o 4 milímetros o ves la espuma interior de unas quillas tipo Performance Core o Honeycomb (como unas <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator PC</a>), no sigas comiendo material con la lija o deformarás la plantilla.",
+        "En esos casos, limpia bien el hueco con alcohol, aplica una gota espesa de resina solar UV Epoxy (tipo Solarez) o resina epoxi bicomponente reconstruyendo el contorno original, deja curar al sol 3 minutos y después realiza el lijado al agua progresivo de 240 a 1200 para devolverle la forma exacta."
+      ]
+    },
+    {
+      "id": "revisar-el-cajetin-tras-un-golpe-fuerte",
+      "heading": "No olvides revisar el cajetín de la tabla tras el impacto",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que una quilla sufre un golpe lo bastante fuerte como para mellar el borde o doblarse, parte de esa energía se transmite directamente al cajetín de la tabla. Antes de volver a entrar al agua, seca bien la zona alrededor de la caja FCS II o Futures y busca grietas blancas en forma de media luna en la resina de la tabla.",
+        "Si notas que la quilla baila más de lo normal o ves una fisura en el borde del cajetín, sella primero la tabla antes del siguiente baño para evitar que entre agua salada al foam interior. Si tienes dudas sobre cómo responden ambos sistemas ante impactos, puedes consultar nuestra comparativa de <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs. Futures</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar la quilla y cuándo sustituirla",
+    "paragraphs": [
+      "Muescas superficiales de 1 a 3 milímetros en el borde de ataque o en la punta se arreglan en diez minutos con lija al agua y no afectan perceptiblemente a tu surfing diario.",
+      "Solo debes reemplazar la quilla por una nueva si se ha partido más de un centímetro de la punta, si tiene una grieta profunda en la base que hace que flexe de forma anormal o si las pestañas de anclaje están fisuradas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pierde rendimiento la tabla si lijo un par de milímetros de una quilla?",
+      "answer": "En absoluto para el 99% de los surfistas. Suavizar una muesca de 1–2 mm devolviendo una curva continua funciona mucho mejor hidrodinámicamente que dejar el agujero irregular que genera turbulencias."
+    },
+    {
+      "question": "¿Puedo usar una lima de uñas o lima metálica?",
+      "answer": "Una lima fina de uñas de cartón puede servir en una emergencia de viaje para quitar un filo cortante puntual, pero es mucho mejor usar lija al agua de grano 400–800 para no dejar rayazos profundos."
+    },
+    {
+      "question": "¿Se puede lijar igual una quilla de plástico blando de softboard?",
+      "answer": "Sí, aunque el plástico blando tiende a deshilacharse si usas grano muy grueso. Usa directamente lija al agua grano 400 o una cuchilla con mucho cuidado para cortar las rebabas antes de pasar la lija."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

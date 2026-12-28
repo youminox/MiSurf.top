@@ -1,0 +1,197 @@
+{
+  "id": 128,
+  "slug": "que-es-el-rocker-tabla-de-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablas-softboards-surfskate",
+  "title": "Qué es el Rocker de una Tabla de Surf y Cómo Afecta al Giro",
+  "metaDescription": "Cómo influye la curvatura longitudinal (rocker) de nariz y cola en la remada, la entrada en la ola, el nose-dive y la maniobrabilidad en olas huecas.",
+  "primaryKeyword": "que es el rocker tabla surf",
+  "secondaryKeywords": [
+    "que es el rocker tabla surf amazon",
+    "que es el rocker tabla surf espana",
+    "que es el rocker tabla surf latinoamerica",
+    "guia practica que es el rocker tabla surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"que es el rocker tabla surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Diseño y Shaper de Tablas",
+    "skillLevel": "Todos los Niveles",
+    "waveOrTempRange": "Olas Fofas (Rocker Plano) vs Olas Huecas (Rocker Alto)",
+    "systemOrMaterial": "Curvatura Longitudinal (Nose Rocker + Tail Rocker)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1272,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rocker es la curvatura longitudinal de una tabla de surf vista de perfil, desde la punta (nose rocker) hasta la cola (tail rocker). Un rocker plano acelera antes, rema más rápido y pasa mejor las secciones fofas de olas pequeñas; un rocker pronunciado evita clavar la punta en bajadas verticales y permite giros mucho más cerrados en el pocket de olas huecas y potentes.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre una tabla con rocker plano y una tabla con rocker pronunciado",
+    "headers": [
+      "Parámetro",
+      "Rocker Plano / Bajo",
+      "Rocker Medio (Híbrido)",
+      "Rocker Pronunciado / Alto"
+    ],
+    "rows": [
+      [
+        "Velocidad de remada",
+        "Muy rápida (menos freno en el agua)",
+        "Equilibrada",
+        "Más lenta (empuja agua al avanzar)"
+      ],
+      [
+        "Entrada en la ola",
+        "Temprana y fácil en olas suaves",
+        "Versátil en casi todo mar",
+        "Tardía, necesita pendiente pronunciada"
+      ],
+      [
+        "Riesgo de clavar punta (nose-dive)",
+        "Alto en bajadas muy verticales",
+        "Moderado",
+        "Muy bajo incluso en drops críticos"
+      ],
+      [
+        "Capacidad de giro en el pocket",
+        "Giros amplios y más rígidos",
+        "Buena mezcla de fluidez y giro",
+        "Giros cerrados y verticales"
+      ],
+      [
+        "Tipo de tabla habitual",
+        "Fish retro, grovelers, evolutivas, longboards",
+        "Shortboards all-around, mid-lengths",
+        "Shortboards performance, step-ups"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Catch Surf Odysea Skipper 6'0\" / 6'6\"",
+      "badge": "Rocker Bajo / Velocidad",
+      "bestFor": "Sentir cómo un rocker suave con mucho volumen acelera en olas pequeñas y fofas",
+      "priceRange": "340–410 € / $",
+      "keySpecs": [
+        "Rocker bajo en el centro y nose para máxima velocidad de planeo",
+        "Cola fish (swallow tail) con 4 quillas (quad)",
+        "48 litros (6'0\") / 55 litros (6'6\")"
+      ],
+      "pros": [
+        "Planea sin esfuerzo sobre secciones planas donde otras tablas se paran",
+        "Muy fácil de remar y entrar pronto en olas de verano"
+      ],
+      "cons": [
+        "En bajadas muy verticales exige colocarse un poco más atrás para no clavar la punta",
+        "No está pensada para giros cerrados en tubos pesados"
+      ],
+      "analysis": "La <a href=\"/catch-surf-odysea-skipper/\">Catch Surf Odysea Skipper</a> es un ejemplo perfecto de cómo un rocker contenido multiplica el número de olas por baño en verano: al tener más superficie plana apoyada sobre el agua, transforma cada pequeña ondulación en velocidad hacia delante sin necesidad de bombear agresivamente.",
+      "queryES": "Catch Surf Odysea Skipper",
+      "queryUS": "Catch Surf Odysea Skipper surfboard"
+    },
+    {
+      "name": "Carver / YOW Surfskate para Entrenar Giros",
+      "badge": "Entrenamiento en Tierra",
+      "bestFor": "Entrenar la compresión y el cambio de cantos que exige exprimir el rocker de una tabla en el agua",
+      "priceRange": "240–310 € / $",
+      "keySpecs": [
+        "Eje delantero articulado de giro cerrado para simular bottom turn y cutback",
+        "Distancia entre ejes (wheelbase) adaptable a tu postura de surf",
+        "Ruedas de uretano de alto agarre en asfalto"
+      ],
+      "pros": [
+        "Te enseña a cargar el peso atrás para activar el giro en el tail",
+        "Mejora la fluidez cuando pasas a tablas con mayor rocker"
+      ],
+      "cons": [
+        "No replica la flotabilidad ni el drop vertical del mar",
+        "Requiere suelo liso y protecciones si estás empezando"
+      ],
+      "analysis": "Entender el rocker en teoría ayuda mucho, pero saber activar el tail rocker en la ola requiere memoria muscular. Entrenar con alguno de los <a href=\"/mejores-surfskates-entrenar-surf/\">mejores surfskates para entrenar surf</a> automatiza esa compresión de rodillas necesaria para pivotar sobre el pie trasero.",
+      "queryES": "YOW surfskate entrenar surf",
+      "queryUS": "Carver surfskate trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nose-rocker-vs-tail-rocker",
+      "heading": "Nose Rocker vs Tail Rocker: dos curvas con funciones distintas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque solemos hablar del rocker como una sola medida, los shapers dividen la curvatura en dos mitades: el nose rocker (curvatura de la mitad delantera hacia la punta) y el tail rocker (curvatura hacia la cola). Cada uno cumple un papel distinto en el agua.",
+        "El nose rocker determina cómo entra tu tabla en la ola. Un nose rocker elevado evita que la punta se hunda bajo el agua cuando bajas una ola empinada (nose-dive), pero si es excesivo frena la tabla mientras remas porque empuja una pequeña pared de agua delante del pecho. El tail rocker, en cambio, actúa como un acelerador de giro: cuanta más curva hay bajo tu pie trasero, más fácil pivota la tabla en el pocket."
+      ]
+    },
+    {
+      "id": "por-que-el-rocker-plano-corre-mas",
+      "heading": "Por qué una tabla más plana corre más pero gira menos cerrado",
+      "level": 2,
+      "paragraphs": [
+        "Imagina apoyar un plátano curvo sobre una mesa frente a una regla recta. La parte de la tabla que toca el agua en cada momento se llama superficie de planeo. Una tabla con rocker plano apoya casi toda su longitud sobre el agua: genera menos resistencia al avance, planea a baja velocidad y mantiene la inercia cuando la ola pierde fuerza.",
+        "Sin embargo, esa misma línea recta quiere seguir yendo recta. Si intentas hacer un giro cerrado en una parte muy vertical de la ola con una tabla completamente plana, el canto delantero tiende a engancharse. Por eso las tablas de iniciación y los fish retro tienen rocker bajo (como la <a href=\"/catch-surf-odysea-log/\">Catch Surf Odysea Log</a> o las opciones de <a href=\"/mejores-tablas-surf-principiantes/\">mejores tablas para principiantes</a>), mientras que las shortboards de competición curvan más la cola."
+      ],
+      "bullets": [
+        "Olas pequeñas y fofas (< 1 m): busca rocker bajo/medio para no quedarte clavado en la espuma",
+        "Olas medianas variadas (1–1,8 m): rocker medio progresivo (continuous rocker) para combinar remada y giro",
+        "Olas huecas y rápidas (beach breaks potentes o reefs): rocker alto en nose y tail para encajar en la curva de la ola"
+      ]
+    },
+    {
+      "id": "rocker-continuo-vs-rocker-por-etapas",
+      "heading": "Rocker continuo vs rocker por etapas (staged): qué prefieres bajo los pies",
+      "level": 2,
+      "paragraphs": [
+        "Al mirar una tabla de lado en la tienda, verás dos estilos de diseño: el continuous rocker (una curva suave y uniforme de punta a cola) y el staged rocker (una zona central bastante plana con un quiebre o elevación más marcada justo en la punta y la cola).",
+        "El rocker continuo resulta más fluido, predecible y fácil de surfear de canto a canto. El staged rocker busca lo mejor de dos mundos en tablas modernas: velocidad instantánea gracias al punto dulce plano bajo el pecho y el pie delantero, combinada con un giro agresivo cuando trasladas el peso atrás."
+      ],
+      "callout": {
+        "label": "Cómo Medirlo en Tienda",
+        "text": "Apoya la tabla boca abajo en un suelo completamente plano y mira el hueco que queda bajo el nose y bajo el tail. Una tabla groveler tendrá apenas 3–3,5 pulgadas de nose rocker; una shortboard de ola potente superará las 4,5–5 pulgadas."
+      }
+    },
+    {
+      "id": "errores-comunes-al-elegir-rocker",
+      "heading": "El error más común al pasar a tu primera tabla corta",
+      "level": 2,
+      "paragraphs": [
+        "Muchos surfistas intermedios que pasan de una evolutiva a una shortboard se fijan solo en los litros y compran una tabla con demasiado rocker pensando que así girarán como profesionales. En playas con olas de fuerza media, ese exceso de curva frena su remada, les hace perder la mitad de las olas y les obliga a bombear sin descanso.",
+        "Si surfeas el 80% del año en olas de medio metro a metro y medio, prioriza siempre un rocker moderado o bajo con buena salida en la cola antes que una «banana» de competición pensada para olas perfectas de reef."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo usar el rocker a tu favor al comprar tu próxima tabla",
+    "paragraphs": [
+      "Mira primero la curva de las olas de tu playa habitual: si son olas tendidas que tardan en romper, necesitas rocker bajo para generar velocidad propia. Si tu playa habitual rompe rápido, hueco y con bajadas empinadas, necesitas más nose rocker para no clavar la punta.",
+      "Combina siempre la lectura del rocker con el volumen en litros: dos tablas de 34 litros pueden sentirse completamente distintas si una es plana y la otra tiene rocker de competición."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El rocker influye más que los litros en la facilidad para coger olas?",
+      "answer": "Influye casi tanto como los litros. Una tabla de 32 litros con rocker plano rema y entra en olas pequeñas más fácil que una de 34 litros con rocker muy pronunciado."
+    },
+    {
+      "question": "¿Por qué clavo la punta al bajar la ola (nose-dive)?",
+      "answer": "Puede deberse a entrar demasiado tarde en una ola vertical con una tabla de nose rocker muy bajo, o simplemente a colocarte demasiado adelantado sobre la tabla al remar."
+    },
+    {
+      "question": "¿Se puede cambiar el rocker de una tabla ya fabricada?",
+      "answer": "No, el rocker queda fijado en el tallado del núcleo y el laminado. Lo único que puedes ajustar después son las quillas para ganar algo de sujeción o soltura en la cola."
+    }
+  ],
+  "relatedSlugs": [
+    "catch-surf-odysea-log",
+    "mejores-surfskates-entrenar-surf",
+    "mejores-tablas-surf-principiantes",
+    "catch-surf-odysea-skipper"
+  ]
+}

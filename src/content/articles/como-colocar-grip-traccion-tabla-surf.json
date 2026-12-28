@@ -1,0 +1,174 @@
+{
+  "id": 44,
+  "slug": "como-colocar-grip-traccion-tabla-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "inventos-leashes-grips",
+  "title": "Cómo Pegar un Grip de Tracción en tu Tabla para que No se Despegue",
+  "metaDescription": "Limpieza con alcohol isopropílico, distancia exacta al tapón del invento, presión uniforme y por qué esperar 24 horas antes de entrar al agua.",
+  "primaryKeyword": "como poner grip tabla de surf",
+  "secondaryKeywords": [
+    "como poner grip tabla de surf amazon",
+    "como poner grip tabla de surf espana",
+    "como poner grip tabla de surf latinoamerica",
+    "guia practica como poner grip tabla de surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como poner grip tabla de surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Instalación de Accesorios",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Compatible con tablas PU, Epoxy y Softboards rígidos",
+    "systemOrMaterial": "Adhesivo 3M + Espuma EVA fresada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1372,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pegar un grip de tracción sin que se levanten las esquinas, limpia el tail con alcohol isopropílico hasta eliminar todo resto de cera o grasa, coloca el borde trasero a 2 o 3 centímetros por delante del tapón del invento (justo sobre la quilla central trasera), retira el papel protector progresivamente desde el centro hacia fuera, presiona con fuerza uniforme y deja curar el adhesivo 24 horas antes de entrar al mar.",
+  "comparisonTable": {
+    "caption": "Distancia recomendada al tapón del invento y separación entre piezas según tipo de cola",
+    "headers": [
+      "Tipo de tabla / cola (tail)",
+      "Distancia al tapón del leash",
+      "Separación entre piezas",
+      "Observación técnica"
+    ],
+    "rows": [
+      [
+        "Shortboard Squash / Rounded",
+        "2 a 3 cm por delante",
+        "0,5 a 1 cm",
+        "El kick tail debe quedar justo encima del tapón/quilla central"
+      ],
+      [
+        "Round Pin / Step-up",
+        "1,5 a 2,5 cm por delante",
+        "0,5 cm (junto)",
+        "Alineado en cola estrecha para no sobresalir del canto"
+      ],
+      [
+        "Fish / Swallow Tail ancho",
+        "3 a 5 cm o grip ancho",
+        "1 a 1,5 cm (abierto)",
+        "Puedes abrir las piezas laterales para cubrir más superficie"
+      ],
+      [
+        "Funboard / Evolutiva",
+        "3 a 4 cm por delante",
+        "1 cm",
+        "Ayuda a localizar el pie trasero sin mirar hacia abajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dakine Bruce Irons Pro Surf Traction Pad",
+      "badge": "Referencia Mundial 5 Piezas",
+      "bestFor": "Shortboards y tablas híbridas de cola media o estrecha que exigen máximo agarre trasero",
+      "category": "Grip de Tracción EVA",
+      "priceRange": "42–55 € / $",
+      "keySpecs": [
+        "Diseño clásico de 5 piezas adaptable a distintos anchos de cola",
+        "Arco central de 7 mm para guiar el puente del pie trasero",
+        "Kick tail vertical elevado de 25 mm con cantos biselados",
+        "Adhesivo 3M de grado marino de alta adherencia"
+      ],
+      "pros": [
+        "El adhesivo 3M aguanta años sin despegarse si se limpia bien la base",
+        "Las 5 piezas permiten ajustar la apertura en colas squash o swallow",
+        "El kick de 25 mm ofrece un tope firme en giros fuertes y tubos"
+      ],
+      "cons": [
+        "El relieve profundo resulta algo áspero para rodillas si surfeas sin neopreno largo",
+        "No incluye pieza de extensión delantera (front pad)"
+      ],
+      "analysis": "El Dakine Bruce Irons Pro Pad sigue siendo uno de los grips más instalados por shapers y surfistas de nivel intermedio y avanzado. Su configuración en cinco piezas te permite juntarlas al milímetro en un tail estrecho o abrir las alas laterales unos milímetros en una tabla híbrida. El adhesivo 3M que incorpora de fábrica responde de maravilla siempre que respetes el tiempo de curado de 24 horas en seco.",
+      "queryES": "Dakine Bruce Irons Pro Pad grip surf",
+      "queryUS": "Dakine Bruce Irons Pro traction pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-superficie-alcohol",
+      "heading": "Limpieza previa: por qué la acetona puede dañar el grip o la tabla",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los grips que se despegan a las dos semanas fallan por una limpieza deficiente del deck. Aunque la tabla sea nueva de tienda, la fibra de vidrio o el epoxy suelen tener restos de desmoldeante, polvo de lijado o grasa de las manos al haberla tocado en la exposición.",
+        "Si la tabla ya tuvo parafina antes, retírala primero con un peine plástico y disuelve la película invisible restante con alcohol isopropílico (de 70° o 96°) y papel de cocina limpio que no suelte pelusa. Evita usar acetona pura sobre tablas de epoxy o con acabados pintados, ya que puede ablandar la pintura o dejar residuos aceitosos que arruinan el pegamento 3M."
+      ],
+      "callout": {
+        "label": "Prueba del Dedo Seco",
+        "text": "Tras pasar el alcohol isopropílico y dejar evaporar 3 minutos, desliza el nudillo por la zona: la fibra debe chirriar ligeramente al tacto, sin ninguna sensación resbaladiza."
+      }
+    },
+    {
+      "id": "posicion-exacta-sobre-quilla-central",
+      "heading": "Dónde colocar exactamente el grip respecto al tapón y las quillas",
+      "level": 2,
+      "paragraphs": [
+        "El objetivo técnico del grip no es decorar la cola, sino situar el pie trasero justo encima del grupo de quillas —donde la tabla pivota— sin que tengas que mirar hacia abajo al ponerte de pie. Si colocas el pad demasiado adelantado, perderás capacidad de giro; si lo pegas encima del tapón del invento, bloquearás el cordón de la cuerda.",
+        "La referencia universal es colocar el borde trasero del kick tail entre 2 y 3 centímetros por delante del tapón del leash. En esa posición, la parte elevada del talón queda alineada casi exactamente sobre la base de la quilla central trasera en configuración thruster. Antes de quitar ningún papel protector, presenta todas las piezas sobre la tabla y marca los bordes suaves con cinta de carrocero o un lápiz de cera."
+      ]
+    },
+    {
+      "id": "instalacion-sin-burbujas-paso-a-paso",
+      "heading": "Técnica de pegado sin burbujas ni esquinas levantadas",
+      "level": 2,
+      "paragraphs": [
+        "Una vez centrada la pieza principal (si es de tres piezas, empieza siempre por la central alineada con el alma o stringer de madera), no retires todo el plástico protector de golpe. Despega primero solo la mitad trasera o una franja central de cuatro centímetros, asienta con precisión sobre las marcas de referencia y ve retirando el papel poco a poco mientras planchas la espuma EVA con los pulgares desde el centro hacia los cantos.",
+        "Este movimiento de dentro hacia fuera expulsa el aire atrapado y evita que queden bolsas bajo el arco central. Cuando todas las piezas estén fijadas, repasa todo el perímetro —especialmente las esquinas afiladas— presionando con fuerza durante 30 segundos seguidos con la palma de la mano. Si buscas otros diseños, revisa nuestra comparativa de <a href=\"/mejores-grips-traccion-tabla-surf/\">mejores grips de tracción para tabla de surf</a> o la ficha del <a href=\"/dakine-bruce-irons-pro-pad/\">Dakine Bruce Irons Pro Pad</a>."
+      ],
+      "bullets": [
+        "Deja entre 5 mm y 1 cm de separación entre las piezas laterales y la central para que el agua drene y puedas ajustar el ancho.",
+        "Comprueba que los bordes exteriores no monten sobre la curvatura brusca del canto (rail), o el agua los levantará al hacer el pato.",
+        "En tablas con stringer muy marcado, presiona con el pulgar a lo largo de toda la línea central para sellar el pequeño escalón."
+      ]
+    },
+    {
+      "id": "regla-de-las-24-horas",
+      "heading": "Por qué debes esperar 24 horas antes de meter la tabla al agua",
+      "level": 2,
+      "paragraphs": [
+        "Los adhesivos acrílicos 3M que utilizan las marcas serias de surf son sensibles a la presión y requieren tiempo de curado químico para alcanzar el 100 % de su fuerza de unión con la resina. Justo al terminar de pegarlo, el adhesivo apenas ha desarrollado alrededor del 50 % de su agarre final.",
+        "Si entras al mar dos horas después de pegarlo, la presión del agua fría y el esfuerzo lateral de los primeros giros despegarán las esquinas irremediablemente. Déjalo reposar a temperatura ambiente (entre 18 °C y 25 °C) durante al menos 24 horas, idealmente colocando un par de libros o peso repartido sobre las piezas planas durante la noche."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-cuando-reemplazar",
+      "heading": "Mantenimiento del pad y cómo despegar un grip viejo sin dañar la fibra",
+      "level": 2,
+      "paragraphs": [
+        "Un buen grip dura toda la vida útil de la tabla si evitas dejarlo tostándose al sol dentro del coche en verano. Si alguna esquina empieza a despegarse tras un golpe, sécala por completo con aire templado, limpia debajo con un bastoncillo y alcohol, y aplica una gota mínima de cianoacrilato flexible o adhesivo de contacto específico.",
+        "Cuando necesites instalar un pad nuevo o cambiar un invento dañado (puedes ver opciones en <a href=\"/mejores-inventos-leashes-surf/\">mejores inventos de surf</a> y el <a href=\"/dakine-kainui-team-leash/\">Dakine Kainui Team Leash</a>), calienta el grip viejo suavemente con un secador de pelo doméstico para ablandar el pegamento y retira los restos de cola con un paño humedecido en alcohol o disolvente cítrico suave, nunca rascando con cuchillas metálicas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede pegar un grip de surf sobre un softboard (corchopán)?",
+      "answer": "En softboards con cubierta de espuma EVA texturizada o IXPE porosa, el adhesivo estándar 3M no suele agarrar bien porque la superficie no es lisa y absorbe agua. Solo funciona de forma fiable en softboards de cubierta rígida sellada o aplicando un refuerzo de adhesivo de contacto marino en las zonas de apoyo."
+    },
+    {
+      "question": "¿Hay que poner parafina encima del grip o alrededor de él?",
+      "answer": "Nunca pongas parafina encima de la espuma EVA del grip: la cera tapona los canales de tracción y vuelve la superficie resbaladiza. En cambio, sí conviene aplicar una franja de parafina justo por delante del borde delantero del grip para cubrir los momentos en que adelantas ligeramente el pie trasero."
+    },
+    {
+      "question": "¿Qué hago si necesito quitar una burbuja de aire después de haberlo pegado?",
+      "answer": "Si el adhesivo lleva menos de diez minutos puesto y la burbuja está cerca del borde, levanta con mucho cuidado esa esquina y vuelve a plancharla hacia fuera. Si está en el centro y ya ha pegado fuerte, haz un pinchazo minúsculo con una aguja fina en el centro de la burbuja y presiona con el pulgar para expulsar el aire."
+    }
+  ],
+  "relatedSlugs": [
+    "dakine-kainui-team-leash",
+    "mejores-grips-traccion-tabla-surf",
+    "mejores-inventos-leashes-surf",
+    "dakine-bruce-irons-pro-pad"
+  ]
+}

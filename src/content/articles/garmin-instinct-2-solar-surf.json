@@ -1,0 +1,221 @@
+{
+  "id": 113,
+  "slug": "garmin-instinct-2-solar-surf",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Garmin Instinct 2 Solar Surf Edition: Análisis GPS y Olas",
+  "metaDescription": "Análisis del reloj GPS Garmin Instinct 2 Solar Surf Edition: carga solar, conteo automático de olas, gráficos de mareas y comparativa frente a Rip Curl y Casio.",
+  "primaryKeyword": "garmin instinct 2 solar surf",
+  "secondaryKeywords": [
+    "garmin instinct 2 solar surf amazon",
+    "garmin instinct 2 solar surf espana",
+    "garmin instinct 2 solar surf latinoamerica",
+    "comparativa garmin instinct 2 solar surf"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"garmin instinct 2 solar surf\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Garmin Instinct 2 Solar Surf",
+    "Casio G-Shock GBX-100",
+    "Rip Curl SearchGPS 2"
+  ],
+  "surfSpecBadge": {
+    "category": "Reloj Multideporte GPS de Surf",
+    "skillLevel": "Intermedio y Avanzado / Multideporte",
+    "waveOrTempRange": "Sumergible 100 m (10 ATM) + Carga Solar",
+    "systemOrMaterial": "Polímero Reforzado + Cristal Power Glass + GPS Multisatélite"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1580,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Garmin Instinct 2 Solar Surf Edition es el reloj GPS más completo para surfistas que también practican running, gimnasio, MTB o natación. Su lente Power Glass ofrece autonomía prácticamente ilimitada en modo reloj con exposición solar, registra automáticamente cada ola surfeada (velocidad punta, distancia recorrida y tiempo), muestra tablas de mareas sin depender del móvil y permite sincronizar grabaciones de vídeo con Surfline Sessions.",
+  "comparisonTable": {
+    "caption": "Comparativa del Garmin Instinct 2 Solar Surf frente a dos relojes de surf rivales",
+    "headers": [
+      "Modelo",
+      "GPS y Conteo de Olas",
+      "Autonomía",
+      "Mareas",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Garmin Instinct 2 Solar Surf",
+        "Sí (GPS/GLONASS/Galileo) + Surfline Sessions",
+        "Hasta 28 días smartwatch / ilimitada solar; 30 h GPS",
+        "Sí (datos globales vía Garmin Connect)",
+        "Surfistas que entrenan otros deportes y quieren métrica total"
+      ],
+      [
+        "Casio G-Shock GBX-100",
+        "No (solo mareas, horas sol y pasos)",
+        "2 años con pila CR2032",
+        "Sí (3.300 spots preinstalados)",
+        "Quienes buscan un reloj irrompible sin cables de carga"
+      ],
+      [
+        "Rip Curl SearchGPS 2",
+        "Sí (GPS específico de surf)",
+        "Unos 10 h en GPS / varios meses en reloj",
+        "Sí (1.400 playas Surfline)",
+        "Uso exclusivo para surfear con interfaz mínima"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garmin Instinct 2 Solar Surf Edition",
+      "badge": "Modelo Analizado",
+      "bestFor": "Surfistas que quieren registrar olas con GPS, vigilar su pulso/recuperación y usarlo fuera del agua",
+      "priceRange": "340–420 € / $",
+      "keySpecs": [
+        "Caja de 45 mm de polímero reforzado con fibra y resistencia térmica/golpes MIL-STD-810",
+        "Resistencia al agua 10 ATM (100 metros) específica para impactos de olas",
+        "Actividad de Surf integrada + compatibilidad con cámaras Surfline Sessions",
+        "Sensor de frecuencia cardíaca en muñeca que funciona bajo el agua y carga solar Power Glass"
+      ],
+      "pros": [
+        "Autonomía espectacular: olvídate de cargarlo cada semana incluso usando el GPS",
+        "Ecosistema Garmin Connect muy superior para analizar trazadas, velocidad y salud",
+        "Sirve igual para surfear que para correr, hacer surfskate, nadar o ir a la montaña"
+      ],
+      "cons": [
+        "Pantalla monocroma sin mapas a color (aunque muy nítida bajo el sol)",
+        "Precio claramente superior a un reloj de mareas sin GPS"
+      ],
+      "analysis": "El Garmin Instinct 2 Solar Surf Edition destaca por resolver la mayor queja de los relojes GPS deportivos: tener que enchufarlos cada dos o tres baños. Gracias a su pantalla monocroma MIP de bajo consumo y al anillo solar Power Glass, puedes pasar semanas enteras sin ver el cable de carga si pasas horas al aire libre. Dentro del agua, su perfil dedicado de Surf detecta cuándo remas y cuándo te pones de pie para deslizar sobre la pared, midiendo la velocidad máxima, la longitud de cada ola y el número total de baños. Al sincronizar con el móvil en el coche, vuelca las trazadas sobre mapa satélite en Garmin Connect y, si surfeas en playas con cámara de Surfline, vincula automáticamente el vídeo de cada ola con tu registro.",
+      "queryES": "Garmin Instinct 2 Solar Surf",
+      "queryUS": "Garmin Instinct 2 Solar Surf Edition"
+    },
+    {
+      "name": "Casio G-Shock G-Lide GBX-100",
+      "badge": "Rey de la Simplicidad",
+      "bestFor": "Quienes solo necesitan gráfico de mareas fiable, luz solar y resistencia extrema sin cargar batería",
+      "priceRange": "140–170 € / $",
+      "keySpecs": [
+        "Pantalla MIP de alta definición con gráfico de mareas y fase lunar",
+        "Resistencia al agua 200 m (20 ATM)",
+        "Pila de botón de 2 años de duración"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Garmin Instinct 2 Solar",
+        "Cero preocupación por cargadores en viajes largos de surf"
+      ],
+      "cons": [
+        "No tiene GPS ni mide velocidad ni distancia remada",
+        "Sin sensor cardíaco ni métricas de recuperación"
+      ],
+      "analysis": "Si no te interesa ver cuántas olas cogiste en un mapa ni controlar tus pulsaciones semanales, el Casio G-Shock GBX-100 sigue siendo la opción más racional. Su pantalla MIP se lee con la misma nitidez que la del Garmin bajo reflejos intensos del mar, resiste 200 metros y funciona con una pila convencional durante dos años. Es un reloj puramente táctico para saber la hora, la marea y cuánto queda de luz.",
+      "queryES": "Casio G-Shock GBX-100 surf",
+      "queryUS": "Casio G-Shock GBX-100 tide watch"
+    },
+    {
+      "name": "Rip Curl SearchGPS 2",
+      "badge": "Alternativa 100% Surf",
+      "bestFor": "Surfistas que solo quieren botón de inicio, conteo de olas y mareas Surfline sin menús complejos",
+      "priceRange": "240–290 € / $",
+      "keySpecs": [
+        "GPS rápido optimizado para detección de olas en superficie",
+        "Mareas automáticas de más de 1.400 spots",
+        "Carcasa ligera de policarbonato sumergible a 100 m"
+      ],
+      "pros": [
+        "Interfaz ultra directa pensada exclusivamente para entrar al agua",
+        "Muy cómodo y ligero bajo la manga del neopreno"
+      ],
+      "cons": [
+        "Limitado fuera del surf: no es un reloj deportivo completo para correr o entrenar",
+        "Autonomía muy inferior a la del Garmin Instinct 2 Solar"
+      ],
+      "analysis": "El Rip Curl SearchGPS 2 ofrece una experiencia plug-and-play si tu único objetivo es registrar tus baños y ver tus estadísticas en la comunidad Rip Curl. Frente al Garmin Instinct 2 Solar Surf, pierde en calidad de materiales, autonomía, sensores de salud (no mide frecuencia cardíaca ni sueño) y polivalencia para otros deportes, aunque sigue siendo una opción cómoda y más ligera bajo un 4/3 mm ajustado.",
+      "queryES": "Rip Curl SearchGPS 2",
+      "queryUS": "Rip Curl SearchGPS 2 watch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-actividad-surf-garmin",
+      "heading": "Cómo funciona el perfil de Surf y Surfline Sessions",
+      "level": 2,
+      "paragraphs": [
+        "El perfil específico de Surf del Instinct 2 Solar combina el GPS multisatélite (GPS, GLONASS y Galileo) con el acelerómetro interno de 3 ejes. Cuando superas un umbral de velocidad sostenida tras remar, el reloj identifica el inicio de la ola y guarda tu velocidad punta en km/h o nudos, la duración de la cabalga y la distancia exacta hasta que sales de la pared.",
+        "Además, incluye la función de mareas directamente en la esfera o en un widget de acceso rápido mediante un botón lateral. Antes de entrar al agua puedes comprobar la altura actual, las próximas pleamares y bajamares y el tiempo restante de sol. Si deseas comparar cómo gestionan estos datos otros modelos, visita nuestra guía de <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a>."
+      ],
+      "bullets": [
+        "Registro automático de número de olas, ola más larga y velocidad máxima de la sesión",
+        "Widget de mareas consultable sin conexión una vez descargado el punto por Bluetooth",
+        "Sincronización directa con cámaras Surfline para recortar tus olas en vídeo"
+      ]
+    },
+    {
+      "id": "autonomia-carga-solar-en-la-practica",
+      "heading": "Carga solar Power Glass: realidad frente a marketing",
+      "level": 2,
+      "paragraphs": [
+        "Conviene entender qué hace exactamente la lente Power Glass de Garmin. En uso diario como smartwatch (notificaciones, pulso 24/7 y widget de mareas), si pasas unas tres horas al día en exteriores con luz solar directa (50.000 lux), el reloj prácticamente mantiene o recupera batería de forma indefinida.",
+        "Cuando activas el GPS dentro del agua, el consumo sube, pero aun así ofrece hasta 30 horas de GPS continuo (hasta 48 horas con sol intenso). En términos prácticos, si surfeas cinco baños de dos horas a la semana, solo tendrás que enchufarlo una vez cada dos o tres semanas. Para entender mejor cuándo aprovechar esas sesiones, repasa <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>."
+      ],
+      "callout": {
+        "label": "Tip bajo el Neopreno",
+        "text": "Si surfeas con traje largo 4/3 mm o 5/4 mm en invierno, recuerda sacar el reloj por encima del puño del neopreno (o recoger un poco la manga) para que no pierda recepción GPS ni tape la lente solar."
+      }
+    },
+    {
+      "id": "ergonomia-y-comodidad-bajo-agua",
+      "heading": "Ergonomía, botones y durabilidad frente a salitre y golpes",
+      "level": 2,
+      "paragraphs": [
+        "La caja de 45 mm (también existe versión 2S de 40 mm para muñecas estrechas) tiene un bisel elevado que protege el cristal frente a golpes contra la tabla o rocas. Los cinco botones físicos tienen textura estriada para manejarlos con manos frías o con guantes de neopreno de 3 mm sin depender de pantallas táctiles, que fallan bajo el agua.",
+        "Tras cada baño en el mar, basta con enjuagar el reloj con agua dulce para evitar que la sal cristalice en el orificio del barómetro o en los pasadores de la correa. Y si quieres completar tu equipamiento de salud en aguas frías y ventosas, no olvides proteger tus oídos con unos <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a> y conocer <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>."
+      ]
+    },
+    {
+      "id": "garmin-instinct-2-solar-vs-competencia",
+      "heading": "¿Para quién merece la pena frente a Casio o Apple Watch?",
+      "level": 2,
+      "paragraphs": [
+        "Frente a un Apple Watch Ultra, el Garmin Instinct 2 Solar Surf ofrece botones físicos fiables bajo el agua, resistencia superior a impactos y diez veces más autonomía por menos de la mitad de precio. Frente a un Casio G-Shock de mareas, aporta GPS real, sensor cardíaco y seguimiento completo de entrenamiento físico.",
+        "Solo deberías descartarlo si buscas pantalla AMOLED a color con mapas topográficos completos (donde entra la serie Garmin Fenix o Epix) o si jamás usas el reloj fuera de la playa y prefieres gastar lo mínimo posible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión del Garmin Instinct 2 elegir para surfear",
+    "paragraphs": [
+      "Asegúrate de buscar específicamente la etiqueta «Surf Edition» (en versión Solar o estándar), ya que es la que trae precargada la actividad nativa de Surf, el widget de mareas en la interfaz principal y la compatibilidad directa con Surfline Sessions.",
+      "Si tienes muñeca fina o te molesta un reloj de 45 mm bajo la manga del traje de invierno, revisa también el tamaño 2S Surf Edition (40 mm), que conserva exactamente las mismas funciones de GPS y mareas en un formato más compacto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Garmin Instinct 2 Solar Surf necesita el móvil dentro del agua?",
+      "answer": "No. El reloj graba tus olas con su propio GPS interno y muestra las mareas previamente descargadas. Solo necesitas el teléfono después del baño para sincronizar la sesión por Bluetooth."
+    },
+    {
+      "question": "¿Funciona el sensor de pulso cardíaco bajo el agua al surfear?",
+      "answer": "Sí, el sensor Garmin Elevate mide la frecuencia cardíaca bajo el agua durante la actividad de surf y natación, aunque para máxima precisión conviene llevar la correa bien ajustada un dedo por encima del hueso de la muñeca."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Instinct 2 Surf normal y el Solar Surf?",
+      "answer": "El modelo Solar añade la lente de carga solar Power Glass que extiende la autonomía en exteriores y añade Garmin Pay para pagos sin contacto en el estándar Solar en determinadas regiones."
+    },
+    {
+      "question": "¿Resiste los golpes contra la tabla o revolcones fuertes?",
+      "answer": "Sí, cuenta con certificación militar MIL-STD-810 frente a impactos y choques térmicos, además de resistencia al agua de 10 ATM (100 metros)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

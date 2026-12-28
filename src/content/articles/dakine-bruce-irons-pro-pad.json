@@ -1,0 +1,269 @@
+{
+  "id": 22,
+  "slug": "dakine-bruce-irons-pro-pad",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "inventos-leashes-grips",
+  "title": "Dakine Bruce Irons Pro Traction Pad: Análisis del Grip",
+  "metaDescription": "Review del grip trasero de 5 piezas Dakine Bruce Irons Pro: arco central de 7 mm, kick tail alto de 25 mm y agarre Positraction en giros verticales.",
+  "primaryKeyword": "dakine bruce irons traction pad",
+  "secondaryKeywords": [
+    "dakine bruce irons pro pad",
+    "grip surf dakine bruce irons",
+    "traction pad 5 piezas dakine",
+    "opiniones dakine bruce irons pad"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"dakine bruce irons traction pad\" con análisis de su diseño en 5 piezas, kick tail y adhesivo 3M frente a rivales.",
+  "amazonBrandsModels": [
+    "Dakine Bruce Irons Pro Pad",
+    "Dakine Pro Comp Pad",
+    "FCS T-3 Pad"
+  ],
+  "surfSpecBadge": {
+    "category": "Grip Trasero de 5 Piezas",
+    "skillLevel": "Intermedio y Avanzado",
+    "waveOrTempRange": "Shortboards, híbridas y step-ups",
+    "systemOrMaterial": "Espuma EVA biodegradable + Adhesivo 3M"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1958,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Dakine Bruce Irons Pro Traction Pad es un grip trasero de cinco piezas diseñado para shortboards y tablas de prestaciones con colas estándar o anchas. Combina un arco central de 7 mm, un kick tail elevado de 25 mm con bordes biselados y el relieve Positraction de Dakine, ofreciendo un bloqueo firme del pie trasero en giros verticales y tubos sin sacrificar la sensibilidad sobre la tabla.",
+  "comparisonTable": {
+    "caption": "Comparativa del Dakine Bruce Irons Pro Pad frente a otros grips de referencia en Amazon",
+    "headers": [
+      "Modelo",
+      "Piezas",
+      "Arco central",
+      "Altura Kick Tail",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Dakine Bruce Irons Pro Pad",
+        "5 piezas",
+        "7 mm",
+        "25 mm (biselado)",
+        "Shortboards y colas anchas o medias; giro agresivo"
+      ],
+      [
+        "Dakine Pro Comp Pad",
+        "3 piezas",
+        "Plano (sin arco)",
+        "20 mm",
+        "Surfistas que prefieren sentir el cóncavo sin arco marcado"
+      ],
+      [
+        "FCS T-3 Traction Pad",
+        "3 piezas",
+        "Arco Coffin de perfil medio",
+        "Alto con ranuras de liberación",
+        "Tablas estrechas de alto rendimiento y pies medianos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dakine Bruce Irons Pro Pad",
+      "badge": "Modelo Analizado",
+      "bestFor": "Surfistas de nivel intermedio y avanzado que buscan un grip de 5 piezas versátil, adherente y duradero",
+      "priceRange": "42–55 € / $",
+      "keySpecs": [
+        "Configuración modular de 5 piezas adaptable a distintos anchos de cola",
+        "Arco central de 7 mm y kick tail vertical de 25 mm con bordes biselados",
+        "Relieve Positraction Grid con perforaciones para drenaje de agua",
+        "Espuma Friendly Foam (EVA biodegradable) con adhesivo 3M de grado marino"
+      ],
+      "pros": [
+        "La división en 5 piezas permite abrir o cerrar el pad según el ancho del tail",
+        "El kick tail de 25 mm ofrece un tope clarísimo para empujar el pie trasero",
+        "Adhesivo 3M extremadamente fiable que no se levanta por las esquinas"
+      ],
+      "cons": [
+        "El arco de 7 mm puede resultar algo alto si estás acostumbrado a grips planos",
+        "Al ser de 5 piezas exige medir bien la simetría al pegarlo en la tabla"
+      ],
+      "analysis": "El Dakine Bruce Irons Pro Pad lleva años siendo uno de los grips más vendidos en tiendas de surf y Amazon por una razón muy simple: su geometría funciona igual de bien en un shortboard estrecho de olas potentes que en una tabla híbrida de cola algo más ancha. Al estar dividido en cinco piezas independientes, puedes juntarlas para colas squash o pin estrechas, o separar ligeramente los laterales para cubrir mejor una cola swallow o fish moderno. Su relieve Positraction combina cuadros pequeños con ranuras y perforaciones pasantes que evacuan la película de agua al instante, evitando que el pie patine en un bottom turn fuerte o al aterrizar una maniobra. El arco central de 7 mm ayuda a localizar el centro de la tabla sin mirar abajo, mientras que el kick tail de 25 mm con ángulo vertical y bordes biselados frena el pie justo encima de las quillas traseras sin generar rozaduras en el puente del pie o en escarpines. Si lo comparamos con el Dakine Pro Comp, el Bruce Irons aporta mucho más soporte en el arco y un tope trasero más contundente; frente al FCS T-3, resulta más adaptable a distintas anchuras de tail y su espuma EVA aguanta mejor el paso de los años sin aplastarse.",
+      "queryES": "Dakine Bruce Irons Pro Traction Pad",
+      "queryUS": "Dakine Bruce Irons Pro Traction Pad"
+    },
+    {
+      "name": "Dakine Pro Comp Pad",
+      "badge": "Alternativa Plana",
+      "bestFor": "Surfistas que prefieren un pad fino de 3 piezas sin arco central marcado",
+      "priceRange": "38–48 € / $",
+      "keySpecs": [
+        "Diseño tradicional de 3 piezas",
+        "Sin arco central (superficie plana) y kick tail de 20 mm",
+        "Relieve Positraction con recortes para aligerar peso",
+        "Adhesivo 3M de alta fijación"
+      ],
+      "pros": [
+        "Máxima sensibilidad directa sobre los cóncavos de la tabla",
+        "Instalación más rápida al constar solo de 3 piezas",
+        "Kick tail de 20 mm más discreto para pies pequeños"
+      ],
+      "cons": [
+        "Menor sujeción lateral en maniobras muy verticales que el Bruce Irons",
+        "Menos margen de adaptación para colas muy anchas"
+      ],
+      "analysis": "El Dakine Pro Comp Pad es la opción lógica dentro de la misma marca para quien siente que un arco de 7 mm interfiere con su pisada natural. Al carecer de elevación en el centro y contar con un kick tail de 20 mm algo más bajo, permite deslizar el pie trasero hacia delante y atrás con menos obstáculo. Es muy cómodo en olas pequeñas o tablas muy finas, aunque en olas huecas donde necesitas bloquear el talón contra un tope firme, el Bruce Irons Pro ofrece más seguridad.",
+      "queryES": "Dakine Pro Comp Traction Pad",
+      "queryUS": "Dakine Pro Comp Traction Pad"
+    },
+    {
+      "name": "FCS T-3 Traction Pad",
+      "badge": "Rival Directo",
+      "bestFor": "Tablas performance de cola estrecha y surfistas que buscan una espuma de tacto fino",
+      "priceRange": "42–52 € / $",
+      "keySpecs": [
+        "3 piezas con arco tipo Coffin de perfil medio",
+        "Superficie lijada para mayor agarre en mojado",
+        "Kick tail alto con canales de resistencia",
+        "Espuma ultrafina para mayor tacto de tabla"
+      ],
+      "pros": [
+        "Tacto muy directo y ligero bajo la planta del pie",
+        "Superficie lijada muy adherente incluso con agua muy fría",
+        "Estética minimalista y recortes limpios"
+      ],
+      "cons": [
+        "Menos versátil en anchura que un diseño de 5 piezas",
+        "La espuma fina puede resultar algo dura en sesiones largas sin escarpines"
+      ],
+      "analysis": "El FCS T-3 compite cara a cara con el Dakine Bruce Irons en el segmento de grips de alto rendimiento. Su principal diferencia está en la textura de la espuma EVA: FCS apuesta por una superficie micro-lijada muy delgada que transmite cada vibración de la pared, mientras que Dakine confía en su patrón Positraction en relieve, ligeramente más mullido bajo el talón. Si buscas amortiguación y adaptabilidad a diferentes colas, el Bruce Irons es más polivalente.",
+      "queryES": "FCS T-3 Traction Pad",
+      "queryUS": "FCS T-3 Traction Pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-5-piezas",
+      "heading": "Ventajas reales de un grip de 5 piezas frente a uno de 3 piezas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos surfistas pasan por alto que no todas las colas de tabla miden lo mismo. Un shortboard estándar suele rondar las 14,5 pulgadas en el tail, mientras que una tabla híbrida o un fish moderno puede superar las 16 pulgadas. Un pad de 3 piezas viene preconfigurado para un ancho concreto; si lo separas mucho, deja huecos incómodos bajo el pie.",
+        "Al dividir el conjunto en cinco módulos, el Dakine Bruce Irons Pro Pad permite ajustar la separación entre el bloque central y las dos alas laterales sin perder continuidad en el apoyo. Además, resulta mucho más sencillo sortear el tapón del invento (leash plug) sin tener que recortar la espuma con un cúter."
+      ],
+      "bullets": [
+        "Ajuste preciso en colas squash, round, pin y swallow moderadas.",
+        "Menor desperdicio de material al adaptarse a la curva del canto trasero.",
+        "Posibilidad de alinear el bloque central exactamente sobre el stringer."
+      ]
+    },
+    {
+      "id": "arco-7mm-kick-tail-25mm",
+      "heading": "Ergonomía del arco de 7 mm y el kick tail vertical de 25 mm",
+      "level": 2,
+      "paragraphs": [
+        "El corazón funcional de este modelo reside en dos cotas muy definidas: un arco central de 7 mm de altura y un kick tail trasero de 25 mm. El arco encaja en el puente del pie y aporta una referencia táctil inmediata cuando haces el take-off sin mirar hacia atrás.",
+        "Por su parte, el kick tail de 25 mm cuenta con un ángulo vertical pronunciado pero con los bordes exteriores biselados. Este biselado evita que el agua golpee contra una pared recta cuando la tabla está enterrada en el canto, reduciendo el arrastre hidrodinámico. A la hora de realizar un snap o un cutback, apoyas el canto exterior del pie contra ese escalón de 25 mm y transfieres toda la fuerza directamente sobre las quillas."
+      ],
+      "callout": {
+        "label": "Dato de Montaje",
+        "text": "Coloca el borde trasero del kick tail justo delante del tapón del invento (a unos 1,5 o 2 cm), nunca encima de él. Así tu pie trasero quedará alineado directamente sobre la quilla central."
+      }
+    },
+    {
+      "id": "instalacion-correcta-adhesivo-3m",
+      "heading": "Cómo pegar el Dakine Bruce Irons Pro Pad para que no se despegue jamás",
+      "level": 2,
+      "paragraphs": [
+        "El adhesivo 3M de grado marino que incorpora Dakine es prácticamente definitivo si preparas bien la superficie, pero fallará en cuestión de semanas si quedan restos de parafina o grasa de las manos sobre la fibra. Si la tabla es usada, retira toda la cera con un peine y limpia la zona a fondo con alcohol isopropílico o disolvente específico para tablas.",
+        "Una vez limpia y seca la cola, presenta las cinco piezas sin quitar el papel protector y márcalas con cinta de carrocero. Retira el protector pieza por pieza empezando por el bloque central, presiona con fuerza desde el centro hacia los bordes para evitar burbujas de aire y deja reposar la tabla al menos 24 horas en un lugar seco antes de entrar al agua."
+      ],
+      "table": {
+        "caption": "Especificaciones de montaje y dimensiones del Dakine Bruce Irons Pro Pad",
+        "headers": [
+          "Parámetro",
+          "Medida / Especificación",
+          "Efecto práctico en el surf"
+        ],
+        "rows": [
+          [
+            "Longitud total",
+            "30,5 cm (12 pulgadas)",
+            "Cubre la zona óptima sobre las quillas traseras"
+          ],
+          [
+            "Anchura estándar",
+            "30 cm (11,75 pulgadas) ajustable",
+            "Se adapta a colas estrechas y medias"
+          ],
+          [
+            "Altura del arco central",
+            "7 mm",
+            "Referencia táctil del centro y soporte del puente"
+          ],
+          [
+            "Altura del Kick Tail",
+            "25 mm biselado",
+            "Bloqueo firme en giros verticales y tubos"
+          ],
+          [
+            "Tiempo de curado adhesivo",
+            "24 horas recomendado",
+            "Fijación estanca frente al agua salada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comportamiento-escarpines-pies-descalzos",
+      "heading": "Agarre descalzo frente al uso con escarpines de neopreno",
+      "level": 2,
+      "paragraphs": [
+        "En aguas cálidas o templadas, el relieve Positraction del Bruce Irons Pro ofrece una fricción muy equilibrada: agarra con firmeza sin llegar a irritar las yemas de los dedos ni la planta del pie tras baños de tres horas, algo que sí ocurre con algunos pads de diamante muy agresivos.",
+        "Cuando surfeas en invierno con escarpines de 3 mm o 5 mm (como los que analizamos en nuestra selección de los <a href=\"/mejores-grips-traccion-tabla-surf/\">mejores grips de tracción para tabla de surf</a>), el taco cuadrado de Dakine sigue mordiendo la suela de goma del botín sin acumular arena entre las ranuras, manteniendo intacta la sensación de control."
+      ]
+    },
+    {
+      "id": "combinacion-invento-categoria",
+      "heading": "Cómo combinarlo con el invento adecuado según tu tabla",
+      "level": 2,
+      "paragraphs": [
+        "Un buen grip trasero trabaja en equipo con el invento (leash) que llevas atado al tobillo. Si montas el Dakine Bruce Irons Pro en un shortboard rápido para olas limpias, emparejarlo con un invento ligero como el <a href=\"/dakine-kaimana-pro-comp/\">Dakine Kaimana Pro Comp</a> reduce el arrastre en el agua y evita que el cordón se enrede bajo tu pie trasero al pivotar.",
+        "Para baños con olas más pesadas o fondos de roca donde prima la resistencia frente a la ligereza, un modelo reforzado de 7 mm como el <a href=\"/dakine-kainui-team-leash/\">Dakine Kainui Team Leash</a> completa un conjunto prácticamente indestructible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar tu Dakine Bruce Irons Pro Pad",
+    "paragraphs": [
+      "El Dakine Bruce Irons Pro Traction Pad es una apuesta segura si buscas un grip duradero, con buen tope trasero y adaptable a diferentes colas. Asegúrate de comprobar la compatibilidad del color (negro clásico, camuflaje o tonos tierra) con el diseño de tu tabla y verifica que tu tabla no sea un softboard de espuma blanda, ya que el adhesivo 3M solo agarra con garantías sobre fibra de vidrio, epoxi o carcasas rígidas.",
+      "Si quieres comparar más opciones de agarre o revisar inventos compatibles para completar tu equipo, visita nuestra sección de <a href=\"/mejores-inventos-leashes-surf/\">mejores inventos y leashes de surf</a> en la categoría de <a href=\"/categoria/inventos-leashes-grips/\">inventos, leashes y grips</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Dakine Bruce Irons Pro Pad sirve para tablas tipo fish con cola swallow?",
+      "answer": "Sí, gracias a su diseño en 5 piezas puedes separar ligeramente las alas laterales respecto al bloque central para seguir la forma más ancha de un fish moderno, aunque en colas swallow muy anchas conviene dejar un pequeño espacio simétrico en el centro."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar tras pegar el grip antes de entrar al agua?",
+      "answer": "Lo recomendable es esperar un mínimo de 24 horas en un lugar seco y a temperatura ambiente para que el adhesivo 3M alcance su máxima adherencia química sobre la resina de la tabla."
+    },
+    {
+      "question": "¿Se puede despegar y reutilizar el pad en otra tabla?",
+      "answer": "No es recomendable. El adhesivo 3M se adhiere con tanta fuerza que al retirarlo suele deformar o rasgar la espuma EVA. Es un accesorio pensado para permanecer fijado de por vida en la misma tabla."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Bruce Irons Pro y el Dakine John John Florence?",
+      "answer": "El Bruce Irons tiene 5 piezas, arco central de 7 mm y kick tail de 25 mm. El modelo de John John Florence suele tener triple corte o 5 piezas con un kick tail similar de 25 mm pero un relieve más plano y recortes más amplios para ahorrar peso."
+    }
+  ],
+  "relatedSlugs": [
+    "dakine-kainui-team-leash",
+    "mejores-grips-traccion-tabla-surf",
+    "mejores-inventos-leashes-surf",
+    "dakine-kaimana-pro-comp"
+  ]
+}

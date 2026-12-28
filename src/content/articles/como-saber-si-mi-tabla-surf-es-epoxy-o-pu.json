@@ -1,0 +1,208 @@
+{
+  "id": 72,
+  "slug": "como-saber-si-mi-tabla-surf-es-epoxy-o-pu",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "Cómo Saber si tu Tabla es de Epoxy (EPS) o Poliéster (PU)",
+  "metaDescription": "5 comprobaciones fiables antes de aplicar resina reparadora para evitar derretir el núcleo de espuma por error.",
+  "primaryKeyword": "como saber si tabla surf es epoxy o pu",
+  "secondaryKeywords": [
+    "como saber si tabla surf es epoxy o pu amazon",
+    "como saber si tabla surf es epoxy o pu espana",
+    "como saber si tabla surf es epoxy o pu latinoamerica",
+    "guia practica como saber si tabla surf es epoxy o pu"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como saber si tabla surf es epoxy o pu\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Construcción y Reparación de Tablas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Diagnóstico previo a aplicar Solarez o resina",
+    "systemOrMaterial": "Núcleo EPS + Resina Epoxy vs Núcleo PU + Poliéster"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si tu tabla es de Epoxy (EPS) o Poliéster (PU) antes de repararla, busca primero el sello del fabricante o las siglas EPS/Epoxy junto al logo del shaper, revisa si falta el alma central de madera (típico en EPS moldeado o con carbono en cantos), observa si la espuma expuesta en un golpe tiene bolitas prensadas (EPS) o textura uniforme cremosa (PU), y recuerda la regla de oro: la resina epoxy sirve en ambos materiales, pero la de poliéster derrite el EPS.",
+  "comparisonTable": {
+    "caption": "5 señales visuales y táctiles para diferenciar una tabla Epoxy (EPS) de una Poliéster (PU)",
+    "headers": [
+      "Comprobación",
+      "Tabla Epoxy (núcleo EPS)",
+      "Tabla Poliéster (núcleo PU)",
+      "Fiabilidad"
+    ],
+    "rows": [
+      [
+        "Aspecto de la espuma en un toque",
+        "Bolitas blancas prensadas (tipo corcho blanco)",
+        "Espuma densa, lisa y uniforme (color crema/blanco)",
+        "Muy alta (100 %)"
+      ],
+      [
+        "Alma de madera (Stringer)",
+        "Muchas veces sin alma central (usa carbono en cantos)",
+        "Casi siempre lleva stringer central de madera",
+        "Media-alta"
+      ],
+      [
+        "Peso y flotabilidad",
+        "Muy ligera y sensación más corchosa/viva",
+        "Algo más pesada y con mayor inercia",
+        "Media"
+      ],
+      [
+        "Sonido al dar golpecitos",
+        "Más agudo y hueco/plástico",
+        "Más sordo y compacto",
+        "Orientativa"
+      ],
+      [
+        "Resina compatible",
+        "SOLO Resina Epoxy",
+        "Poliéster o Epoxy (ambas pegan)",
+        "Regla crítica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Solarez Epoxy UV Cure Ding Repair (2 oz)",
+      "badge": "Segura para Ambas Tablas",
+      "bestFor": "Reparaciones rápidas en tablas Epoxy (EPS) y también compatible con tablas PU",
+      "category": "Masilla Reparadora UV Epoxy",
+      "priceRange": "15–22 € / $",
+      "keySpecs": [
+        "Resina epoxy con fibra de vidrio picada lista para usar",
+        "No contiene estireno: 100 % segura sobre núcleos EPS",
+        "Curado rápido en 3–5 minutos bajo luz solar directa",
+        "Incluye lija de doble grano en el pack"
+      ],
+      "pros": [
+        "Zero riesgo de derretir la espuma aunque te equivoques de tabla",
+        "Reparación limpia en el propio parking en menos de diez minutos",
+        "Acabado muy duro y transparente tras lijar"
+      ],
+      "cons": [
+        "Tarda un poco más en endurecer en días muy nublados que la versión poliéster",
+        "Algo más difícil de lijar al ras si aplicas demasiada cantidad"
+      ],
+      "analysis": "Si tienes dudas sobre la construcción de tu tabla o viajas con un quiver mixto de tablas PU y EPS, el tubo de Solarez Epoxy es la compra más inteligente. Al no llevar disolvente de estireno, jamás derretirá un núcleo de poliestireno expandido (EPS) y además adhiere perfectamente sobre laminados de poliéster.",
+      "queryES": "Solarez Epoxy reparacion tabla surf",
+      "queryUS": "Solarez Epoxy Ding Repair"
+    },
+    {
+      "name": "Solarez Polyester UV Cure Ding Repair (2 oz)",
+      "badge": "Rápida para Tablas PU",
+      "bestFor": "Reparaciones exclusivas en tablas tradicionales de poliuretano (PU)",
+      "category": "Masilla Reparadora UV Poliéster",
+      "priceRange": "13–18 € / $",
+      "keySpecs": [
+        "Resina de poliéster reforzada con fibra de vidrio",
+        "Curado ultrarrápido (1–3 minutos al sol)",
+        "Fácil de lijar para igualar el contorno del canto",
+        "Compatible ÚNICAMENTE con núcleos PU"
+      ],
+      "pros": [
+        "Lijado más suave y rápido que la resina epoxy",
+        "Endurece casi al instante incluso con sol suave",
+        "Precio ligeramente más bajo"
+      ],
+      "cons": [
+        "PROHIBIDA en tablas EPS/Epoxy: el estireno devora y funde el núcleo al instante",
+        "Olor químico intenso durante la aplicación"
+      ],
+      "analysis": "La masilla Solarez de poliéster es fantástica para tablas clásicas de PU por su rapidez de curado y lo bien que se lija, pero exige estar 100 % seguro de que la tabla no es EPS antes de abrir el tapón.",
+      "queryES": "Solarez Polyester reparacion tabla surf",
+      "queryUS": "Solarez Polyester Ding Repair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-no-equivocarse",
+      "heading": "Por qué equivocarte de resina arruina una tabla en segundos",
+      "level": 2,
+      "paragraphs": [
+        "La pregunta de si una tabla es de Epoxy (EPS) o Poliéster (PU) no es una simple curiosidad técnica: se convierte en una emergencia en cuanto sufres un toque contra una roca o el bordillo del parking. El núcleo de poliuretano (PU) resiste los disolventes químicos de la resina de poliéster, pero el núcleo de poliestireno expandido (EPS, parecido al corcho blanco de embalaje) se disuelve literalmente al entrar en contacto con el estireno de la resina de poliéster.",
+        "Si aplicas masilla reparadora de poliéster sobre un golpe abierto en una tabla EPS, verás cómo empieza a burbujear y a excavar un cráter cada vez más profundo dentro de tu tabla. Por el contrario, la resina epoxy es químicamente neutra con ambos núcleos."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Reparación",
+        "text": "Si tras hacer las 5 comprobaciones sigues teniendo la mínima duda, usa SIEMPRE resina Epoxy (como <a href=\"/kits-reparacion-tablas-surf-solarez/\">Solarez Epoxy</a>). El epoxy pega sobre PU sin problemas, pero el poliéster destruye el EPS."
+      }
+    },
+    {
+      "id": "cinco-comprobaciones-fiables",
+      "heading": "Las 5 comprobaciones fiables para identificar tu tabla",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar la lija y la resina, revisa estos cinco puntos en orden:"
+      ],
+      "bullets": [
+        "1. Etiqueta y tecnología del fabricante: busca junto al logo o en los datos escritos a lápiz cerca del stringer siglas como EPS, Epoxy, Tuflite, Surftech, FutureFlex, Spine-Tek, Thunderbolt o Helium. Todas ellas indican núcleo EPS y resina epoxy.",
+        "2. Textura de la espuma en el golpe: si la fibra ya está abierta, mira el interior con buena luz. El EPS está formado por pequeñas bolitas blancas prensadas; el PU es una espuma uniforme, compacta y ligeramente cremosa.",
+        "3. Presencia de alma central (stringer) o carbono lateral: la mayoría de tablas PU llevan una tira fina de madera de punta a punta en el centro. Muchas tablas EPS modernas eliminan la madera central y refuerzan los cantos con tiras negras de carbono o llevan un alma blanca sintética (Spine-Tek).",
+        "4. Tono blanco del laminado y peso: las tablas Epoxy suelen tener un blanco más brillante y azulado y pesan sensiblemente menos en la mano a igualdad de litros que una tabla PU tradicional.",
+        "5. Sonido y tacto: al dar unos golpecitos suaves con los nudillos en el centro del deck, el EPS suele sonar más agudo y resonante, mientras que el PU ofrece un sonido más apagado y sólido."
+      ]
+    },
+    {
+      "id": "excepciones-que-confunden",
+      "heading": "Cuidado con las tablas PU laminadas con Epoxy y los softboards",
+      "level": 2,
+      "paragraphs": [
+        "Existe una construcción híbrida cada vez más popular entre shapers artesanales: núcleo tradicional de poliuretano (PU) laminado con resina Epoxy por fuera para ganar resistencia a los abollones sin perder la inercia clásica del PU. En este caso, si el golpe no ha llegado al núcleo o si reparas con epoxy, acertarás siempre.",
+        "En el caso de los softboards (tablas de espuma EVA con suela plástica), casi todos utilizan núcleo interior de EPS o espuma cerrada, por lo que también debes evitar las resinas de poliéster y recurrir a colas flexibles específicas o masilla epoxy suave si se abre la zona de los tapones."
+      ]
+    },
+    {
+      "id": "solarez-epoxy-vs-polyester",
+      "heading": "Qué kit de reparación llevar en tu coche o viaje",
+      "level": 2,
+      "paragraphs": [
+        "Para reparaciones de emergencia en la playa, la diferencia práctica entre tubos está detallada en nuestra comparativa de <a href=\"/solarez-epoxy-vs-polyester/\">Solarez Epoxy vs Polyester</a>. Como norma general para viajar ligero, un único tubo de Solarez Epoxy te saca de apuros con cualquier tabla de tu grupo.",
+        "Y si además aprovechas el mantenimiento para limpiar la tabla vieja y renovar el agarre, recuerda elegir la densidad de cera adecuada en nuestra guía de <a href=\"/mejores-ceras-parafinas-surf/\">mejores ceras y parafinas de surf</a> o probar una cera de alto rendimiento como <a href=\"/mr-zogs-sex-wax-quick-humps/\">Mr. Zog's Sex Wax Quick Humps</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Pasos rápidos antes de aplicar la resina en el toque",
+    "paragraphs": [
+      "Asegúrate de que el núcleo esté completamente seco (deja la tabla a la sombra en lugar ventilado 24 horas si ha entrado agua salada), lija los bordes sueltos de fibra con grano 100–120 y limpia con acetona o alcohol isopropílico si no hay espuma expuesta.",
+      "Aplica la masilla o resina Epoxy, cúbrela con plástico transparente para alisar si trabajas con Solarez, cura al sol 3–5 minutos y lija suavemente hasta dejar el canto liso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar resina Epoxy sobre una tabla de poliéster (PU)?",
+      "answer": "Sí, sin ningún problema. La resina epoxy adhiere perfectamente tanto sobre fibra de vidrio laminada con poliéster como sobre núcleos de poliuretano (PU), ofreciendo además una reparación muy resistente."
+    },
+    {
+      "question": "¿Qué pasa si aplico resina de poliéster en una tabla Epoxy?",
+      "answer": "El estireno presente en la resina de poliéster disuelve químicamente el núcleo de espuma EPS (poliestireno expandido), creando un agujero cada vez más grande en cuestión de segundos."
+    },
+    {
+      "question": "¿Cómo sé si una tabla pintada entera de blanco o con diseño opaco es Epoxy o PU?",
+      "answer": "Revisa primero los tapones de quillas (en muchos EPS se ve el refuerzo alrededor), busca el logo de tecnología del shaper (EPS, FutureFlex, Helium, Tuflite) o comprueba el peso. Si no hay pistas claras y el golpe es pequeño, usa resina Epoxy para ir 100 % seguro."
+    },
+    {
+      "question": "¿Se puede reparar una tabla de surf con silicona o pegamento instantáneo?",
+      "answer": "No es recomendable. La silicona no endurece estructuralmente, impide que la resina futura agarre bien sobre esa zona y acaba filtrando agua; el pegamento de cianoacrilato también puede dañar el núcleo EPS y se agrieta con el flex de la tabla."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-epoxy-vs-polyester"
+  ]
+}

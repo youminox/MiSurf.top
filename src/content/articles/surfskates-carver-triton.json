@@ -1,0 +1,252 @@
+{
+  "id": 265,
+  "slug": "surfskates-carver-triton",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "tablas-softboards-surfskate",
+  "title": "Surfskates Carver y Triton: Guía de Ejes y Modelos",
+  "metaDescription": "Comparamos las tablas Carver y la línea accesible Triton by Carver en Amazon: qué wheelbase y eje elegir según tu estatura y estilo de surf.",
+  "primaryKeyword": "surfskates carver modelos",
+  "secondaryKeywords": [
+    "surfskates carver modelos amazon",
+    "surfskates carver modelos espana",
+    "surfskates carver modelos latinoamerica",
+    "comparativa surfskates carver modelos"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en \"surfskates carver modelos\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Carver C7 Complete",
+    "Carver CX Complete",
+    "Triton by Carver Astral",
+    "Triton by Carver Signal"
+  ],
+  "surfSpecBadge": {
+    "category": "Entrenamiento en Tierra (Surfskate)",
+    "skillLevel": "Principiante a Avanzado",
+    "waveOrTempRange": "Asfalto liso, paseos marítimos y bowls",
+    "systemOrMaterial": "Ejes Carver C7 (muelle) y CX (bushing invertido)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1644,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Carver Skateboards divide su catálogo entre los ejes C7 (con brazo articulado y muelle interno para giros fluidos tipo surf clásico) y los CX (eje invertido más ligero, vivo y estable para bombear y entrar en bowls). La submarca Triton by Carver monta exactamente el mismo eje CX original sobre tablas de 7 láminas algo más sobrias, reduciendo el precio entre un 30% y un 40%.",
+  "comparisonTable": {
+    "caption": "Comparativa de surfskates Carver y Triton by Carver según eje, tamaño y uso",
+    "headers": [
+      "Modelo",
+      "Sistema de eje",
+      "Largo y Wheelbase típico",
+      "Sensación de giro",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Carver C7 Complete",
+        "C7 (muelle regulable)",
+        "30\" a 33.75\" (WB 16.5\" – 19\")",
+        "Suave, amplio y muy fluido",
+        "Pumping en llano, carving largo y flow"
+      ],
+      [
+        "Carver CX Complete",
+        "CX (kingpin invertido)",
+        "29\" a 32.5\" (WB 15.5\" – 18\")",
+        "Rápido, reactivo y con rebote",
+        "Surf técnico, snaps, bowls y street"
+      ],
+      [
+        "Triton by Carver Astral",
+        "CX original",
+        "29\" x 9.75\" (WB 15.25\")",
+        "Ágil y nervioso",
+        "Menores de 1.72 m o skaters ligeros"
+      ],
+      [
+        "Triton by Carver Signal",
+        "CX original",
+        "31\" x 9.75\" (WB 17\")",
+        "Equilibrado y estable",
+        "Estaturas medias (1.70 – 1.85 m) con presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Carver C7 Complete",
+      "badge": "Más Fiel al Surf Clásico",
+      "bestFor": "Practicar bottom turns, cutbacks suaves y bombeo continuo en paseos marítimos",
+      "priceRange": "275–330 €/$",
+      "keySpecs": [
+        "Eje delantero articulado C7 con tensión de muelle ajustable",
+        "Eje trasero C2 estándar de apoyo",
+        "Tablas de arce canadiense de 7 láminas con ruedas Roundhouse 69-70 mm",
+        "Largo habitual de 30.75\" a 33.75\" según modelo (Emerald Peak, Resin, Greenroom)"
+      ],
+      "pros": [
+        "El muelle permite bombear desde parado sin esfuerzo excesivo",
+        "Radio de giro muy fluido que imita la línea de una tabla de surf",
+        "Puedes apretar o aflojar el muelle con llave Allen según tu progreso"
+      ],
+      "cons": [
+        "Más pesado en la parte delantera que el eje CX",
+        "Tiene más piezas móviles que requieren limpieza y engrase ocasional"
+      ],
+      "analysis": "El Carver C7 Complete es el sistema que dio origen al surfskate moderno. Su brazo oscilante con muelle interno crea una transición muy suave de canto a canto, permitiendo alargar los giros sin que la rueda delantera se clave ni pierda velocidad. Si tu objetivo principal es salir a rodar por el paseo marítimo o un parking liso para interiorizar la rotación de hombros y el flow entre maniobras sin poner el pie en el suelo, el C7 sigue siendo insuperable. Modelos clásicos como el Resin (31\") o el Greenroom (33.75\") cubren prácticamente cualquier estatura.",
+      "queryES": "carver c7 surfskate completo",
+      "queryUS": "carver c7 complete surfskate"
+    },
+    {
+      "name": "Carver CX Complete",
+      "badge": "Mejor Todo Terreno y Bowls",
+      "bestFor": "Surfistas intermedios que entrenan snaps explosivos, pumping fuerte y skatepark",
+      "priceRange": "250–305 €/$",
+      "keySpecs": [
+        "Eje delantero CX de geometría invertida sin muelle",
+        "Menor peso y cero piezas móviles complejas",
+        "Ruedas Roundhouse Eco / Concave de 69 mm 78A",
+        "Gran variedad de shapes (Knox Quill, Kai Lenny, Lost RNF)"
+      ],
+      "pros": [
+        "Mucho más estable al bajar rampas o rodar por skateparks de hormigón",
+        "Mantenimiento mínimo (solo bushings estándar de uretano)",
+        "Respuesta rápida y directa ideal para snaps y giros verticales"
+      ],
+      "cons": [
+        "Exige más técnica corporal para bombear en llano a baja velocidad",
+        "Menos sensación flotante en giros amplios que el C7"
+      ],
+      "analysis": "El Carver CX Complete es actualmente el eje favorito de los surfistas que buscan mejorar su surf técnico y no solo pasear. Al prescindir del brazo oscilante con muelle y usar una geometría de kingpin invertido con ángulo agresivo, el CX ofrece un rebote vivo y directo que te obliga a comprimir y extender bien las piernas para generar velocidad. Además, aguanta perfectamente entrar en bowls y rampas de transición sin hacer topes ni resultar inestable al aterrizar. Es más ligero, más barato y prácticamente indestructible.",
+      "queryES": "carver cx surfskate completo",
+      "queryUS": "carver cx complete surfskate"
+    },
+    {
+      "name": "Triton by Carver Astral",
+      "badge": "Mejor Entrada para Estaturas Bajas",
+      "bestFor": "Surfistas de menos de 1.72 m, mujeres y jóvenes que quieren ejes Carver reales",
+      "priceRange": "175–215 €/$",
+      "keySpecs": [
+        "Monta los ejes Carver CX originales completos",
+        "Medidas compactas: 29\" de largo x 9.75\" de ancho (WB 15.25\")",
+        "Ruedas Roundhouse 68 mm 78A",
+        "Construcción en arce de 7 láminas con diseño minimalista"
+      ],
+      "pros": [
+        "Mismo rendimiento mecánico del eje CX por mucho menos dinero",
+        "Tamaño ágil y manejable para distancias entre pies cortas",
+        "Cabe fácilmente en mochilas grandes o maleteros pequeños"
+      ],
+      "cons": [
+        "Demasiado corto si mides más de 1.78 m (postura demasiado cerrada)",
+        "Ruedas algo más sencillas que las Concave de los Carver gama alta"
+      ],
+      "analysis": "Triton by Carver nació para frenar el auge de las imitaciones baratas de Amazon ofreciendo un surfskate de primer precio pero con los ejes Carver CX auténticos. El Triton Astral de 29 pulgadas es un acierto rotundo para surfistas ligeros o de estatura media-baja: su wheelbase corto de 15.25 pulgadas permite hacer giros muy cerrados en espacios pequeños sin tener que abrir demasiado las piernas. Es la puerta de entrada más sensata si no quieres gastar 280 euros de golpe pero te niegas a comprar ejes genéricos sin geometría real.",
+      "queryES": "triton by carver astral 29",
+      "queryUS": "triton by carver astral surfskate"
+    },
+    {
+      "name": "Triton by Carver Signal",
+      "badge": "Mejor Calidad-Precio Global",
+      "bestFor": "Adultos de 1.70 a 1.85 m que buscan su primer surfskate serio en Amazon",
+      "priceRange": "185–225 €/$",
+      "keySpecs": [
+        "Ejes Carver CX originales de serie",
+        "Medidas: 31\" de largo x 9.75\" de ancho (WB 17\")",
+        "Ruedas Roundhouse 68 mm 78A y rodamientos ABEC 7",
+        "Lija completa de grano medio"
+      ],
+      "pros": [
+        "La distancia entre ejes de 17\" encaja con la postura natural de casi cualquier adulto",
+        "Ahorro notable frente a un Carver CX estándar con el mismo eje",
+        "Excelente estabilidad para empezar desde cero"
+      ],
+      "cons": [
+        "Acabado gráfico más sencillo sin capas especiales de fibra",
+        "Los bushings de serie pueden sentirse algo duros si pesas menos de 55 kg"
+      ],
+      "analysis": "Dentro de la línea económica oficial de Carver, el Triton Signal de 31 pulgadas es probablemente el modelo más equilibrado para la mayoría de adultos. Su wheelbase de 17 pulgadas reproduce con naturalidad el stance que llevas sobre una tabla de surf corta o evolutiva, permitiéndote flexionar rodillas con comodidad sin sentir que los pies quedan demasiado juntos. Al llevar exactamente los mismos ejes CX que los modelos estadounidenses más caros, la experiencia de bombeo y giro es idéntica sobre asfalto, siendo el mejor primer surfskate calidad-precio del mercado.",
+      "queryES": "triton by carver signal 31",
+      "queryUS": "triton by carver signal surfskate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-carver-vs-triton",
+      "heading": "Qué diferencia realmente a Carver de su submarca Triton",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente piensa que Triton es una marca de segunda fila con ejes peores, cuando la realidad es justo la contraria: todos los modelos Triton montan exactamente los mismos ejes Carver CX que las tablas de gama alta. El ahorro de precio viene de fabricar las tablas en series más estandarizadas, usar gráficos más simples y montar ruedas Roundhouse estándar en lugar de las versiones Concave o Mag.",
+        "Para el 90% de los surfistas que entrenan fuera del agua dos o tres tardes por semana, la respuesta mecánica entre un Triton Signal 31\" y un Carver CX 31\" es prácticamente indistinguible bajo los pies."
+      ]
+    },
+    {
+      "id": "como-elegir-wheelbase-segun-tu-estatura",
+      "heading": "Cómo elegir largo y wheelbase según tu estatura (sin equivocarte)",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar un surfskate por internet es mirar únicamente el largo total de la tabla (29\", 31\", 33\") en lugar de fijarse en el wheelbase (distancia entre los ejes delantero y trasero). El wheelbase es lo que determina dónde apoyas tus pies."
+      ],
+      "bullets": [
+        "Menos de 1.70 m de estatura: busca un wheelbase de 15\" a 16.5\" (tablas de 29\" a 30.5\" como Triton Astral).",
+        "Entre 1.70 m y 1.82 m: el punto dulce universal está en un wheelbase de 16.5\" a 17.5\" (tablas de 30.75\" a 32\" como Triton Signal o Carver Resin).",
+        "Más de 1.82 m o fans del longboard: sube a un wheelbase de 18\" a 20\" (tablas de 32.5\" a 34\" como Carver Greenroom)."
+      ],
+      "callout": {
+        "label": "Regla del Stance",
+        "text": "Tu pie delantero debe caer justo detrás de los cuatro tornillos del eje delantero y tu pie trasero sobre el kick tail; si tienes que encoger demasiado las piernas, el wheelbase es corto para ti."
+      }
+    },
+    {
+      "id": "c7-vs-cx-resumen-rapido",
+      "heading": "Eje C7 o eje CX: cómo decidir en treinta segundos",
+      "level": 2,
+      "paragraphs": [
+        "Si vienes del surf clásico, quieres rodar por paseos marítimos largos y buscas esa sensación suave de deslizar sin apenas esfuerzo en llano, quédate con el eje C7. Si prefieres un skate más ligero, quieres entrar en bowls o rampas de cemento y buscas entrenar giros explosivos y pumping técnico, el CX es mejor opción.",
+        "Puedes ver también otras marcas rivales (como Yow o SmoothStar) en nuestra guía de <a href=\"/mejores-surfskates-entrenar-surf/\">mejores surfskates para entrenar surf</a> o combinar tu entrenamiento en tierra con la lectura de nuestras guías de <a href=\"/mejores-tablas-surf-principiantes/\">tablas para principiantes</a> y modelos divertidos como el <a href=\"/catch-surf-odysea-log/\">Catch Surf Odysea Log</a> o <a href=\"/catch-surf-odysea-skipper/\">Catch Surf Odysea Skipper</a>."
+      ]
+    },
+    {
+      "id": "mantenimiento-basico-ejes-y-ruedas",
+      "heading": "Mantenimiento básico para que tu Carver dure años",
+      "level": 2,
+      "paragraphs": [
+        "Los surfskates sufren mucha fuerza lateral en los ejes y rodamientos. Evita rodar sobre arena mojada o charcos salinos cerca de la orilla, porque la sal oxida los rodamientos ABEC y seca el muelle del eje C7 en cuestión de días.",
+        "En el eje C7, aplica una gota de grasa de litio o lubricante seco en el pivote interno cada seis meses y revisa que la tuerca de bloqueo no esté floja. En el eje CX, basta con cambiar los bushings de uretano si notas que se agrietan tras un par de años de uso intenso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación directa antes de añadir al carrito",
+    "paragraphs": [
+      "Si es tu primer surfskate, mides entre 1.70 y 1.83 m y quieres la mejor relación calidad-precio sin renunciar a ejes originales, elige el Triton by Carver Signal 31\".",
+      "Si prefieres el tacto clásico con muelle regulable para carvear suave en llano y tienes presupuesto para la gama principal, apuesta por un Carver C7 Complete entre 31\" y 33\"."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los ejes de Triton by Carver son exactamente los mismos que los de Carver?",
+      "answer": "Sí, la línea Triton monta los ejes Carver CX originales de fábrica; la diferencia de precio respecto a un Carver CX estándar está en los gráficos de la tabla y las ruedas de serie."
+    },
+    {
+      "question": "¿Puedo usar un Carver C7 dentro de un skatepark o bowl?",
+      "answer": "Se puede rodar en transiciones suaves, pero no es lo ideal: el muelle articulado puede resultar inestable al caer fuerte y sufre más estrés lateral que un eje CX."
+    },
+    {
+      "question": "¿Qué dureza de ruedas es mejor para entrenar surf en asfalto?",
+      "answer": "Entre 78A y 80A (blandas) para absorber rugosidades del asfalto y tener buen agarre al bombear; si quieres practicar derrapes (slides) controlados en cemento muy liso, puedes subir a 82A-84A."
+    }
+  ],
+  "relatedSlugs": [
+    "catch-surf-odysea-log",
+    "mejores-surfskates-entrenar-surf",
+    "mejores-tablas-surf-principiantes",
+    "catch-surf-odysea-skipper"
+  ]
+}

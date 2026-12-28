@@ -1,0 +1,161 @@
+{
+  "id": 142,
+  "slug": "beach-break-vs-point-break-vs-reef-break",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Beach Break, Point Break y Reef Break: Qué Tipo de Rompiente Elegir",
+  "metaDescription": "Diferencias de fondo (arena, punta o roca/arrecife), lectura del canal de entrada y cuál conviene según tu nivel de surf.",
+  "primaryKeyword": "beach break point break reef break",
+  "secondaryKeywords": [
+    "beach break point break reef break amazon",
+    "beach break point break reef break espana",
+    "beach break point break reef break latinoamerica",
+    "guia practica beach break point break reef break"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"beach break point break reef break\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Lectura de Olas y Tipos de Rompientes",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Arena, Punta de Roca/Canto Rodado y Arrecife",
+    "systemOrMaterial": "Batimetría, Canales de Entrada y Corrientes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un beach break rompe sobre fondo de arena y cambia de pico constantemente, siendo el más seguro para aprender. Un point break rompe junto a un cabo o punta de tierra creando olas largas y ordenadas con un canal claro de remada. Un reef break rompe sobre fondo fijo de roca o coral, produciendo olas muy predecibles y huecas, pero con mayor riesgo de cortes o golpes en el fondo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre Beach Break, Point Break y Reef Break",
+    "headers": [
+      "Tipo de Rompiente",
+      "Fondo Marino",
+      "Previsibilidad del Pico",
+      "Riesgo Principal",
+      "Nivel Recomendado"
+    ],
+    "rows": [
+      [
+        "Beach Break",
+        "Arena móvil (bancos de arena)",
+        "Baja-media (cambia con cada marejada y marea)",
+        "Corrientes de resaca y cerrotes en marea baja",
+        "Principiante a avanzado"
+      ],
+      [
+        "Point Break",
+        "Canto rodado, roca o arena junto a cabo/espigón",
+        "Alta (rompe siempre en el mismo punto y dirección)",
+        "Remada larga contra corriente y mucha gente en un solo pico",
+        "Intermedio a avanzado (principiantes en points suaves)"
+      ],
+      [
+        "Reef Break",
+        "Coral vivo o losa de roca fija",
+        "Muy alta (milimétrica según altura y marea)",
+        "Golpes contra el fondo poco profundo y erizos",
+        "Intermedio-alto a experto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SurfEars 3.0 / 4.0 Tapones de Oídos para Surf",
+      "badge": "Protección Clave",
+      "bestFor": "Surfistas que entran en aguas frías o ventosas de point breaks y beach breaks atlánticos",
+      "priceRange": "48–58 € / $",
+      "keySpecs": [
+        "Membrana acústica que deja oír conversaciones y el sonido de la ola al romper",
+        "Bloquean la entrada de agua fría y viento para prevenir la exostosis (oído de surfista)",
+        "Incluyen varias tallas de silicona y cordón de seguridad para no perderlos en revolcadas",
+        "Estuche rígido ventilado de transporte"
+      ],
+      "pros": [
+        "No te aíslan del entorno ni afectan al equilibrio como los tapones de cera",
+        "Muy cómodos en sesiones de varias horas",
+        "Imprescindibles en playas abiertas al viento del norte"
+      ],
+      "cons": [
+        "Precio superior a los tapones genéricos de farmacia"
+      ],
+      "analysis": "Independientemente de si surfeas en un beach break ventoso del Cantábrico o en un point break frío de Chile o Perú, el viento húmedo y el agua por debajo de 16 °C acaban provocando crecimiento óseo en el canal auditivo. Los <a href=\"/tapones-oidos-surf-surfears/\">tapones de oídos SurfEars</a> permiten escuchar perfectamente el aviso de otro surfista en el pico mientras protegen el tímpano en las caídas.",
+      "queryES": "SurfEars tapones surf",
+      "queryUS": "SurfEars surf ear plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "beach-break-ventajas-y-retos",
+      "heading": "Beach Break: fondo de arena, picos cambiantes y corrientes",
+      "level": 2,
+      "paragraphs": [
+        "Los beach breaks son las playas de arena abiertas al mar que encontramos en la mayor parte de España (Zarautz, Somo, Salinas, El Palmar, Pantín) y en extensas costas de México, Costa Rica o Argentina. Como la arena se desplaza con cada temporal y con el coeficiente de mareas, los bancos de arena (sandbars) cambian de forma cada pocas semanas.",
+        "Para quienes empiezan, el beach break es el entorno más amable porque caer de la tabla contra la arena duele mucho menos que contra una losa de piedra. Sin embargo, exige aprender a leer dónde se forman los canales de salida y detectar las corrientes de retorno, tal como explicamos en nuestra guía sobre <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca (rip current)</a>."
+      ],
+      "bullets": [
+        "Ventaja: múltiples picos repartidos a lo largo de la playa, lo que dispersa a la gente.",
+        "Desventaja: en mareas bajas o swells de periodo muy largo tiende a cerrar (closeout) de golpe.",
+        "Consejo: observa el mar 10 minutos antes de entrar para localizar canales de agua más oscura y sin espuma."
+      ]
+    },
+    {
+      "id": "point-break-olas-largas-y-etiqueta",
+      "heading": "Point Break: olas interminables junto a un cabo o espigón",
+      "level": 2,
+      "paragraphs": [
+        "Un point break se forma cuando las líneas de swell chocan de lado contra una punta rocosa, un cabo o la desembocadura de un río, envolviendo la costa y rompiendo de forma progresiva a lo largo de cientos de metros (como Mundaka, Chicama en Perú o Punta de Lobos en Chile). La dirección de la ola es siempre la misma: o siempre de derechas o siempre de izquierdas.",
+        "Al romper siempre en el mismo sitio, el point break suele tener un canal de remada muy definido por fuera de la zona de impacto, lo que facilita llegar al pico casi seco. A cambio, todos los surfistas se concentran en un único punto de despegue, por lo que respetar la prioridad y el orden en el pico es fundamental."
+      ]
+    },
+    {
+      "id": "reef-break-precision-y-respeto-al-fondo",
+      "heading": "Reef Break: fondo fijo de roca o coral y máxima calidad de ola",
+      "level": 2,
+      "paragraphs": [
+        "En un reef break, la ola pasa bruscamente de aguas profundas a una plataforma fija de coral o roca volcánica. Como el fondo no se mueve jamás, la ola rompe siempre en el mismo metro cuadrado, creando tubos limpios y paredes predecibles cuando coinciden la dirección de swell y la marea exacta.",
+        "El precio de esa perfección es el riesgo físico: un fallo en el take off o caer de cabeza en marea baja puede acabar en un corte contra el arrecife o un golpe seco. En destinos de reef break (como Canarias, Indonesia o Centroamérica), conviene llevar botines de arrecife, revisar la altura exacta de la marea en uno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> y aprender a caer plano sobre el agua, nunca de pie."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Reef",
+        "text": "Si te caes en un reef break poco profundo, protege tu cabeza con los brazos y flota horizontal en estrella: nunca intentes tocar el fondo con los pies ni dar un salto de cabeza."
+      }
+    },
+    {
+      "id": "como-leer-el-parte-segun-el-tipo-de-ola",
+      "heading": "Cómo interpretar el parte de olas según la rompiente",
+      "level": 2,
+      "paragraphs": [
+        "No todas las rompientes responden igual al mismo parte meteorológico. Un beach break suele funcionar bien con periodos medios (9–13 segundos) y vientos suaves, mientras que un periodo de 17 segundos puede volverlo inmanejable y cerrón. En cambio, un point break o un reef break necesitan precisamente swells ordenados de periodo largo (14–18 segundos) y el ángulo exacto para rodear la punta o activarse sobre la losa.",
+        "Antes de decidir a qué playa conducir el fin de semana, cruza siempre la dirección del swell, el periodo y la marea siguiendo nuestra guía sobre <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor rompiente para aprender a hacer surf desde cero?",
+      "answer": "Un beach break de arena con pendiente suave y olas pequeñas (0,5 a 1 metro) en marea media o subiendo. Evita los reef breaks poco profundos y los point breaks con mucha corriente o localismo hasta tener control de la tabla."
+    },
+    {
+      "question": "¿Por qué en un point break la ola dura mucho más tiempo?",
+      "answer": "Porque la energía del swell va tocando el fondo de forma oblicua y progresiva a medida que avanza bordeando la punta de tierra, permitiendo que el labio rompa sección tras sección en lugar de cerrar toda la línea a la vez."
+    },
+    {
+      "question": "¿Qué marea suele ser más peligrosa en un reef break?",
+      "answer": "La marea baja (bajamar), especialmente con coeficientes altos de luna llena o nueva, ya que deja menos colchón de agua sobre las rocas o el coral y hace que la ola chupe más rápido y sea más vertical."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

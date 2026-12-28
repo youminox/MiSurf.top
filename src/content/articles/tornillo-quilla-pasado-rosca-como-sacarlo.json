@@ -1,0 +1,199 @@
+{
+  "id": 164,
+  "slug": "tornillo-quilla-pasado-rosca-como-sacarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Tornillo de Quilla Pasado de Rosca: Cómo Extraerlo sin Dañar la Caja",
+  "metaDescription": "Soluciones seguras con goma elástica, llave Torx o extractor fino y cómo evitar que la sal gripe los tornillos de acero.",
+  "primaryKeyword": "como sacar tornillo quilla pasado rosca",
+  "secondaryKeywords": [
+    "como sacar tornillo quilla pasado rosca amazon",
+    "como sacar tornillo quilla pasado rosca espana",
+    "como sacar tornillo quilla pasado rosca latinoamerica",
+    "guia practica como sacar tornillo quilla pasado rosca"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como sacar tornillo quilla pasado rosca\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Mantenimiento de Cajas y Quillas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Sistemas FCS, FCS II y Futures",
+    "systemOrMaterial": "Tornillos prisioneros Allen 3/32\" + Acero Inox 316"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1491,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar un tornillo de quilla pasado de rosca sin dañar la caja de la tabla, empieza aplicando un aflojatodo penetrante o agua caliente para disolver la sal cristalizada. Después, intenta girar usando una banda elástica plana entre la llave Allen y el tornillo, o clava con suavidad una punta Torx T9/T10. Si la cabeza está completamente redonda, utiliza un extractor de tornillos fino (screw extractor) o realiza una ranura con microherramienta.",
+  "comparisonTable": {
+    "caption": "Métodos de extracción según el desgaste del tornillo prisionero (grub screw)",
+    "headers": [
+      "Estado del Tornillo",
+      "Herramienta Recomendada",
+      "Riesgo para la Caja",
+      "Efectividad"
+    ],
+    "rows": [
+      [
+        "Ligeramente desgastado / llave baila",
+        "Banda de goma elástica ancha + llave Allen nueva",
+        "Nulo",
+        "Alta si no está gripado por sal"
+      ],
+      [
+        "Hexágono redondeado parcial",
+        "Punta Torx T9 o T10 + golpecito suave",
+        "Muy bajo (no forzar en exceso)",
+        "Muy alta (la estrella muerde las esquinas)"
+      ],
+      [
+        "Totalmente redondo o gripado por óxido",
+        "Extractor cónico fino (1,5–2 mm) + taladro a baja velocidad",
+        "Medio (exige pulso firme)",
+        "Definitiva para casos bloqueados"
+      ],
+      [
+        "Cabeza sobresale ligeramente",
+        "Ranura recta con Dremel + destornillador plano",
+        "Alto si se toca el borde plástico de la caja",
+        "Alta solo si el tornillo asoma"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ho Stevie! Llave de Quillas Ergonómica + 6 Tornillos Inox",
+      "badge": "Herramienta Preventiva",
+      "bestFor": "Sustituir llaves gastadas de plástico barato y reponer tornillos dañados antes de que se pasen",
+      "priceRange": "10–16 € / $",
+      "keySpecs": [
+        "Punta hexagonal de acero endurecido de 3/32\" (estándar FCS y Futures)",
+        "Mango ergonómico moldeado que permite aplicar fuerza sin dañar los dedos",
+        "Incluye 6 tornillos prisioneros de acero inoxidable",
+        "Orificio para colgar del llavero o mochila de surf"
+      ],
+      "pros": [
+        "El acero endurecido no se redondea tan rápido como las llaves promocionales",
+        "El mango grueso evita ejercer palanca torcida sobre la cabeza del tornillo",
+        "Trae tornillos de repuesto compatibles con casi cualquier caja"
+      ],
+      "cons": [
+        "El mango grande ocupa algo más en el bolsillo que una llave metálica plana",
+        "No incluye punta Torx de rescate"
+      ],
+      "analysis": "La mayoría de tornillos pasados de rosca no fallan por mala calidad del tornillo, sino por usar llaves Allen viejas cuya punta ya tiene las aristas redondeadas. Una llave con mango firme como la de Ho Stevie! entra recta en el hexágono, transmite el par de giro de forma axial y reduce al mínimo el riesgo de barrer el alojamiento. Además, incluye seis tornillos de recambio para tirar a la basura cualquier prisionero que empiece a mostrar desgaste.",
+      "queryES": "ho stevie llave quillas tornillos surf",
+      "queryUS": "ho stevie surfboard fin key screws"
+    },
+    {
+      "name": "FCS Ratchet Tool (Llave de Carraca con Puntas)",
+      "badge": "Máxima Precisión",
+      "bestFor": "Surfistas con varias tablas que cambian quillas a menudo y quieren un ajuste limpio",
+      "priceRange": "20–28 € / $",
+      "keySpecs": [
+        "Mecanismo de carraca reversible para apretar y aflojar sin sacar la punta",
+        "Puntas intercambiables de acero de alta resistencia",
+        "Tamaño de bolsillo con agarre antideslizante",
+        "Compatible con cajas FCS, FCS II y Futures"
+      ],
+      "pros": [
+        "Evita sacar y meter la llave continuamente, reduciendo el desgaste del tornillo",
+        "Permite controlar mucho mejor la fuerza máxima de apriete",
+        "Construcción muy robusta para llevar en viajes de surf"
+      ],
+      "cons": [
+        "Precio superior a una llave estándar de 5 euros",
+        "Requiere aclarado ocasional con agua dulce si se moja con salitre"
+      ],
+      "analysis": "La llave de carraca de FCS es la herramienta favorita de quienes prueban diferentes juegos de quillas entre baños. Al no tener que retirar la punta en cada cuarto de vuelta, eliminas el roce repetido que acaba redondeando el hexágono de los tornillos prisioneros. Su precisión de ajuste evita también el error opuesto: apretar demasiado hasta aplastar la pestaña de la quilla o rajar la caja.",
+      "queryES": "fcs ratchet tool llave quillas surf",
+      "queryUS": "fcs fin key ratchet tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pasa-un-tornillo-de-quilla",
+      "heading": "Por qué se pasan de rosca los tornillos de las quillas y cómo evitar que ocurra",
+      "level": 2,
+      "paragraphs": [
+        "Los tornillos prisioneros (grub screws) de las cajas FCS y Futures son diminutos —apenas miden entre 6 y 10 mm con una entrada hexagonal de 3/32 de pulgada— y trabajan sumergidos en agua salada y arena fina. Cuando el salitre se seca dentro de la rosca y se mezcla con granos de sílice, el tornillo queda literalmente soldado contra la pared de la caja.",
+        "Si en ese momento intentas sacarlo con una llave Allen desgastada o inclinada unos grados, el acero de la llave patina y redondea el interior del hexágono en dos segundos. Por eso, si notas resistencia al girar, detente de inmediato antes de destruir por completo la cabeza. En sistemas modernos como <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II frente a Futures</a>, conviene recordar que los tornillos laterales solo requieren un apriete suave hasta hacer tope, nunca fuerza bruta."
+      ],
+      "bullets": [
+        "Causa 1: Usar llaves Allen baratas con las esquinas desgastadas.",
+        "Causa 2: Apretar los tornillos en exceso hasta clavarlos en la base de la quilla.",
+        "Causa 3: No desenroscar las quillas en meses, dejando que la sal cristalice en los filetes."
+      ]
+    },
+    {
+      "id": "paso-1-disolver-sal-y-truco-goma-elastica",
+      "heading": "Paso 1: disolver la sal y probar el truco de la goma elástica o llave Torx",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar herramientas agresivas, vierte un chorro de agua caliente (no hirviendo, alrededor de 50 °C) sobre la caja de la quilla durante 20 segundos para disolver los cristales de sal y dilatar ligeramente el plástico. Si sigue duro, aplica una gota de aceite penetrante (tipo WD-40) justo alrededor de la rosca con un bastoncillo, procurando que no manche el foam si hubiera grietas.",
+        "A continuación, coloca una goma elástica plana y ancha sobre el agujero del tornillo y presiona una llave Allen nueva encima. La goma rellena los huecos redondeados y aporta fricción extra. Si eso no basta, prueba con una punta Torx (estrella) de medida T9 o T10: sus seis puntas afiladas suelen morder las paredes intactas entre los antiguos vértices del hexágono."
+      ],
+      "callout": {
+        "label": "Precaución con la Caja",
+        "text": "Nunca golpees la llave con un martillo con fuerza sobre una tabla de epoxy o poliuretano: el impacto vertical puede despegar el cajetín de plástico del núcleo de foam y provocar una vía de agua."
+      }
+    },
+    {
+      "id": "paso-2-extractor-tornillos-y-casos-extremos",
+      "heading": "Paso 2: cómo usar un extractor cónico sin dañar el cajetín de plástico",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el agujero ha quedado completamente liso, la solución más limpia es un extractor de tornillos pequeños (de 1,5 mm a 2 mm) montado en un portapuntas manual o un taladro a velocidad mínima. El extractor tiene una rosca inversa cónica: al girar en sentido antihorario (aflojar), sus aristas se clavan en el metal del tornillo y lo obligan a salir.",
+        "Trabaja siempre con la tabla bien sujeta sobre caballetes acolchados o en el suelo sobre una toalla, cubriendo la zona alrededor de la caja con cinta de carrocero para proteger el glass si la herramienta resbala. Una vez extraído, limpia la rosca de la caja con un bastoncillo y sustituye el tornillo viejo por uno nuevo de acero inoxidable marino A4 (316)."
+      ]
+    },
+    {
+      "id": "mantenimiento-preventivo-para-no-repetir",
+      "heading": "Mantenimiento preventivo al cambiar tus quillas",
+      "level": 2,
+      "paragraphs": [
+        "La mejor forma de no volver a pasar por este problema es dedicar treinta segundos de mantenimiento cada trimestre. Saca tus quillas —ya uses unas <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a> o unas <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a>—, aclara las cajas con agua dulce, pasa un cepillo de dientes viejo por las ranuras y aplica una pizca mínima de vaselina o grasa marina en la rosca del tornillo antes de volver a montarlo.",
+        "Si vas a viajar en avión y necesitas desmontar todo el juego para guardarlo en la funda, ten siempre dos llaves nuevas y un sobre de tornillos de repuesto en tu kit de viaje; evitarás quedarte sin surfear en el destino por un tornillo de treinta céntimos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué llevar en tu caja de herramientas de surf para evitar tornillos pasados",
+    "paragraphs": [
+      "Renueva tu llave de quillas cada año en cuanto notes la más mínima holgura al encajar en el tornillo, y guarda un juego de prisioneros de acero inoxidable 316 en la guantera del coche. Invertir en una llave ergonómica o de carraca como las de nuestra comparativa te ahorrará horas de frustración.",
+      "Si después de intentar los métodos de extracción con agua caliente, goma elástica y punta Torx el tornillo sigue completamente bloqueado y la quilla no sale, acude a un taller de reparación de tablas antes de taladrar la caja: un shaper lo extraerá en cinco minutos sin comprometer la estanqueidad del tapón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué medida de llave Allen usan los tornillos de quillas FCS y Futures?",
+      "answer": "Ambos sistemas utilizan el estándar imperial de 3/32 de pulgada (aproximadamente 2,38 mm). Usar una llave métrica de 2 mm queda floja y redondea el tornillo al instante, mientras que una de 2,5 mm no entra."
+    },
+    {
+      "question": "¿Puedo usar WD-40 en la caja de quillas de mi tabla?",
+      "answer": "Sí, en cantidades muy pequeñas aplicadas directamente sobre el tornillo metálico, siempre que el laminado alrededor de la caja esté sano y sin grietas abiertas por donde pudiera filtrarse al núcleo de foam."
+    },
+    {
+      "question": "¿Sirve el truco de pegar la llave al tornillo con Loctite o cianoacrilato?",
+      "answer": "Es muy arriesgado porque si rebosa una gota de pegamento hacia la rosca del cajetín plástico soldarás el tornillo para siempre. Es mucho más seguro probar primero con goma elástica o una punta Torx T9/T10."
+    },
+    {
+      "question": "¿Con cuánta fuerza debo apretar los tornillos de las quillas?",
+      "answer": "Solo hasta que notes el tope firme contra la pestaña de la quilla y un cuarto de vuelta suave adicional. Apretar con fuerza excesiva aplasta la base de la quilla y marca la rosca."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

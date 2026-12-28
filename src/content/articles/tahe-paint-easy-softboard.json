@@ -1,0 +1,256 @@
+{
+  "id": 83,
+  "slug": "tahe-paint-easy-softboard",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tablas-softboards-surfskate",
+  "title": "Tahe Paint Easy Softboard: Análisis, Medidas y Opiniones",
+  "metaDescription": "Análisis de la tabla blanda Tahe Paint Easy: núcleo rígido recubierto de espuma EVA, medidas 7'0 a 8'0, seguridad para escuelas y relación calidad-precio.",
+  "primaryKeyword": "tahe paint easy softboard",
+  "secondaryKeywords": [
+    "tahe paint easy softboard amazon",
+    "tahe paint easy softboard espana",
+    "tahe paint easy softboard latinoamerica",
+    "comparativa tahe paint easy softboard"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"tahe paint easy softboard\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Tahe Paint Easy Softboard",
+    "Tahe Meteor",
+    "CBC Classic 8'0"
+  ],
+  "surfSpecBadge": {
+    "category": "Softboard de Iniciación y Escuelas",
+    "skillLevel": "Principiante y Familias",
+    "waveOrTempRange": "Espumas y olas verdes suaves de 0,4 a 1,5 m",
+    "systemOrMaterial": "Núcleo EPS rígido + Fibra + Cubierta EVA · 7'0\" a 8'0\""
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Tahe Paint Easy (heredera directa de la antigua BIC Paint) es una de las softboards de iniciación más duraderas del mercado gracias a su núcleo de EPS laminado internamente en fibra de vidrio y recubierto de espuma EVA blanda. A diferencia de los corchopanes baratos que se doblan y cogen agua rápido, ofrece rigidez estructural real en medidas de 7'0\", 7'6\" y 8'0\" a un precio inferior al de una Catch Surf.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Tahe Paint Easy Softboard frente a Tahe Meteor y CBC Classic 8'0\"",
+    "headers": [
+      "Modelo",
+      "Medidas habituales",
+      "Construcción",
+      "Quillas",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Tahe Paint Easy Softboard",
+        "7'0\" (64 L) · 7'6\" (76 L) · 8'0\" (88 L)",
+        "Núcleo EPS + fibra interna + recubrimiento EVA",
+        "3 quillas blandas desmontables",
+        "Principiantes que buscan rigidez y durabilidad escolar"
+      ],
+      [
+        "Tahe Meteor Softboard",
+        "6'6\" (55 L) · 7'0\" (64 L) · 7'10\" (85 L)",
+        "EPS + doble stringer madera + slick HDPE",
+        "3 quillas flexibles atornilladas",
+        "Alternativa recreativa algo más ligera y económica"
+      ],
+      [
+        "CBC Classic 8'0\" Foam",
+        "8'0\" (80–85 L)",
+        "EPS + triple stringer madera + IXPE",
+        "3 quillas blandas tornillo",
+        "Uso familiar recreativo en verano con presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tahe Paint Easy Softboard (7'0\" / 7'6\" / 8'0\")",
+      "badge": "Análisis Principal",
+      "bestFor": "Principiantes adultos y jóvenes que buscan su primera tabla estable y casi indestructible",
+      "category": "Softboard Híbrido con Fibra Interna",
+      "priceRange": "310–380 € / $",
+      "keySpecs": [
+        "Núcleo EPS moldeado con laminado interno de fibra de vidrio para rigidez real",
+        "Cubierta superior y cantos acolchados en espuma EVA de alta densidad",
+        "Volúmenes generosos: 64 L (7'0\"), 76 L (7'6\") y 88 L (8'0\")",
+        "Incluye juego de 3 quillas blandas de seguridad desmontables"
+      ],
+      "pros": [
+        "No flexa como un flan al remar o al bajar olas con fuerza gracias al laminado interno",
+        "Mucho más resistente a golpes contra rocas o caídas en el parking que un corchopán barato",
+        "Excelente equilibrio entre precio, volumen y seguridad para aprender"
+      ],
+      "cons": [
+        "Ligeramente más pesada en tierra que un softboard puro sin fibra",
+        "Estética sobria frente a los gráficos llamativos de Catch Surf"
+      ],
+      "analysis": "Tahe (la marca francesa que absorbió la histórica división de surf de BIC Sport) mantiene con la gama Paint Easy una fórmula constructiva brillante para aprender a surfear: en lugar de fabricar un bloque de espuma blanda que acaba doblándose con el tiempo, lamina primero un núcleo EPS con fibra de vidrio y resina epoxy —como si fuera una tabla rígida— y después recubre toda la cubierta y los cantos con espuma EVA amortiguadora. ¿Qué ganas con esto en el agua? Que la tabla mantiene su rocker original, responde con firmeza cuando apoyas el pie delantero en el take-off y no absorbe litros de agua si sufre un pequeño corte superficial en la espuma. En sus tres medidas estrella (7'0\" con 64 L, 7'6\" con 76 L y 8'0\" con 88 L) cubre desde niños grandes y adultos ligeros hasta surfistas de más de 85 kg que necesitan flotabilidad sobrada para coger sus primeras espumas y girar en pared verde.",
+      "queryES": "Tahe Paint Easy tabla surf",
+      "queryUS": "Tahe Paint Easy Softboard"
+    },
+    {
+      "name": "Tahe Meteor Softboard",
+      "badge": "Hermana Económica",
+      "bestFor": "Quienes buscan una tabla blanda Tahe algo más ligera y económica para verano",
+      "category": "Softboard Clásico Stringer",
+      "priceRange": "240–310 € / $",
+      "keySpecs": [
+        "Núcleo EPS de célula cerrada con refuerzos de madera (stringers)",
+        "Cubierta blanda IXPE y suela rígida HDPE deslizante",
+        "Asa de transporte integrada en algunas tallas para llevarla fácil",
+        "Configuración thruster de quillas flexibles incluidas"
+      ],
+      "pros": [
+        "Algo más ligera bajo el brazo para caminar hasta la playa",
+        "Precio entre 60 y 80 euros inferior a la Paint Easy",
+        "Mucha flotabilidad desde la primera remada"
+      ],
+      "cons": [
+        "Construcción sin laminado completo de fibra: menor rigidez en olas de 1,5 m",
+        "Más sensible a pinchazos si golpea quillas de otras tablas"
+      ],
+      "analysis": "Dentro del propio catálogo de Tahe, la Meteor es la versión softboard tradicional (espuma + stringers + suela plástica) frente a la construcción laminada de la Paint Easy. Si la vas a usar principalmente en verano con olas pequeñas, la Meteor te ahorra dinero y peso; si buscas una tabla para todo el año que aguante trato duro y olas con más fuerza, la Paint Easy justifica la diferencia.",
+      "queryES": "Tahe Meteor softboard",
+      "queryUS": "Tahe Meteor Softboard"
+    },
+    {
+      "name": "CBC Classic 8'0\" Foam Surfboard",
+      "badge": "Alternativa Presupuesto Ajustado",
+      "bestFor": "Uso familiar ocasional en vacaciones de verano con el mínimo desembolso",
+      "category": "Softboard Recreativo 8'0\"",
+      "priceRange": "190–250 € / $",
+      "keySpecs": [
+        "Dimensiones 8'0\" x 22,5\" x 3,25\" con unos 80–85 litros",
+        "Triple alma de madera para mantener la forma básica",
+        "Incluye juego de 3 quillas y leash básico",
+        "Suela de polietileno de alta densidad"
+      ],
+      "pros": [
+        "Pack completo muy barato para empezar sin gastar 350 euros",
+        "Mucha anchura (22,5\") que facilita ponerse de pie desde el primer día",
+        "Muy ligera para su tamaño"
+      ],
+      "cons": [
+        "Acabados de tornillería y espuma mucho más sencillos que Tahe",
+        "Suele marcarse o deslaminarse antes si queda al sol"
+      ],
+      "analysis": "La CBC Classic 8'0\" es una alternativa válida si solo vas a surfear dos semanas al año en vacaciones familiares y no quieres gastar más de 250 euros. Frente a ella, la Tahe Paint Easy ofrece una construcción muy superior que además conserva mucho mejor su valor de reventa si decides pasar a una tabla rígida al año siguiente.",
+      "queryES": "CBC Classic 8 0 tabla surf",
+      "queryUS": "CBC Classic 8ft Foam Surfboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-laminada-paint-easy",
+      "heading": "El secreto de la Tahe Paint Easy: núcleo rígido bajo piel blanda",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de personas mete todas las 'tablas de corchopán' en el mismo saco, pero hay una diferencia enorme entre un softboard económico pegado por calor y una construcción híbrida como la Tahe Paint Easy. Tahe parte de un núcleo EPS moldeado que recibe un laminado interno de fibra de vidrio y epoxy.",
+        "Encima de esa coraza rígida se adhiere la capa exterior de espuma EVA acolchada en cubierta y cantos. Gracias a esto, la Paint Easy no sufre el típico efecto 'plátano' cuando bajas una ola vertical, transmite la energía de tus pies a las quillas con mucha más precisión y resiste años de uso intensivo en escuelas de surf."
+      ],
+      "bullets": [
+        "Seguridad total: cantos y punta recubiertos de goma EVA blanda para evitar cortes en golpes.",
+        "Impermeabilidad interna: incluso si un golpe rasga la espuma superficial, el laminado interno impide que el núcleo se empape de agua.",
+        "Parafina recomendada: como en casi todas las cubiertas EVA, aplica una capa ligera de parafina para no resbalar al ponerte de pie."
+      ]
+    },
+    {
+      "id": "como-elegir-medida-70-76-80",
+      "heading": "Qué medida elegir: 7'0\" (64 L), 7'6\" (76 L) o 8'0\" (88 L)",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la talla correcta dentro de la gama Tahe Paint Easy es clave para progresar rápido sin frustrarte. La regla de oro en iniciación es pecar siempre por exceso de volumen antes que por defecto: una tabla con 10 litros de más te hará coger el doble de olas cada baño; una tabla con 10 litros de menos te hará fallar el take-off constantemente."
+      ],
+      "table": {
+        "caption": "Guía de tallas de la Tahe Paint Easy Softboard según peso y objetivo",
+        "headers": [
+          "Medida y volumen",
+          "Peso recomendado (principiante)",
+          "Comportamiento en el agua",
+          "Perfil ideal"
+        ],
+        "rows": [
+          [
+            "7'0\" (64 litros)",
+            "45 – 68 kg",
+            "Ágil para girar en pared verde, buena remada",
+            "Jóvenes, mujeres o adultos ligeros con buena forma física"
+          ],
+          [
+            "7'6\" (76 litros)",
+            "65 – 82 kg",
+            "Equilibrio perfecto entre estabilidad y maniobra",
+            "Adulto medio (el comodín más versátil de la gama)"
+          ],
+          [
+            "8'0\" (88 litros)",
+            "80 – 100+ kg",
+            "Estabilidad máxima, entra en cualquier espuma suave",
+            "Adultos altos/pesados o quien busca el 100 % de facilidad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comparativa-con-catch-surf",
+      "heading": "Tahe Paint Easy frente a Catch Surf Odysea Log y Skipper",
+      "level": 2,
+      "paragraphs": [
+        "Si comparas la Tahe Paint Easy con las famosas <a href=\"/catch-surf-odysea-log/\">Catch Surf Odysea Log</a> o <a href=\"/catch-surf-odysea-skipper/\">Catch Surf Odysea Skipper</a>, la diferencia está en el enfoque y el bolsillo. Catch Surf tiene una estética californiana icónica, algo más de flotabilidad pura por pulgada y un comportamiento muy divertido en modo cruiser; Tahe apuesta por una estética más sobria, un laminado interno que le da mayor durabilidad frente al sol y al desgaste de escuela, y un precio entre 60 y 100 euros más bajo.",
+        "Puedes ver dónde encaja frente al resto de opciones de iniciación en nuestra guía de <a href=\"/mejores-tablas-surf-principiantes/\">mejores tablas de surf para principiantes</a>."
+      ],
+      "callout": {
+        "label": "Cuidado con el Sol",
+        "text": "Aunque la Tahe Paint Easy aguanta mejor que los corchopanes baratos, nunca dejes ningún softboard con cubierta EVA oscura al sol directo dentro del coche en verano, para evitar que aparezcan burbujas en la goma."
+      }
+    },
+    {
+      "id": "complementos-y-entrenamiento",
+      "heading": "Invento, parafina y entrenamiento fuera del agua",
+      "level": 2,
+      "paragraphs": [
+        "La Tahe Paint Easy incluye las 3 quillas blandas desmontables, pero deberás comprar aparte un invento (leash) de 7 mm de grosor con la misma longitud en pies que tu tabla (7'0\" u 8'0\") y una pastilla de parafina acorde a la temperatura del agua.",
+        "Los días que el mar esté plano, puedes acelerar tu coordinación de giros y equilibrio practicando en asfalto con alguno de los <a href=\"/mejores-surfskates-entrenar-surf/\">mejores surfskates para entrenar surf</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu Tahe Paint Easy Softboard",
+    "paragraphs": [
+      "Si pesas entre 68 y 82 kg y estás empezando desde cero, la Tahe Paint Easy 7'6\" (76 L) es la medida más equilibrada: suficientemente estable para los primeros baños en espumas y manejable cuando empieces a correr la pared verde.",
+      "Si superas los 82 kg o buscas la máxima facilidad familiar para que la use todo el mundo en verano, sube directo a la 8'0\" (88 L)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Tahe Paint Easy sirve también cuando ya paso de las espumas a la pared verde?",
+      "answer": "Sí. Gracias a su núcleo rígido laminado en fibra, responde mucho mejor al inclinar los cantos y bombear en olas verdes de 0,5 a 1,5 metros que un corchopán blando convencional, acompañándote durante tus dos primeros años de evolución."
+    },
+    {
+      "question": "¿Incluye invento (leash) la Tahe Paint Easy?",
+      "answer": "De serie suele incluir las 3 quillas de seguridad, pero normalmente no incluye el invento (salvo packs específicos de tienda). Necesitarás un leash de 7 mm de 7'0\" u 8'0\" según la medida elegida."
+    },
+    {
+      "question": "¿Es la misma tabla que la antigua BIC Paint?",
+      "answer": "Sí. BIC Sport renombró su división de deportes acuáticos a Tahe Outdoors, manteniendo exactamente los mismos moldes, fábricas francesas y tecnología constructiva mejorada."
+    },
+    {
+      "question": "¿Puedo poner quillas rígidas FCS en una Tahe Paint Easy?",
+      "answer": "No. Utiliza tornillos pasantes específicos para sus quillas blandas de seguridad; precisamente esa fijación blanda es la que la hace segura para principiantes y escuelas."
+    }
+  ],
+  "relatedSlugs": [
+    "catch-surf-odysea-log",
+    "mejores-surfskates-entrenar-surf",
+    "mejores-tablas-surf-principiantes",
+    "catch-surf-odysea-skipper"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": 259,
+  "slug": "quillas-futures-fins-guia-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "quillas-sistemas-surf",
+  "title": "Quillas Futures Fins: Guía de Ride Number, Alpha y Honeycomb",
+  "metaDescription": "Cómo interpretar la escala Ride Number (1 a 10) de Futures y diferencias entre Alpha, Honeycomb, Techflex y Blackstix en Amazon.",
+  "primaryKeyword": "quillas futures fins modelos",
+  "secondaryKeywords": [
+    "quillas futures fins modelos amazon",
+    "quillas futures fins modelos espana",
+    "quillas futures fins modelos latinoamerica",
+    "comparativa quillas futures fins modelos"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en \"quillas futures fins modelos\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Futures Alpha Series",
+    "Futures AM1 Honeycomb",
+    "Futures Blackstix",
+    "Futures Techflex"
+  ],
+  "surfSpecBadge": {
+    "category": "Quillas y Rendimiento",
+    "skillLevel": "Principiante avanzado a Experto",
+    "waveOrTempRange": "Desde olas fofas de verano hasta tubos potentes",
+    "systemOrMaterial": "Sistema Futures (1 tornillo) / Alpha, Honeycomb, Techflex, Blackstix"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1752,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Futures Fins organiza sus quillas mediante la escala Ride Number del 1 al 10, donde los números bajos (1–4) indican máxima rigidez y control para olas potentes, el rango medio (4–7) ofrece polivalencia equilibrada y los valores altos (7–10) generan velocidad extra en olas pequeñas. Honeycomb es su construcción más versátil, Alpha lidera en precio, Blackstix manda en olas flojas y Techflex aporta sujeción extrema.",
+  "comparisonTable": {
+    "caption": "Guía de construcciones Futures Fins según Ride Number, flexión y tipo de ola",
+    "headers": [
+      "Construcción Futures",
+      "Ride Number típico",
+      "Rigidez / Flexión",
+      "Tipo de ola ideal",
+      "Nivel recomendado"
+    ],
+    "rows": [
+      [
+        "Futures Alpha Series",
+        "4 a 7 (Balanceado)",
+        "Media (composite carbono/redes recicladas)",
+        "Olas diarias de playa de 0.5 a 1.8 m",
+        "Principiante avanzado a Intermedio"
+      ],
+      [
+        "Futures AM1 Honeycomb",
+        "4 a 7 (Balanceado)",
+        "Media-equilibrada (panal hexagonal)",
+        "Todo tipo de condiciones (quiver único)",
+        "Intermedio a Avanzado"
+      ],
+      [
+        "Futures Blackstix",
+        "7 a 10 (Speed Generating)",
+        "Alta flexión en punta con retorno rápido",
+        "Olas pequeñas, lentas o veraniegas",
+        "Intermedio a Pro"
+      ],
+      [
+        "Futures Techflex",
+        "1 a 4 (Speed Control)",
+        "Muy rígida (base y borde en carbono)",
+        "Olas huecas, rápidas y potentes",
+        "Intermedio alto a Experto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Futures Alpha Series",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Surfistas que buscan tacto ligero y ecológico sin gastar más de 80 €",
+      "priceRange": "65–80 €/$",
+      "keySpecs": [
+        "Fabricadas en California con redes de pesca recicladas (NetPlus) y carbono",
+        "Ride Number equilibrado (entre 5 y 6.5 según plantilla F4/F6/F8)",
+        "Peso más ligero que muchas quillas de fibra tradicionales",
+        "Compatible con cualquier caja Futures estándar"
+      ],
+      "pros": [
+        "Precio muy competitivo frente a Honeycomb o Blackstix",
+        "Sensación viva bajo los pies con buena flexión progresiva",
+        "Material muy resistente a golpes leves en orillas de arena"
+      ],
+      "cons": [
+        "Acabado mate plástico menos vistoso que el panal de abeja",
+        "En olas muy potentes por encima de 2 metros pueden flexar algo más que unas Techflex"
+      ],
+      "analysis": "La serie Futures Alpha demostró que una quilla moldeada por inyección no tiene por qué sentirse blanda ni muerta en la ola. Al mezclar poliamida reciclada de redes marinas con fibra de carbono picada, Futures consiguió un conjunto sorprendentemente ligero y con una respuesta elástica muy agradable para el surf diario en beach breaks. Plantillas clásicas como la F4 (talla S), F6 (talla M) o F8 (talla L) en versión Alpha ofrecen un comportamiento neutro y predecible: aceleran bien en secciones planas y mantienen el agarre en giros redondos sin exigir una técnica depurada. Si vienes de las quillas de plástico negro que trae la tabla de fábrica, el salto de rendimiento es inmediato.",
+      "queryES": "futures alpha quillas surf",
+      "queryUS": "futures alpha thruster surf fins"
+    },
+    {
+      "name": "Futures AM1 Honeycomb",
+      "badge": "Más Versátil (All-Round)",
+      "bestFor": "Surfistas de 65 a 80 kg que quieren un único juego fiable todo el año",
+      "priceRange": "105–125 €/$",
+      "keySpecs": [
+        "Plantilla Al Merrick AM1 talla Medium (65–80 kg)",
+        "Núcleo Honeycomb hexagonal con resina epoxi",
+        "Quilla central ligeramente más pequeña para mayor soltura en el giro",
+        "Foil plano en laterales"
+      ],
+      "pros": [
+        "Equilibrio sobresaliente entre velocidad en la línea y giro cerrado en el pocket",
+        "La quilla central reducida facilita liberar la cola en el top turn",
+        "Construcción Honeycomb duradera y de peso contenido"
+      ],
+      "cons": [
+        "Precio por encima de los 100 euros en tiendas europeas",
+        "Si pesas más de 82 kg conviene pasar a la talla AM2 (Large)"
+      ],
+      "analysis": "Diseñada junto al shaper Al Merrick, la plantilla AM1 en construcción Honeycomb es probablemente el set más vendido de Futures en todo el mundo. Su secreto está en la geometría: las quillas laterales tienen buena base y rake (inclinación hacia atrás) para proyectar velocidad en el bottom turn, mientras que la quilla central es unos milímetros más pequeña para que la tabla no se sienta enganchada en el labio. El núcleo Honeycomb aporta una flexión media que se adapta tanto a olas de un metro en verano como a marejadas otoñales de metro y medio con fuerza. Es la apuesta segura cuando solo quieres llevar un juego de quillas en la funda.",
+      "queryES": "futures am1 honeycomb quillas",
+      "queryUS": "futures am1 honeycomb thruster fins"
+    },
+    {
+      "name": "Futures Blackstix",
+      "badge": "Mejor para Olas Pequeñas",
+      "bestFor": "Olas fofas de verano, grovelers y surfistas que buscan aceleración instantánea",
+      "priceRange": "125–145 €/$",
+      "keySpecs": [
+        "Laminado de carbono en la base + matriz rígida y punta flexible",
+        "Foil V2 interior (cóncavo) para generar sustentación",
+        "Ride Number alto (8.0 a 9.8 según modelo)",
+        "Disponible en plantillas como F6, John John o Rob Machado"
+      ],
+      "pros": [
+        "Generan velocidad en cada bombeo aunque la ola tenga poca pendiente",
+        "Retorno elástico muy vivo al salir de cada giro",
+        "Transforman tablas híbridas o fishes en cohetes en olas de medio metro"
+      ],
+      "cons": [
+        "Pueden resultar demasiado nerviosas o sueltas en olas rápidas y huecas",
+        "Precio elevado dentro del catálogo Futures"
+      ],
+      "analysis": "Si surfeas habitualmente olas de playa con poca fuerza en el Mediterráneo, verano en el Cantábrico o picos suaves de Centroamérica, las Futures Blackstix son un acelerador directo bajo los pies. Combinan una base firme de carbono con un foil V2 ligeramente perfilado que actúa como el ala de un avión, creando sustentación y velocidad cada vez que bombeas arriba y abajo en la pared. En la escala Ride Number se mueven entre 8 y 10, lo que significa mucha respuesta en condiciones lentas. Eso sí, cuando el mar sube de tamaño y la ola empuja con violencia, ese extra de flexión puede hacer que la cola derrape antes de tiempo.",
+      "queryES": "futures blackstix quillas surf",
+      "queryUS": "futures blackstix surf fins"
+    },
+    {
+      "name": "Futures Techflex",
+      "badge": "Máximo Control en Olas Potentes",
+      "bestFor": "Olas huecas, rápidas, reef breaks y surfistas potentes de pisada fuerte",
+      "priceRange": "115–135 €/$",
+      "keySpecs": [
+        "Construcción Honeycomb reforzada con fibra de carbono en perímetro y base",
+        "Foil plano tradicional para máxima previsibilidad",
+        "Ride Number bajo (2.0 a 4.0 — Speed Control)",
+        "Ideal para plantillas John John Florence o Legacy F6/F8"
+      ],
+      "pros": [
+        "Agarre total en paredes verticales y giros a alta velocidad",
+        "No se doblan ni vibran cuando aprietas el canto con fuerza",
+        "Transmiten seguridad en tubos y bajadas críticas"
+      ],
+      "cons": [
+        "Se sienten algo rígidas y lentas en olas pequeñas sin fuerza",
+        "Exigen buena técnica de piernas para mover la tabla en días flojos"
+      ],
+      "analysis": "Techflex ocupa el extremo opuesto a Blackstix dentro de la gama Futures. Al rodear el núcleo Honeycomb con una banda de carbono de alta rigidez en la base y el borde de ataque, la quilla apenas cede bajo cargas extremas de presión. Con un Ride Number cercano a 3 o 4, están pensadas para controlar la velocidad que ya trae una ola potente en lugar de generarla artificialmente. En días de swell sólido de invierno o en derechas rápidas de arrecife, las Techflex permiten clavar el bottom turn sin miedo a que la cola pierda tracción a mitad del giro.",
+      "queryES": "futures techflex quillas surf",
+      "queryUS": "futures techflex surf fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-ride-number",
+      "heading": "Cómo interpretar la escala Ride Number de Futures del 1 al 10",
+      "level": 2,
+      "paragraphs": [
+        "Una de las mayores ventajas de Futures Fins frente a otras marcas es su sistema numérico Ride Number, impreso en la base de cada juego. En lugar de obligarte a memorizar nombres de materiales, te indica de forma directa cómo se comporta la quilla entre dos extremos: control de velocidad (1 a 4) y generación de velocidad (7 a 10).",
+        "Si tu tabla suele ir demasiado suelta en olas rápidas o notas que derrapa al apoyar el pie trasero con fuerza, busca un Ride Number bajo (Techflex o Honeycomb rígido). Si por el contrario sientes la tabla pesada en olas de verano, sube hacia un Ride Number entre 7 y 10 (Blackstix o Alpha con foil V2)."
+      ]
+    },
+    {
+      "id": "elegir-talla-s-m-l-en-futures",
+      "heading": "Cómo acertar con tu talla en Futures (F4, F6, F8 y equivalentes)",
+      "level": 2,
+      "paragraphs": [
+        "Futures clasifica el tamaño de sus plantillas principalmente por el peso del surfista, aunque el ancho de la cola de la tabla también influye. Una tabla con cola ancha (swallow o fish) suele agradecer una quilla algo más grande para tener agarre."
+      ],
+      "bullets": [
+        "Small (F4 / AM3 / Jordy S): recomendada para surfistas de 45 a 70 kg.",
+        "Medium (F6 / AM1 / JJF M): la talla estándar para pesos entre 65 y 88 kg.",
+        "Large (F8 / AM2 / EA L): pensada para más de 80–85 kg o tablas de mayor volumen."
+      ],
+      "callout": {
+        "label": "Compatibilidad de Cajas",
+        "text": "Recuerda que las quillas Futures tienen una única pestaña larga continua y se fijan con un solo tornillo frontal; no son compatibles con cajas FCS II de dos pestañas. Si dudas entre ambos sistemas, revisa nuestra comparativa FCS II vs Futures."
+      }
+    },
+    {
+      "id": "plantillas-legacy-vs-pro-models",
+      "heading": "Plantillas estándar (Legacy) frente a modelos Pro (AM1, JJF, Machado)",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de Futures verás dos familias: las plantillas Legacy (F4, F6, F8, R6, P6) diseñadas para cubrir geometrías neutras, pivotantes o de rake largo, y las plantillas firmadas por shapers y pros como Al Merrick (AM), John John Florence (JJF) o Rob Machado.",
+        "Para empezar a afinar tu quiver, la línea Legacy en versión Alpha o Honeycomb es la más fácil de entender. Si quieres comparar estas sensaciones con el catálogo rival, echa un vistazo a nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf FCS y Futures</a>, la comparativa técnica <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a> o análisis de modelos directos como las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a> y <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a>."
+      ]
+    },
+    {
+      "id": "instalacion-y-cuidado-de-cajas-futures",
+      "heading": "Instalación correcta y cuidado del tornillo único",
+      "level": 2,
+      "paragraphs": [
+        "Al montar tus quillas Futures, inserta primero la parte trasera de la base en la caja y presiona hacia delante y abajo hasta que el borde superior quede completamente plano contra el bottom de la tabla. Aprieta el tornillo hexagonal hasta notar resistencia firme, sin forzar en exceso para no marcar la base de carbono o plástico.",
+        "Conviene dar un repaso rápido con llave cada diez baños, sobre todo si viajas en avión o dejas la tabla al sol, ya que las variaciones térmicas pueden aflojar ligeramente el tornillo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué juego Futures comprar si solo quieres uno en tu funda",
+    "paragraphs": [
+      "Si pesas entre 65 y 82 kg y buscas un único set capaz de funcionar bien tanto en olas de medio metro en playa como en días sólidos de otoño, elige unas Futures AM1 Honeycomb o unas Legacy F6 Honeycomb (Ride Number 5–6). Tendrás velocidad, agarre predecible y durabilidad para años.",
+      "Si tu presupuesto es más ajustado pero quieres mejorar las quillas de serie, la línea Futures Alpha F4/F6/F8 ofrece el mejor retorno por cada euro invertido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre Futures Alpha y Honeycomb?",
+      "answer": "Alpha se fabrica mediante moldeado por inyección con redes recicladas y fibra de carbono, resultando más económica y algo más flexible; Honeycomb combina un núcleo interno de panal de abeja con láminas de fibra de vidrio y resina epoxi, ofreciendo un tacto más preciso y gama más amplia de plantillas."
+    },
+    {
+      "question": "¿Puedo poner una quilla Futures en una tabla con cajas FCS II?",
+      "answer": "No. Son sistemas mecánicos incompatibles en forma y ángulo de encaje; antes de comprar quillas revisa si tu tabla tiene una ranura larga con un tornillo delantero (Futures) o dos ranuras separadas por quilla (FCS / FCS II)."
+    },
+    {
+      "question": "¿Qué significa el código V2 en algunas quillas Futures?",
+      "answer": "V2 indica que la cara interior de las quillas laterales tiene un ligero cóncavo (foil perfilado) en lugar de ser completamente plana, lo que ayuda a generar más velocidad y sustentación en olas pequeñas."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

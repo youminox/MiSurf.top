@@ -1,0 +1,257 @@
+{
+  "id": 71,
+  "slug": "fcs-ii-carver-quillas",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "quillas-sistemas-surf",
+  "title": "FCS II Carver PC Carbon / Neo Glass: Análisis Completo",
+  "metaDescription": "Evaluamos las quillas FCS II Carver de mayor inclinación (sweep): giros largos con potencia en point breaks y paredes abiertas.",
+  "primaryKeyword": "fcs ii carver quillas",
+  "secondaryKeywords": [
+    "fcs ii carver quillas amazon",
+    "fcs ii carver quillas espana",
+    "fcs ii carver quillas latinoamerica",
+    "comparativa fcs ii carver quillas"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"fcs ii carver quillas\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "FCS II Carver PC",
+    "FCS II Accelerator PC",
+    "Futures AM1 Honeycomb"
+  ],
+  "surfSpecBadge": {
+    "category": "Juego de Quillas Thruster (Alta Inclinación)",
+    "skillLevel": "Intermedio y Avanzado",
+    "waveOrTempRange": "Point breaks, reef breaks y paredes limpias (1–2,5 m)",
+    "systemOrMaterial": "FCS II · Sweep 37° · PC Carbon o Neo Glass"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las quillas FCS II Carver (en versiones PC, PC Carbon y Neo Glass) pertenecen a la familia de mayor inclinación hacia atrás (sweep de 37°) de FCS, diseñadas para generar giros largos, potentes y con mucho agarre en paredes abiertas y point breaks. Si buscas drive en el bottom turn y controlar la velocidad en olas con fuerza, son excelentes; para beach breaks pequeños y cerrones rápidos, funcionan mejor unas Performer o Accelerator.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las FCS II Carver frente a Accelerator y Futures AM1",
+    "headers": [
+      "Modelo",
+      "Sweep / Rake",
+      "Construcción",
+      "Radio de giro",
+      "Ola ideal"
+    ],
+    "rows": [
+      [
+        "FCS II Carver PC / PC Carbon",
+        "Alto (37°)",
+        "Performance Core + Carbono",
+        "Largo y fluido (power carving)",
+        "Point breaks y paredes limpias de 1 a 2,5 m"
+      ],
+      [
+        "FCS II Accelerator PC",
+        "Medio (33,7°)",
+        "Performance Core",
+        "Equilibrado (velocidad + control)",
+        "Beach breaks potentes y olas críticas"
+      ],
+      [
+        "Futures AM1 Honeycomb",
+        "Medio-alto (36,5°)",
+        "Honeycomb (Al Merrick)",
+        "Proyectado con quilla central más pequeña",
+        "Olas rápidas con giro suelto en el labio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Carver PC Carbon / PC Tri Set",
+      "badge": "Análisis Principal",
+      "bestFor": "Surfistas de nivel intermedio-avanzado que surfean olas con pared abierta y buscan giros potentes",
+      "category": "Quillas Thruster FCS II",
+      "priceRange": "98–135 € / $",
+      "keySpecs": [
+        "Ángulo de inclinación (Sweep) de 37° para máxima proyección en arco",
+        "Foil plano en las laterales (o IFT) con base ancha de gran agarre",
+        "Disponibles en PC (flex equilibrado), PC Carbon (más rígidas) y Neo Glass",
+        "Tallas S (55–70 kg), M (65–80 kg) y L (75–90 kg)"
+      ],
+      "pros": [
+        "Agarre excepcional en el canto al apoyar fuerte en el bottom turn y el cutback",
+        "Aportan estabilidad y control cuando la ola tiene mucha fuerza o tamaño",
+        "Sensación muy fluida para encadenar arcos amplios sin que la cola derrape"
+      ],
+      "cons": [
+        "Requieren más espacio y pared para girar que unas Reactor o Performer",
+        "En olas pequeñas y lentas pueden sentirse algo trabadas si no tienes buena técnica"
+      ],
+      "analysis": "Dentro de las cuatro familias principales de FCS (Reactor, Performer, Accelerator y Carver), las FCS II Carver ocupan el extremo dedicado al surfing de línea amplia y potencia sobre el canto. Gracias a su marcado sweep de 37° (la punta de la quilla se proyecta bastante hacia atrás respecto a la base), la tabla dibuja arcos más largos y mantiene el agarre incluso cuando aplicas todo el peso del pie trasero a alta velocidad en un point break o en una barra limpia. En construcción Performance Core (PC) ofrecen un flex progresivo muy agradecido para el surfista medio; si saltas a PC Carbon, la base se vuelve más rígida y la respuesta en olas de más de metro y medio es instantánea. También existe la versión Neo Glass Eco, más económica y ligeramente más blanda, ideal si pesas poco o prefieres no gastar más de 100 euros.",
+      "queryES": "FCS II Carver PC quillas",
+      "queryUS": "FCS II Carver PC Carbon fin set"
+    },
+    {
+      "name": "FCS II Accelerator PC Tri Set",
+      "badge": "Más Versátil en Beach Break",
+      "bestFor": "Quienes surfean olas de playa más cerronas y buscan control rápido en el pocket",
+      "category": "Quillas Thruster Polivalentes",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Sweep de 33,7° con punta más llena para mayor empuje",
+        "Construcción Performance Core ligera con núcleo de hexágono",
+        "Equilibrio entre velocidad vertical y sujeción en secciones críticas",
+        "Sistema click-in FCS II sin herramientas"
+      ],
+      "pros": [
+        "Giran en menos espacio que las Carver dentro de olas rápidas de playa",
+        "Muy predecibles al atacar secciones verticales",
+        "Excelente polivalencia para viajar con un solo juego"
+      ],
+      "cons": [
+        "Menor proyección en línea larga que las Carver en derechas o izquierdas infinitas",
+        "Algo menos sueltas en la parte alta que unas Reactor"
+      ],
+      "analysis": "Si dudas entre las Carver y un juego algo más cerrado para los picos de playa habituales, las FCS II Accelerator PC son la comparación directa más lógica. Con 33,7° de sweep frente a los 37° de las Carver, permiten cerrar el giro mucho antes cuando la ola amenaza con cerrarse, manteniendo un extra de control en días potentes.",
+      "queryES": "FCS II Accelerator PC quillas",
+      "queryUS": "FCS II Accelerator PC Tri Fin"
+    },
+    {
+      "name": "Futures AM1 Honeycomb (Al Merrick)",
+      "badge": "Alternativa en Sistema Futures",
+      "bestFor": "Surfistas con cajetines Futures que buscan un feeling similar de proyección",
+      "category": "Quillas Thruster Futures",
+      "priceRange": "95–125 € / $",
+      "keySpecs": [
+        "Plantilla Rake clásica de Al Merrick en talla Medium (65–88 kg)",
+        "Construcción Honeycomb ligera con flex medio",
+        "Quilla central ligeramente más pequeña para soltar la cola",
+        "Base sólida con tornillo único Futures"
+      ],
+      "pros": [
+        "Gran combinación de proyección en el bottom turn y liberación en el top turn",
+        "La quilla central reducida evita que se sientan pesadas en olas medianas",
+        "Construcción Honeycomb muy resistente a pequeños roces"
+      ],
+      "cons": [
+        "Solo compatibles con tablas con cajetines Futures (no valen para FCS II)",
+        "Menos agarre puro en la cola en olas muy grandes que unas Carver L"
+      ],
+      "analysis": "Si tu tabla lleva sistema Futures en lugar de FCS II pero buscas esa misma sensación de quilla inclinada hacia atrás (rake/sweep) para dibujar giros largos en pared abierta, las AM1 Honeycomb son la referencia histórica. Ofrecen un arco muy fluido con un plus de agilidad arriba gracias a su quilla central algo más compacta.",
+      "queryES": "Futures AM1 Honeycomb quillas",
+      "queryUS": "Futures AM1 Honeycomb fin set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-sweep-carver",
+      "heading": "La geometría de las FCS II Carver: qué hace ese sweep de 37°",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué las Carver se comportan de forma distinta al resto de la gama FCS II, basta fijarse en su silueta lateral: la punta está muy desplazada hacia atrás (37° de sweep o rake). En hidrodinámica, cuanto mayor es el ángulo de inclinación hacia atrás, mayor es el radio del arco que describe la tabla al inclinarla sobre el canto.",
+        "Esto se traduce en dos sensaciones inmediatas bajo los pies: por un lado, la tabla aguanta mucha más presión sin derrapar cuando entras lanzado en el bottom turn o cuando haces un cutback largo volviendo a la espuma; por otro, necesitas acompañar el giro con el torso y las caderas porque la tabla no pivota sobre el mismo punto como haría una quilla vertical."
+      ],
+      "bullets": [
+        "Sweep: 37,0° (el más alto de las 4 familias estándar de FCS II).",
+        "Cant (inclinación lateral): 6,5° en las quillas laterales para facilitar la transición canto a canto.",
+        "Foil: plano en la cara interna de las laterales en PC/Neo Glass para una respuesta directa y predecible."
+      ]
+    },
+    {
+      "id": "pc-carbon-vs-pc-vs-neo-glass",
+      "heading": "PC Carbon, Performance Core o Neo Glass: qué material elegir",
+      "level": 2,
+      "paragraphs": [
+        "FCS fabrica la plantilla Carver en tres construcciones principales que cambian de forma notable la rigidez y el precio del juego. La versión Neo Glass Eco (mezcla de fibra de vidrio molida y bio-resina) es la más económica y tiene un flex algo más vivo en la punta, ideal para surfistas ligeros o quienes buscan olas medianas sin pagar el sobrecoste del carbono.",
+        "La versión Performance Core (PC) estándar es el punto dulce para la mayoría: combina ligereza con un retorno elástico progresivo. Por último, las Carver PC Carbon añaden refuerzos de tejido de carbono en la base y el borde de ataque, aumentando la rigidez torsional para surfistas potentes o condiciones de olas grandes donde una quilla blanda perdería precisión."
+      ],
+      "table": {
+        "caption": "Diferencias entre las tres construcciones de FCS II Carver",
+        "headers": [
+          "Construcción",
+          "Rigidez",
+          "Peso",
+          "Para quién compensa"
+        ],
+        "rows": [
+          [
+            "Neo Glass Eco",
+            "Media-baja (más flex)",
+            "Medio",
+            "Presupuesto contenido y surfistas ligeros / olas medianas"
+          ],
+          [
+            "Performance Core (PC)",
+            "Media (equilibrada)",
+            "Ligero",
+            "Uso diario en todo tipo de olas limpias"
+          ],
+          [
+            "PC Carbon",
+            "Alta (respuesta inmediata)",
+            "Muy ligero",
+            "Surfistas potentes, peso > 75 kg u olas con mucha fuerza"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-que-tablas-y-olas-brillan",
+      "heading": "En qué tipo de tablas y olas brillan (y dónde no)",
+      "level": 2,
+      "paragraphs": [
+        "Las FCS II Carver son compañeras ideales para shortboards de rendimiento con rocker pronunciado, step-ups para días de mar serio y mid-lengths 2+1 o thruster que necesitan un extra de mordida en la cola. En olas de pared larga como Mundaka, Rodiles, Salinas, Punta Roca o Chicama, te permiten dibujar líneas limpias sin perder velocidad.",
+        "Por el contrario, si surfeas habitualmente beach breaks pequeños de medio metro con secciones cortas donde toca bombear rápido y girar en un palmo, te sentirás mucho más cómodo con las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a> o las <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a>. Si quieres comparar toda la oferta del mercado antes de decidir, consulta nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas para surf</a>."
+      ],
+      "callout": {
+        "label": "Consejo de Talla",
+        "text": "Si estás justo en el límite entre dos tallas (por ejemplo 76 kg entre M y L), elige M si buscas algo más de soltura en olas medianas, o sube a L si quieres máxima sujeción en olas potentes."
+      }
+    },
+    {
+      "id": "instalacion-y-cuidado",
+      "heading": "Instalación segura en cajetines FCS II",
+      "level": 2,
+      "paragraphs": [
+        "Como las Carver suelen usarse en días con más fuerza y pared, es muy recomendable colocar los tornillos traseros de seguridad en las tres cajas antes de entrar en olas de más de metro y medio. Al quitarlas en el parking, utiliza siempre una toalla doblada haciendo palanca hacia delante (hacia el nose), especialmente en la versión PC Carbon cuyo borde trasero es muy fino.",
+        "Si todavía dudas sobre las diferencias mecánicas frente al otro gran estándar del mercado, revisa nuestra comparativa de <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si las FCS II Carver son tu próximo juego de quillas",
+    "paragraphs": [
+      "Elige las FCS II Carver si sientes que tu tabla actual derrapa cuando aprietas el giro abajo en la ola, si surfeas point breaks o derechas/izquierdas con pared abierta, o si buscas un juego específico para días buenos de otoño e invierno.",
+      "Acierto seguro en talla M (65–80 kg) en construcción Performance Core para la mayoría de surfistas, o PC Carbon si pesas más de 78 kg y aplicas mucha fuerza en el pie trasero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre FCS II Carver y FCS II Performer?",
+      "answer": "Las Performer tienen un sweep equilibrado (33,7°) pensado para todo tipo de olas y maniobras variadas; las Carver tienen un sweep mucho más inclinado hacia atrás (37°) para alargar los giros, aportar más agarre en el canto y controlar la velocidad en olas abiertas con potencia."
+    },
+    {
+      "question": "¿Sirven las FCS II Carver para olas pequeñas de verano?",
+      "answer": "Pueden usarse si la ola tiene pared limpia y fuerza, pero en olas pequeñas y fofas de beach break suelen sentirse algo lentas para girar en poco espacio. Para verano pequeño rinden mejor las Performer o las Reactor."
+    },
+    {
+      "question": "¿Qué talla de FCS II Carver me corresponde si peso 74 kg?",
+      "answer": "Con 74 kg entras de lleno en la talla Medium (M), recomendada por FCS para surfistas de entre 65 y 80 kg."
+    },
+    {
+      "question": "¿Merece la pena pagar la diferencia de precio por la versión PC Carbon?",
+      "answer": "Si pesas más de 75 kg, tienes un surfing potente o buscas la máxima respuesta en olas de más de metro y medio, sí se nota la mayor rigidez de la base en PC Carbon. Para surfistas intermedios o pesos medios, la versión PC estándar o Neo Glass ya ofrece un rendimiento excelente."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

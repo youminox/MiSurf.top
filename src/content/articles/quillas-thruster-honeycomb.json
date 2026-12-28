@@ -1,0 +1,257 @@
+{
+  "id": 167,
+  "slug": "quillas-thruster-honeycomb",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "quillas-sistemas-surf",
+  "title": "Mejores Quillas Thruster Honeycomb (Panal de Abeja)",
+  "metaDescription": "Comparativa de juegos de 3 quillas con núcleo hexagonal de espuma y fibra de vidrio: el punto dulce entre peso pluma, flex y precio.",
+  "primaryKeyword": "quillas surf honeycomb panal abeja",
+  "secondaryKeywords": [
+    "quillas surf honeycomb panal abeja amazon",
+    "quillas surf honeycomb panal abeja espana",
+    "quillas surf honeycomb panal abeja latinoamerica",
+    "comparativa quillas surf honeycomb panal abeja"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"quillas surf honeycomb panal abeja\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "FCS II Performer PC",
+    "Futures AM1 Honeycomb",
+    "Ho Stevie! Honeycomb",
+    "Dorsal Carbon Hexcore"
+  ],
+  "surfSpecBadge": {
+    "category": "Quillas Thruster Honeycomb",
+    "skillLevel": "Intermedio a Avanzado",
+    "waveOrTempRange": "Olas de 0,5 m a 2,5 m (todo tipo de fondos)",
+    "systemOrMaterial": "Núcleo Hexcore / Honeycomb + Resina Epoxy + Fibra de Vidrio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1953,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las quillas thruster con construcción Honeycomb (panal de abeja o Performance Core) sustituyen la fibra maciza o el plástico por una malla hexagonal rellena de resina y recubierta de fibra de vidrio. Este núcleo aligera el peso total de la cola y ofrece un flex progresivo muy vivo en giros, siendo la mejor inversión para pasar de quillas básicas de plástico a un rendimiento real. Destacan las FCS II Performer PC, Futures AM1 Honeycomb, Ho Stevie! Honeycomb y Dorsal Carbon Hexcore.",
+  "comparisonTable": {
+    "caption": "Comparativa de mejores quillas Thruster Honeycomb en Amazon",
+    "headers": [
+      "Modelo",
+      "Sistema de Caja",
+      "Nivel de Flex",
+      "Tallas Disponibles",
+      "Perfil de Surfista"
+    ],
+    "rows": [
+      [
+        "FCS II Performer PC",
+        "FCS II (clic sin tornillos)",
+        "Medio equilibrado (Inside Foil)",
+        "S, M, L, XL",
+        "Polivalente diario en todo tipo de olas"
+      ],
+      [
+        "Futures AM1 Honeycomb",
+        "Futures (un tornillo lateral)",
+        "Medio-vivo con base ancha",
+        "Medium (AM1) / Large (AM2)",
+        "Surfistas que buscan velocidad y giros en pared limpia"
+      ],
+      [
+        "Ho Stevie! Honeycomb",
+        "Compatible Futures o doble pestaña (FCS)",
+        "Medio-suave",
+        "Estándar Medium (65–85 kg)",
+        "Mejor relación calidad-precio para dar el salto desde plástico"
+      ],
+      [
+        "Dorsal Carbon Hexcore",
+        "Compatible Futures o FCS (2 pestañas)",
+        "Medio-rígido (refuerzo carbono en base)",
+        "Medium / Large",
+        "Presupuesto contenido con mayor respuesta en olas potentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Performer Performance Core (PC) Thruster",
+      "badge": "Estándar Polivalente",
+      "bestFor": "Surfistas con cajas FCS II que buscan un juego único fiable para beachbreaks y olas de todo el año",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Construcción Performance Core (estructura hexagonal interna RTM)",
+        "Perfil Inside Foil Technology (IFT) para flujo de agua limpio",
+        "Plantilla neutra equilibrada entre velocidad, fluidez y respuesta",
+        "Instalación rápida FCS II sin tornillos (admite tornillos opcionales)"
+      ],
+      "pros": [
+        "Comportamiento muy predecible desde medio metro hasta dos metros",
+        "El foil interior reduce la cavitación y facilita encadenar giros suaves",
+        "Peso muy contenido frente a las quillas Neo Glass o plástico"
+      ],
+      "cons": [
+        "Precio elevado respecto a marcas independientes compatibles",
+        "Solo aptas para tablas con cajas FCS II (no encajan en FCS clásico de 2 tornillos)"
+      ],
+      "analysis": "Las FCS II Performer PC son el equivalente al neumático todo tiempo dentro del surf. Su núcleo Performance Core —la versión de FCS de la tecnología honeycomb moldeada por transferencia de resina— consigue un flex muy uniforme desde la base hasta la punta de la quilla. En el agua se traducen en una sensación de fluidez continua: no se sienten tan rígidas como unas quillas con carbono completo en olas pequeñas y fofas, pero tampoco flanean como el plástico cuando aprietas un bottom turn en una ola de metro y medio. Si acabas de comprar una tabla con sistema FCS II y quieres unas quillas para no volver a pensar en cambios durante todo el año, son la apuesta más segura.",
+      "queryES": "fcs ii performer pc quillas thruster",
+      "queryUS": "fcs ii performer pc thruster fins"
+    },
+    {
+      "name": "Futures AM1 Honeycomb (Al Merrick)",
+      "badge": "Referencia en Futures",
+      "bestFor": "Surfistas de nivel intermedio-avanzado (65–80 kg) en cajas Futures que buscan proyección y giro en el labio",
+      "priceRange": "95–125 € / $",
+      "keySpecs": [
+        "Plantilla icónica Al Merrick (AM1) con base ancha y punta afinada",
+        "Núcleo Honeycomb de fibra de vidrio con índice Ride Number equilibrado (6.0–6.4)",
+        "Quilla central ligeramente más pequeña para mayor soltura en el giro",
+        "Construcción ligera para tablas de epoxy o poliuretano"
+      ],
+      "pros": [
+        "Excelente empuje al salir del bottom turn gracias a su base generosa",
+        "La quilla central reducida facilita liberar la cola en el top turn",
+        "Acabado impecable y tolerancias exactas en el cajetín Futures"
+      ],
+      "cons": [
+        "Exigen algo más de nivel para sacarles partido en olas muy lentas",
+        "Si pesas más de 82 kg conviene elegir la versión AM2 (talla L)"
+      ],
+      "analysis": "La plantilla AM1 de Channel Islands en construcción Honeycomb de Futures es probablemente el juego de quillas más popular de la historia para shortboards y tablas híbridas de rendimiento. Frente a una plantilla neutra como la Performer, las AM1 presentan más ángulo hacia atrás (rake) y una punta más estilizada, junto con una quilla central sutilmente más corta que las laterales. Eso se nota de inmediato al surfear: la tabla proyecta mucha velocidad en la parte baja de la ola y suelta la cola con chispa al llegar a la cresta. El núcleo honeycomb suaviza lo justo la transición para que resulten cómodas incluso en olas con algo de bache.",
+      "queryES": "futures am1 honeycomb quillas surf",
+      "queryUS": "futures am1 honeycomb thruster fins"
+    },
+    {
+      "name": "Ho Stevie! Honeycomb Surfboard Fins (3 Quillas)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes quieren dejar atrás las quillas de plástico sin gastar más de 100 euros",
+      "priceRange": "42–58 € / $",
+      "keySpecs": [
+        "Disponibles para cajas Futures (1 pestaña) o FCS clásico / doble pestaña",
+        "Núcleo hexagonal de espuma ultraligera laminado en fibra de vidrio",
+        "Incluye llave de quillas, tornillos de acero y funda de transporte",
+        "Tamaño estándar mediano apto para la mayoría de adultos (60–85 kg)"
+      ],
+      "pros": [
+        "Cuestan menos de la mitad que las grandes marcas manteniendo núcleo real de fibra y panal",
+        "Incluyen funda acolchada, llave y tornillos de repuesto en el paquete",
+        "Mejora drástica en velocidad y agarre frente a quillas de nailon o plástico"
+      ],
+      "cons": [
+        "Disponibles en talla única mediana (no hay S o XL específica)",
+        "Los bordes del laminado pueden necesitar un ligero repaso si buscas acabado de competición"
+      ],
+      "analysis": "Las Ho Stevie! Honeycomb se han ganado miles de valoraciones positivas en Amazon por ofrecer construcción genuina de panal de abeja y fibra de vidrio a precio de quillas de plástico de gama media. No pagas licencias de pros ni marketing de campeonato, pero obtienes un juego ligero con flex real que transforma una tabla evolutiva o un shortboard de segunda mano. Además, vienen con estuche de viaje, llave y tornillos, lo que las convierte en una compra redonda para quienes montan cajas FCS antiguas de dos tornillos o Futures y no quieren invertir cien euros.",
+      "queryES": "ho stevie honeycomb quillas surf",
+      "queryUS": "ho stevie honeycomb surfboard fins"
+    },
+    {
+      "name": "Dorsal Carbon Hexcore Thruster Fins",
+      "badge": "Extra de Rigidez en Base",
+      "bestFor": "Surfistas con algo más de peso o fuerza en las piernas que buscan respuesta firme a bajo coste",
+      "priceRange": "48–65 € / $",
+      "keySpecs": [
+        "Núcleo Hexcore hexagonal combinado con refuerzo de carbono en la base",
+        "Versiones compatibles con sistema FCS (doble tab) y Futures",
+        "Plantilla equilibrada con buen agarre en paredes verticales",
+        "Bordes suaves pensados para facilitar transiciones limpias"
+      ],
+      "pros": [
+        "El refuerzo de carbono en la base evita que la quilla flanee en giros potentes",
+        "Precio muy competitivo frente a quillas híbridas de marcas principales",
+        "Buenas prestaciones tanto en tablas de poliuretano como en epoxy"
+      ],
+      "cons": [
+        "Algo más rígidas que unas honeycomb puras en olas muy pequeñas y fofas",
+        "No incluyen el sistema de clic rápido FCS II (requieren tornillos)"
+      ],
+      "analysis": "Dorsal combina el núcleo hexagonal tradicional con una banda de fibra de carbono en la base de cada quilla. Ese detalle técnico endurece la parte inferior —donde se concentra la presión al apoyar el canto— mientras permite que la punta de la quilla siga flexionando con suavidad para liberar el agua al salir del giro. Si pesas más de 80 kg o sueles surfear olas con bastante fuerza y buscas una opción económica compatible con tus cajas actuales, las Dorsal Carbon Hexcore ofrecen un tacto más directo y reactivo que las honeycomb básicas.",
+      "queryES": "dorsal carbon hexcore quillas surf",
+      "queryUS": "dorsal carbon hexcore surfboard fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-tecnologia-honeycomb-y-por-que-importa",
+      "heading": "Qué es exactamente el núcleo Honeycomb (panal de abeja) y qué aporta en el agua",
+      "level": 2,
+      "paragraphs": [
+        "Si miras a contraluz unas quillas Honeycomb o Performance Core, verás una retícula hexagonal en su interior. Ese diseño imita un panal de abeja relleno de espuma de baja densidad y sellado con capas de fibra de vidrio y resina epoxy mediante moldeo por transferencia.",
+        "¿Por qué es tan popular frente a otros materiales? Porque las quillas baratas de plástico o composite se doblan demasiado cuando aprietas en la pared (perdiendo velocidad y agarre), mientras que las quillas macizas de fibra de vidrio (fiberglass) o carbono completo pueden resultar demasiado pesadas y rígidas en olas pequeñas o tablas de epoxy. El honeycomb logra el punto medio ideal: peso mínimo y flex progresivo que devuelve energía como un resorte al salir de cada giro."
+      ],
+      "bullets": [
+        "Frente al plástico / nylon: infinitamente más rígidas en la base, más rápidas en la pared y sin vibración.",
+        "Frente a fibra de vidrio maciza: mucho más ligeras y con un tacto más vivo y juguetón en olas diarias.",
+        "Frente al carbono completo: más permisivas en el mar picado o con viento (no rebotan tanto en los baches)."
+      ]
+    },
+    {
+      "id": "elegir-talla-y-plantilla-segun-tu-peso",
+      "heading": "Cómo acertar con la talla (S, M, L) y la plantilla antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Incluso las mejores quillas honeycomb funcionarán mal si no coinciden con tu peso corporal. La regla general en la industria establece talla S para surfistas de 55 a 70 kg, talla M para el rango universal de 65 a 80 kg, y talla L para quienes superan los 75–90 kg. Si estás justo en el límite entre dos tallas, elige la mayor para olas grandes o tablas con mucha cola, y la menor si buscas soltura en olas pequeñas.",
+        "También conviene fijarse en la plantilla: unas quillas neutras como las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a> equilibran giro y velocidad en cualquier baño, mientras que unas con más ángulo o superficie como las <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a> aportan control extra en olas más potentes y rápidas."
+      ],
+      "callout": {
+        "label": "Regla de Compatibilidad",
+        "text": "Antes de hacer clic en comprar, comprueba qué cajetín lleva tu tabla. Las cajas FCS II tienen ranura larga para encajar sin tornillos (y también aceptan quillas FCS antiguas con adaptador o tornillos), mientras que Futures usa una sola pestaña larga con un único tornillo delantero."
+      }
+    },
+    {
+      "id": "compatibilidad-fcs-ii-vs-futures",
+      "heading": "Sistemas de sujeción: qué quilla encaja en tu tabla",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar quillas online es confundir los sistemas de fijación. Las quillas de doble pestaña (FCS clásico) y las de clic rápido (FCS II) no son compatibles con las tablas que montan cajetines Futures (una sola base continua), y viceversa.",
+        "Si tienes dudas sobre qué sistema equipa tu tabla o quieres comparar ventajas mecánicas de cada cajetín, revisa nuestra guía de <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a> y la comparativa general de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf</a>."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-cuando-cambiarlas",
+      "heading": "Cuidado de los bordes y cuándo merece la pena cambiar tus quillas",
+      "level": 2,
+      "paragraphs": [
+        "El laminado exterior de fibra de vidrio de las quillas honeycomb es resistente al uso normal en playa de arena, pero un golpe seco contra rocas o el suelo del parking puede astillar el borde de fuga. Si notas una pequeña muesca, pásale una lija de agua fina (grano 400 o 600) para suavizar la rebaba y evitar que silbe o corte al tocarla.",
+        "Cambia tus quillas de serie si vienes de unas negras de plástico blando: es probablemente la mejora más barata y perceptible que puedes hacerle a una tabla evolutiva o a un shortboard de diario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según tu presupuesto y cajetín",
+    "paragraphs": [
+      "Si tienes cajas FCS II y quieres una referencia probada para todo el año, las FCS II Performer PC son la apuesta más versátil. Si tu tabla monta Futures y buscas proyectar giros con más chispa en olas limpias, las Futures AM1 Honeycomb son un clásico difícil de superar.",
+      "Para presupuestos por debajo de 60 euros, las Ho Stevie! Honeycomb y las Dorsal Carbon Hexcore ofrecen núcleos reales de panal de abeja con fibra de vidrio y una mejora enorme frente al plástico básico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota realmente la diferencia entre quillas de plástico y unas Honeycomb?",
+      "answer": "Sí, muchísimo. Las quillas de plástico flexan sin control en los giros y frenan la tabla, mientras que las Honeycomb transmiten mucho mejor la fuerza de tus piernas, generan más velocidad en el bottom turn y responden de forma predecible."
+    },
+    {
+      "question": "¿Son buenas las quillas Honeycomb para tablas de epoxy?",
+      "answer": "Son una excelente pareja. Las tablas de epoxy suelen ser muy ligeras y algo rebotonas en mar picado; el flex progresivo del núcleo Honeycomb ayuda a filtrar las vibraciones y aporta un agarre muy natural."
+    },
+    {
+      "question": "¿Qué talla de quillas Honeycomb necesito si peso 75 kg?",
+      "answer": "Con 75 kg estás en el centro exacto de la talla Medium (M), que suele cubrir de 65 a 80 kg. Si surfeas olas muy grandes o prefieres mucha sujeción, podrías valorar una talla L."
+    },
+    {
+      "question": "¿Puedo poner quillas FCS antiguas de dos tornillos en cajas FCS II?",
+      "answer": "Sí, usando los tornillos prisioneros que ya lleva la caja FCS II (y opcionalmente los insertos de relleno de goma de FCS para tapar el pequeño hueco delantero)."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

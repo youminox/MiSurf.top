@@ -1,0 +1,198 @@
+{
+  "id": 296,
+  "slug": "surf-en-bocas-del-toro-santa-catalina-panama",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Bocas del Toro y Santa Catalina (Panamá): Caribe y Pacífico",
+  "metaDescription": "Cómo combinar las temporadas de Caribe y Pacífico panameño, acceso en panga y equipo esencial para aguas cálidas.",
+  "primaryKeyword": "surf en bocas del toro santa catalina panama",
+  "secondaryKeywords": [
+    "surf en bocas del toro santa catalina panama amazon",
+    "surf en bocas del toro santa catalina panama espana",
+    "surf en bocas del toro santa catalina panama latinoamerica",
+    "guia practica surf en bocas del toro santa catalina panama"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en bocas del toro santa catalina panama\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "O'Neill Basic Skins Lycra UV50+",
+    "Dakine Kainui Team 6' Leash"
+  ],
+  "surfSpecBadge": {
+    "category": "Destino de Surf",
+    "skillLevel": "Intermedio a Experto (y beachbreaks de iniciación)",
+    "waveOrTempRange": "Agua cálida de 27 °C a 29 °C en ambos océanos",
+    "systemOrMaterial": "Bañador + Lycra UV50+ + Escarpines de reef"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Panamá permite surfear todo el año combinando sus dos costas a menos de seis horas de distancia: Bocas del Toro (Caribe) recibe marejadas potentes de diciembre a marzo y junio-julio sobre arrecifes de coral, mientras que Santa Catalina (Pacífico) ofrece derechas e izquierdas largas sobre roca volcánica alimentadas por swells del sur de abril a octubre. En ambos lados el agua ronda los 28 °C.",
+  "comparisonTable": {
+    "caption": "Comparativa de temporadas y olas entre Caribe y Pacífico en Panamá",
+    "headers": [
+      "Destino / Spot",
+      "Costa y Mejor Época",
+      "Tipo de Ola y Fondo",
+      "Nivel Recomendado"
+    ],
+    "rows": [
+      [
+        "Bocas del Toro (Paunch / Bluff)",
+        "Caribe: dic–mar y jun–jul",
+        "Reefs tuberos (Paunch) y beachbreak potente (Bluff)",
+        "Intermedio a Experto"
+      ],
+      [
+        "Careneros / Silverbacks (Bocas)",
+        "Caribe: dic–mar",
+        "Izquierda larga sobre coral / Slab pesado",
+        "Intermedio a Pro"
+      ],
+      [
+        "Santa Catalina (La Punta)",
+        "Pacífico: abr–oct",
+        "Point break de derecha larga y consistente (roca)",
+        "Intermedio y Avanzado"
+      ],
+      [
+        "Playa Estero (Santa Catalina)",
+        "Pacífico: todo el año",
+        "Beachbreak suave y arenoso",
+        "Principiante e Intermedio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Basic Skins Camiseta de Surf UV50+ Manga Larga",
+      "badge": "Indispensable en Trópico",
+      "bestFor": "Protección solar en pangas y sesiones largas en Caribe/Pacífico",
+      "priceRange": "32–44 €/$",
+      "keySpecs": [
+        "Protección ultravioleta UPF 50+",
+        "Secado rápido en clima húmedo",
+        "Costuras planas cómodas bajo los brazos",
+        "Corte ajustado para patos frecuentes"
+      ],
+      "pros": [
+        "Evita quemaduras solares en el reflejo del agua turquesa",
+        "Protege el pecho frente a rozaduras en baños dobles",
+        "Muy ligera para viajar en mochila"
+      ],
+      "cons": [
+        "No protege contra cortes profundos de coral",
+        "Exige lavado frecuente por la humedad tropical"
+      ],
+      "analysis": "Tanto en las pangas de Bocas del Toro como remando los 400 metros hasta La Punta en Santa Catalina, la exposición solar es extrema. Una lycra UV50+ de manga larga te ahorra quemaduras graves y te mantiene cómodo sin necesidad de reaplicar crema en la espalda cada hora.",
+      "queryES": "camiseta surf oneill basic skins uv50",
+      "queryUS": "oneill basic skins upf 50 long sleeve rash guard"
+    },
+    {
+      "name": "Dakine Kainui Team 6' Leash",
+      "badge": "Seguridad sobre Reef",
+      "bestFor": "Olas tuberas de Paunch, Bluff y La Punta en días grandes",
+      "priceRange": "32–40 €/$",
+      "keySpecs": [
+        "Cordón Dura-Cord de 6,5 mm de grosor",
+        "Tobillera acolchada antideslizante",
+        "Quitavueltas dobles inoxidables",
+        "Alta resistencia al corte y tracción"
+      ],
+      "pros": [
+        "Evita que tu tabla acabe en el coral de Bocas tras un wipeout",
+        "Resiste perfectamente la fuerza de Playa Bluff y La Punta",
+        "Velcro firme sobre piel desnuda"
+      ],
+      "cons": [
+        "Más grueso que un Comp de 5 mm en días pequeños",
+        "Conviene aclarar arena y sal tras cada sesión"
+      ],
+      "analysis": "Perder la tabla sobre el arrecife de coral de Careneros o entre las rocas de Santa Catalina puede destrozar tu quilla o tu deck en segundos. El Dakine Kainui Team de 6,5 mm ofrece la resistencia necesaria para aguantar tirones fuertes en días sólidos.",
+      "queryES": "dakine kainui team leash 6",
+      "queryUS": "dakine kainui team 6ft surf leash"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bocas-del-toro-caribe-en-panga",
+      "heading": "Bocas del Toro (Caribe): Arrecifes de Coral y Acceso en Panga",
+      "level": 2,
+      "paragraphs": [
+        "El archipiélago de Bocas del Toro es el corazón del surf caribeño en Panamá. A diferencia de los beachbreaks continuos del Pacífico, aquí las mejores olas rompen sobre arrecifes de coral en distintas islas (Isla Colón, Bastimentos, Careneros), por lo que el desplazamiento habitual hacia el pico se hace en lancha rápida (water taxi o panga).",
+        "Cuando entran las marejadas del norte-noreste entre diciembre y marzo, spots como Paunch, Dumpers o Careneros ofrecen izquierdas y derechas tuberas de agua cristalina. Mientras tanto, Playa Bluff en Isla Colón entrega un beachbreak orillero extremadamente potente reservado para expertos."
+      ],
+      "bullets": [
+        "Acceso en panga: acuerda siempre el precio de ida y vuelta o espera con el botero.",
+        "Coral vivo: respeta la profundidad en marea baja y cae plano si pierdes el equilibrio.",
+        "Viento: las primeras horas de la mañana suelen ofrecer las condiciones más limpias."
+      ]
+    },
+    {
+      "id": "santa-catalina-pacifico-la-punta",
+      "heading": "Santa Catalina (Pacífico): La Punta y Playa Estero",
+      "level": 2,
+      "paragraphs": [
+        "Al otro lado del istmo, en la provincia de Veraguas, Santa Catalina es sinónimo de consistencia oceánica. Su ola principal, La Punta, es un point break de roca volcánica que ofrece una derecha larga y potente —y una izquierda más corta y hueca— cuando las marejadas del Pacífico Sur golpean entre abril y octubre.",
+        "A diferencia de Bocas, aquí la remada hasta el pico es larga (unos 10–15 minutos) y el cambio de marea transforma por completo la ola, por lo que conviene controlar los horarios con alguno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> y revisar el periodo del swell siguiendo <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>. Para principiantes, la vecina Playa Estero ofrece olas suaves sobre arena."
+      ],
+      "callout": {
+        "label": "Precaución en Marea Baja",
+        "text": "En Santa Catalina, el rango de mareas del Pacífico supera los 4 metros; entrar o salir por las piedras en marea baja requiere calma y observar las corrientes revisando <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>."
+      }
+    },
+    {
+      "id": "equipo-esencial-aguas-calidas-y-reef",
+      "heading": "Equipo Esencial: Escarpines de Reef, Parafina y Oídos",
+      "level": 2,
+      "paragraphs": [
+        "Con el agua entre 27 °C y 29 °C en ambas costas, el neopreno sobra por completo. Sin embargo, unos escarpines finos de arrecife (reef booties) son una gran idea si surfeas Careneros o Paunch con marea baja, al igual que parafina Tropical dura que no se funda al sol.",
+        "En aguas cálidas con lluvias tropicales frecuentes, las infecciones de oído (otitis del nadador) son habituales tras varios días seguidos en el mar; proteger el canal auditivo con <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a> y secar bien los oídos tras el baño te ahorrará días fuera del agua."
+      ]
+    },
+    {
+      "id": "que-tablas-llevar-a-panama",
+      "heading": "Qué Tablas Llevar Según Vayas al Caribe o al Pacífico",
+      "level": 2,
+      "paragraphs": [
+        "Para Bocas del Toro, donde los drops en Paunch o Bluff son rápidos y verticales, funciona muy bien un shortboard ágil con buen rocker en la punta y cola squash o round pin. En Santa Catalina, especialmente en días medianos de La Punta, un shortboard con un par de litros extra facilita la remada larga hasta el pico.",
+        "Si tu plan es disfrutar Playa Estero o olas pequeñas en verano, un fish divertido o un mid-length te garantizará olas sin parar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist para Combinar Caribe y Pacífico en Panamá",
+    "paragraphs": [
+      "Prepara un boardbag ligero con al menos dos inventos de 6'5\" mm (uno de repuesto obligatorio), parafina tropical extra y protector solar mineral resistente al agua.",
+      "Incluye un pequeño botiquín con suero fisiológico, antiséptico y tiritas impermeables por si rozas el coral en Bocas del Toro o las rocas de Santa Catalina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor época para visitar ambos destinos en un mismo viaje?",
+      "answer": "Los meses de transición como abril, junio o julio suelen ofrecer swells del sur activos en Santa Catalina y marejadas ocasionales en el Caribe, permitiendo combinar ambas costas con éxito."
+    },
+    {
+      "question": "¿Se puede alquilar tabla en Santa Catalina y Bocas del Toro?",
+      "answer": "Sí, ambos pueblos cuentan con tiendas y escuelas locales donde alquilar desde softboards para Playa Estero hasta shortboards de fibra, aunque los surfistas avanzados suelen preferir llevar su propia tabla."
+    },
+    {
+      "question": "¿Es peligroso el coral en Bocas del Toro?",
+      "answer": "Spots como Careneros y Paunch rompen sobre arrecife poco profundo en marea baja. Respetar el nivel adecuado a tu experiencia y caer plano en estrella reduce mucho el riesgo de cortes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

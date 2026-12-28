@@ -1,0 +1,196 @@
+{
+  "id": 266,
+  "slug": "calentamiento-antes-entrar-al-agua-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-neopreno-termicos",
+  "title": "Calentamiento de 8 Minutos Antes de Entrar al Agua en Surf",
+  "metaDescription": "Secuencia articular de cuello, hombros, columna torácica, caderas y tobillos para llegar con el pop-up activo desde la primera ola.",
+  "primaryKeyword": "calentamiento antes de surfear",
+  "secondaryKeywords": [
+    "calentamiento antes de surfear amazon",
+    "calentamiento antes de surfear espana",
+    "calentamiento antes de surfear latinoamerica",
+    "guia practica calentamiento antes de surfear"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"calentamiento antes de surfear\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "O'Neill Hyperfreak 4/3 Chest Zip",
+    "Rip Curl Dawn Patrol 4/3"
+  ],
+  "surfSpecBadge": {
+    "category": "Preparación Física y Prevención",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Especialmente clave en agua < 16 °C",
+    "systemOrMaterial": "Movilidad dinámica en 8 minutos sin equipamiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un calentamiento eficaz antes de surfear dura entre 6 y 8 minutos y prioriza la movilidad dinámica (no estiramientos estáticos largos) en cinco zonas: cuello y columna cervical, hombros y escápulas para la remada, rotación torácica, flexión de cadera para el pop-up y tobillos. Entrar en frío con un traje 4/3 mm multiplica las sobrecargas lumbares y los tirones en la primera puesta en pie.",
+  "comparisonTable": {
+    "caption": "Rutina completa de calentamiento de 8 minutos en la orilla o junto al coche",
+    "headers": [
+      "Bloque (tiempo)",
+      "Zona trabajada",
+      "Ejercicio dinámico",
+      "Beneficio directo en el agua"
+    ],
+    "rows": [
+      [
+        "Minutos 1 – 2",
+        "Cuello y columna torácica",
+        "Círculos suaves cervicales + rotaciones de tronco con brazos abiertos",
+        "Evita rigidez al levantar la cabeza remando y mejora el giro de hombros"
+      ],
+      [
+        "Minutos 2 – 4",
+        "Hombros y escápulas",
+        "Círculos amplios adelante/atrás + Y-T-W sin peso",
+        "Prepara manguito rotador antes de remar contra corriente"
+      ],
+      [
+        "Minutos 4 – 6",
+        "Caderas e ingles",
+        "Zancada profunda con rotación (World's Greatest Stretch) + sentadilla baja",
+        "Desbloquea la flexión necesaria para pasar los pies en el pop-up"
+      ],
+      [
+        "Minutos 6 – 8",
+        "Activación de pop-up y tobillos",
+        "3–5 pop-ups lentos en la arena + círculos de tobillo y muñeca",
+        "Activa el sistema nervioso para acertar la pisada en la primera ola"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Hyperfreak 4/3 Chest Zip",
+      "badge": "Mínima Restricción en Hombros",
+      "bestFor": "Surfistas con molestias de hombro que necesitan remada libre tras calentar",
+      "priceRange": "320–380 €/$",
+      "keySpecs": [
+        "Neopreno TechnoButter 3 de altísima elasticidad",
+        "Paneles sin costuras en zonas clave de remada",
+        "Cierre frontal Chest Zip ligero",
+        "Secado rápido entre sesiones"
+      ],
+      "pros": [
+        "No añade resistencia extra al manguito rotador cuando el agua está fría",
+        "Mantiene el calor generado en el calentamiento desde el primer minuto"
+      ],
+      "cons": [
+        "Precio superior a trajes de gama básica",
+        "Requiere cuidado al ponerlo para no clavar uñas"
+      ],
+      "analysis": "De nada sirve hacer un buen calentamiento de hombros si luego te pones un traje rígido que te obliga a luchar contra el neopreno en cada brazada. El O'Neill Hyperfreak 4/3 Chest Zip destaca precisamente por ofrecer una resistencia mínima en la zona escapular, permitiendo que la movilidad ganada en tierra se traduzca en una remada fluida y sin sobrecargas en aguas frías.",
+      "queryES": "oneill hyperfreak 4/3 chest zip",
+      "queryUS": "oneill hyperfreak 4/3 wetsuit"
+    },
+    {
+      "name": "Rip Curl Dawn Patrol 4/3",
+      "badge": "Calor Estable en Orilla Fría",
+      "bestFor": "Conservar la temperatura corporal en baños largos de invierno",
+      "priceRange": "220–270 €/$",
+      "keySpecs": [
+        "Neopreno E5 con forro térmico Flash Lining en espalda",
+        "Costuras GBS selladas",
+        "Rodilleras resistentes para apoyos",
+        "Disponible en Chest Zip y Back Zip"
+      ],
+      "pros": [
+        "Retiene rápido el calor corporal tras activar la circulación en la arena",
+        "Excelente relación durabilidad-precio para baños de invierno"
+      ],
+      "cons": [
+        "Algo más firme que el Hyperfreak en hombros",
+        "Conviene calentar con el traje puesto solo hasta la cintura si hace sol"
+      ],
+      "analysis": "Cuando entras al mar en pleno invierno en el Cantábrico o en Chile, el choque térmico de los primeros diez minutos contrae la musculatura si no has elevado ligeramente el pulso antes. El Rip Curl Dawn Patrol 4/3 ayuda a estabilizar esa temperatura interna gracias a su forro térmico dorsal, manteniendo la musculatura lumbar protegida entre serie y serie.",
+      "queryES": "rip curl dawn patrol 4/3",
+      "queryUS": "rip curl dawn patrol 4/3 wetsuit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-evitar-estiramientos-estaticos-frios",
+      "heading": "Por qué no debes hacer estiramientos estáticos largos antes de surfear",
+      "level": 2,
+      "paragraphs": [
+        "Es una imagen clásica en cualquier parking de playa: surfistas intentando tocarse la punta de los pies durante 40 segundos en frío mientras se ponen el traje. Está demostrado que los estiramientos estáticos prolongados antes de un esfuerzo explosivo reducen temporalmente la fuerza muscular y no lubrican las articulaciones.",
+        "Antes de entrar al agua necesitas lo contrario: movilidad dinámica controlada que aumente el flujo sanguíneo, lubrique las cápsulas articulares y despierte la coordinación entre caderas, core y hombros. Deja los estiramientos pasivos y suaves para después de salir del mar."
+      ]
+    },
+    {
+      "id": "secuencia-paso-a-paso-ocho-minutos",
+      "heading": "Secuencia exacta de 8 minutos en la arena (sin material)",
+      "level": 2,
+      "paragraphs": [
+        "Realiza estos movimientos con el neopreno puesto hasta la cintura (o completo si hace mucho viento, pero sin pasar calor excesivo para no sudar dentro):"
+      ],
+      "bullets": [
+        "1. Cuello y zona dorsal (1 min): lleva la barbilla al pecho y gira suavemente de hombro a hombro; luego abre los brazos en cruz y rota el torso lado a lado.",
+        "2. Hombros y escápulas (2 min): 15 círculos amplios hacia delante, 15 hacia atrás y 10 aperturas escapulares simulando la brazada de remo.",
+        "3. Cadena posterior y cadera (2 min): haz 6 zancadas largas por pierna apoyando la mano contraria en el suelo y girando el pecho hacia el cielo (el mejor ejercicio global para el surf).",
+        "4. Sentadilla profunda y tobillos (1.5 min): baja en sentadilla manteniendo los talones apoyados y balancea suavemente las rodillas hacia delante para soltar los tobillos.",
+        "5. Activación de pop-up (1.5 min): haz 4 o 5 puestas en pie lentas y limpias en la arena marcando la posición exacta de tus pies."
+      ],
+      "callout": {
+        "label": "Tip para Días Fríos",
+        "text": "Si surfeas con agua por debajo de 13 °C, camina a paso ligero hasta la orilla y haz los últimos 2 minutos de movilidad justo antes de mojarte para entrar con las pulsaciones ligeramente altas."
+      }
+    },
+    {
+      "id": "errores-que-causan-lesiones-en-la-primera-hora",
+      "heading": "Las 3 lesiones típicas por entrar al agua en frío",
+      "level": 2,
+      "paragraphs": [
+        "La primera lesión clásica es la lumbalgia aguda al remar: tras estar sentado en el coche conduciendo hacia la playa, los flexores de cadera están acortados y al arquear la espalda sobre la tabla toda la tensión recae sobre las vértebras lumbares. Dos minutos de zancadas dinámicas previenen ese bloqueo.",
+        "La segunda es la tendinitis del manguito rotador por empezar a remar fuerte contra una serie de espumas sin haber activado las escápulas. La tercera son los esguinces de tobillo o rodilla al intentar meter un pie rígido en un pop-up rápido sobre una ola vertical. Un traje elástico como los de nuestra guía de <a href=\"/mejores-trajes-neopreno-surf/\">mejores trajes de neopreno</a> o modelos específicos como <a href=\"/oneill-hyperfreak-chest-zip/\">O'Neill Hyperfreak</a> y <a href=\"/rip-curl-dawn-patrol-4-3/\">Rip Curl Dawn Patrol</a> también reducen esa resistencia mecánica."
+      ]
+    },
+    {
+      "id": "complemento-escarpines-y-proteccion-termica",
+      "heading": "Cómo influye el frío en la respuesta muscular de los pies",
+      "level": 2,
+      "paragraphs": [
+        "Cuando los pies pierden sensibilidad en aguas por debajo de 14 °C, la propiocepción cae en picado y es mucho más fácil pisar mal el canto al ponerte de pie. Combinar el calentamiento previo de tobillos con unos buenos <a href=\"/mejores-escarpines-neopreno-surf/\">escarpines de neopreno</a> mantiene la articulación caliente y reactiva durante toda la sesión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de remar hacia el pico",
+    "paragraphs": [
+      "Dedica apenas ocho minutos junto al coche o en la arena seca antes de entrar al agua; notarás que en tu primera ola las piernas responden con mucha más agilidad y que los hombros tardan más en fatigarse.",
+      "Si llegas con el cuello o la espalda cargados tras un viaje largo en coche, prioriza las zancadas con rotación torácica antes de ponerte la parte superior del neopreno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Conviene calentar con el neopreno puesto hasta arriba?",
+      "answer": "En días templados es mejor hacerlo con el traje bajado hasta la cintura para no sudar en exceso por dentro; en días de mucho viento y frío puedes subirlo por completo pero haz movimientos controlados sin llegar a sofocarte."
+    },
+    {
+      "question": "¿Qué hago si tengo poco tiempo y solo puedo calentar 3 minutos?",
+      "answer": "Prioriza círculos amplios de hombros, 6 zancadas profundas con rotación de tronco por cada lado y 3 pop-ups lentos en la arena."
+    },
+    {
+      "question": "¿Es útil estirar después de surfear?",
+      "answer": "Sí, al salir del mar y quitarte el traje mojado, dedicar 5 minutos a estirar suavemente pectorales, dorsales, flexores de cadera e isquiotibiales ayuda a recuperar mejor para el baño del día siguiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-escarpines-neopreno-surf",
+    "mejores-trajes-neopreno-surf",
+    "oneill-hyperfreak-chest-zip",
+    "rip-curl-dawn-patrol-4-3"
+  ]
+}

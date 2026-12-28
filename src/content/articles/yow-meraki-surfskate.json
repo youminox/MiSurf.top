@@ -1,0 +1,221 @@
+{
+  "id": 131,
+  "slug": "yow-meraki-surfskate",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tablas-softboards-surfskate",
+  "title": "YOW Meraki Surfskate: Análisis, Eje S5 y Mejores Modelos",
+  "metaDescription": "Análisis del sistema YOW Meraki (S5) y sus mejores modelos Pipe y Teahupoo: sensación real de giro de surf, wheelbase, ruedas Ura y comparativa frente a Carver C7.",
+  "primaryKeyword": "yow meraki surfskate",
+  "secondaryKeywords": [
+    "yow meraki surfskate amazon",
+    "yow meraki surfskate espana",
+    "yow meraki surfskate latinoamerica",
+    "comparativa yow meraki surfskate"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yow meraki surfskate\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "YOW Meraki Pipe",
+    "YOW Meraki Teahupoo",
+    "Carver C7"
+  ],
+  "surfSpecBadge": {
+    "category": "Surfskate Sistema de Muelle",
+    "skillLevel": "Todos los Niveles (S5)",
+    "waveOrTempRange": "Asfalto, Skatepark y Entrenamiento de Giro",
+    "systemOrMaterial": "Sistema YOW Meraki S5 + Madera Arce + Ruedas YOW Ura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1465,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El YOW Meraki (con muelle S5 integrado en una única pieza de aluminio) es el surfskate de referencia para entrenar giros cerrados, snaps y generación de velocidad sin apoyar el pie en el suelo. Frente a su antecesor V4, el sistema Meraki es más ligero, elimina holguras y acerca la tabla al asfalto, destacando modelos como el YOW Pipe 32\" (polivalente) y el YOW Teahupoo 34\" (para estaturas altas y giros amplios).",
+  "comparisonTable": {
+    "caption": "Comparativa de YOW Meraki Pipe y Teahupoo frente al Carver C7",
+    "headers": [
+      "Modelo",
+      "Sistema de Eje",
+      "Medidas / Wheelbase",
+      "Sensación de Giro",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "YOW Meraki Pipe 32\"",
+        "YOW Meraki S5 (muelle integrado)",
+        "32\" × 10\" / WB 18.5\"",
+        "Muy suelto, reactivo y radical",
+        "Surfistas de 1,65–1,85 m que buscan el estándar todoterreno"
+      ],
+      [
+        "YOW Meraki Teahupoo 34\"",
+        "YOW Meraki S5 (muelle integrado)",
+        "34\" × 10\" / WB 19\"",
+        "Fluido, estable y arcos amplios",
+        "Surfistas altos (+1,80 m) o quienes vienen de longboard/mid-length"
+      ],
+      [
+        "Carver C7 Complete",
+        "Carver C7 (brazo articulado con tensión regulable)",
+        "30.75\"–33\" / WB 17\"–18.5\"",
+        "Progresivo, estable y muy fluido",
+        "Quienes prefieren ajustar dureza del eje y usar el surfskate para desplazarse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YOW Meraki Pipe 32\" Surfskate",
+      "badge": "Modelo Analizado",
+      "bestFor": "El equilibrio más versátil del catálogo YOW para entrenar bombeo, bottom turn y cutbacks en asfalto",
+      "priceRange": "260–310 € / $",
+      "keySpecs": [
+        "Sistema de eje delantero YOW Meraki (muelle S5 de 5 mm integrado)",
+        "Tabla de 32\" × 10\" en 7 láminas de arce duro estadounidense con cóncavo medio",
+        "Distancia entre ejes (wheelbase) de 18.5\" con cola fish clásica",
+        "Ruedas YOW Ura 66×51 mm de dureza 78A u 80A y rodamientos Abec 7"
+      ],
+      "pros": [
+        "Sensación de giro muy cercana a la fluidez suelta de una tabla de surf sobre la pared",
+        "El sistema Meraki unificado ahorra peso y elimina tornillos propensos a aflojarse frente al V4",
+        "Tamaño de 32\" y 18.5\" de wheelbase apto para la gran mayoría de estaturas"
+      ],
+      "cons": [
+        "Menos estable para principiantes absolutos que nunca han subido a un skate",
+        "Al no poder regular la dureza del muelle con llave como un Carver C7, no es ideal para trayectos largos en línea recta"
+      ],
+      "analysis": "El YOW Meraki Pipe 32\" es el modelo más vendido de la marca vasca por una razón evidente: acierta con la geometría exacta que pide un surfista de estatura media. Su eje Meraki S5 fusiona el adaptador del muelle con el propio eje (hanger) en una sola pieza fundida de aluminio, bajando el centro de gravedad y mejorando la respuesta al comprimir las rodillas. En el asfalto, permite arrancar desde parado bombeando con cadera y hombros y encadenar giros cerrados en apenas tres metros de ancho. Las ruedas YOW Ura de 66 mm agarran con seguridad en giros profundos sin frenar la velocidad, pero permiten derrapar la cola cuando fuerzas un snap intencionado.",
+      "queryES": "YOW Meraki Pipe 32 surfskate",
+      "queryUS": "YOW Meraki Pipe 32 surfskate"
+    },
+    {
+      "name": "YOW Meraki Teahupoo 34\"",
+      "badge": "Para Altos / Flow Amplio",
+      "bestFor": "Surfistas de más de 1,80 m o quienes prefieren una postura amplia y giros largos tipo mid-length",
+      "priceRange": "265–315 € / $",
+      "keySpecs": [
+        "Tabla amplia de 34\" × 10\" con wheelbase largo de 19\"",
+        "Mismo eje YOW Meraki S5 y ruedas 66×51 mm",
+        "Cóncavo medio con rocker en el tail"
+      ],
+      "pros": [
+        "Postura muy natural y cómoda si tienes piernas largas o surfeas tablas grandes",
+        "Mayor estabilidad a velocidad media que los modelos cortos de 29\"–30\""
+      ],
+      "cons": [
+        "Menos ágil en bowls pequeños o giros ultracerrados que un 30\"–32\"",
+        "Más pesada para llevar bajo el brazo por la ciudad"
+      ],
+      "analysis": "Si mides más de 1,82 m o estás acostumbrado a surfear mid-lengths y evolutivas con un stance abierto, una tabla de 30\" puede hacerte sentir encogido. El YOW Meraki Teahupoo 34\" mantiene exactamente el mismo eje reactivo S5 pero con 19 pulgadas entre ejes, suavizando ligeramente el nerviosismo del giro y regalando arcos fluidos muy agradecidos.",
+      "queryES": "YOW Meraki Teahupoo 34 surfskate",
+      "queryUS": "YOW Meraki Teahupoo 34 surfskate"
+    },
+    {
+      "name": "Carver C7 Surfskate Complete",
+      "badge": "Rival Histórico",
+      "bestFor": "Surfistas que quieren regular la dureza del eje o combinar entrenamiento técnico con paseos largos",
+      "priceRange": "270–330 € / $",
+      "keySpecs": [
+        "Eje delantero Carver C7 con brazo articulado y tornillo de ajuste de muelle",
+        "Ruedas Roundhouse de 68–70 mm de alto agarre",
+        "Múltiples longitudes entre 30\" y 34\""
+      ],
+      "pros": [
+        "Permite endurecer o ablandar el eje con una llave según el día",
+        "Más estable y predecible en paseos urbanos o cuestas suaves"
+      ],
+      "cons": [
+        "Giro algo menos suelto y radical en el último tramo que el YOW Meraki",
+        "Precio habitualmente algo más elevado en Europa"
+      ],
+      "analysis": "La gran duda al comprar surfskate siempre enfrenta a YOW Meraki contra Carver C7. Si tu prioridad absoluta es simular giros cerrados en plano o en una rampa pequeña para transferir técnica al mar, el YOW Meraki gira más cerrado y te obliga a usar mejor la cadera. Si buscas un patín algo más estable que también sirva para cruzar la ciudad hasta la playa, el Carver C7 ajustable resulta más polivalente.",
+      "queryES": "Carver C7 surfskate",
+      "queryUS": "Carver C7 surfskate complete"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-cambio-con-el-sistema-meraki",
+      "heading": "Qué mejoró el sistema YOW Meraki frente al antiguo V4",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, YOW montaba su adaptador de muelle V4 atornillado debajo de un eje estándar de skate. Aunque giraba de maravilla, añadía peso extra en la nariz, elevaba demasiado la tabla y obligaba a reapretar tornillos cada pocas semanas.",
+        "El sistema Meraki simplifica toda la arquitectura: integra el mecanismo de giro y el muelle S5 directamente en la base de un eje patentado de una sola pieza. El resultado es un conjunto unos 300 gramos más ligero, más bajo respecto al suelo (mejor estabilidad al empujar) y con cero holguras laterales cuando fuerzas un cutback fuerte."
+      ],
+      "bullets": [
+        "Muelle S5 (5 mm): el estándar actual de YOW para adultos y todos los niveles",
+        "Elimina la pieza puente intermedia del V4, reduciendo piezas móviles y mantenimiento",
+        "Permite bloquear o cambiar el muelle interno si tras años de uso intensivo pierde tensión"
+      ]
+    },
+    {
+      "id": "como-elegir-wheelbase-pipe-vs-teahupoo",
+      "heading": "Cómo elegir modelo en YOW: por qué el Wheelbase importa más que el largo",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de YOW tiene decenas de modelos con nombres de olas famosas (Pipe, Teahupoo, Snappers, Coxos, Arica, Mundaka), lo que puede marear al principio. El secreto para acertar no está en el dibujo, sino en el Wheelbase (distancia entre el eje delantero y el trasero) y en el cóncavo de la tabla.",
+        "Un wheelbase corto (16.5\"–17.5\" como el Coxos o Pukas Dark) gira en una baldosa y es ideal para gente baja (< 1,68 m) o bowls. Un wheelbase medio (18\"–18.5\" como el Pipe 32\") imita la postura de una shortboard diaria. Y un wheelbase largo (19\"–20\" como el Teahupoo 34\") ofrece giros más amplios y estables para personas altas o surfistas de mid-length. Puedes comparar más opciones en nuestra guía de <a href=\"/mejores-surfskates-entrenar-surf/\">mejores surfskates para entrenar surf</a>."
+      ],
+      "callout": {
+        "label": "Transferencia Real al Agua",
+        "text": "Para no coger malos vicios al entrenar, evita bombear moviendo solo las rodillas hacia los lados (wiggle). Comprime abajo, rota los hombros hacia donde quieres ir y extiende las piernas al salir del giro, igual que en la ola."
+      }
+    },
+    {
+      "id": "ruedas-ura-y-agarre-en-asfalto",
+      "heading": "Ruedas YOW Ura: agarre en giros profundos vs derrapes controlados",
+      "level": 2,
+      "paragraphs": [
+        "De serie, los YOW Meraki suelen montar ruedas YOW Ura de 66×51 mm disponibles en dos durezas principales: 78A (más blandas y con agarre máximo en cemento pulido o asfalto rugoso) y 80A/82A (algo más rápidas y fáciles de hacer derrapar en snaps).",
+        "Para entrenar en la calle o en un parking asfaltado normal, la dureza 78A u 80A ofrece el compromiso perfecto: absorbe pequeñas piedrecitas sin frenarse y te da confianza para tumbar el cuerpo entero en el bottom turn sin que la rueda trasera patine de golpe."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-protecciones-basicas",
+      "heading": "Mantenimiento del eje Meraki y precauciones iniciales",
+      "level": 2,
+      "paragraphs": [
+        "El eje Meraki apenas requiere cuidados: evita patinar sobre charcos o arena húmeda para no oxidar los rodamientos de acero y el muelle interno, y revisa de vez en cuando el apriete de las tuercas de las ruedas y los tornillos de montaje.",
+        "Si nunca has probado un surfskate de muelle, dedica los primeros diez minutos en una superficie completamente plana y amplia (sin pendientes) para acostumbrarte a lo rápido que responde el eje delantero al cargar peso en la punta del pie."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué YOW Meraki elegir según tu estatura y estilo de surf",
+    "paragraphs": [
+      "Si mides entre 1,65 m y 1,82 m y buscas un único surfskate para todo —desde practicar bombeo en llano hasta simular cutbacks y snaps en una rampa suave—, el YOW Meraki Pipe 32\" es la apuesta más segura del catálogo.",
+      "Si mides más de 1,82 m o prefieres un estilo de surf más fluido y amplio, elige el YOW Meraki Teahupoo 34\" (o cualquier modelo con wheelbase de 19 pulgadas)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El YOW Meraki sirve para principiantes que nunca han hecho skate?",
+      "answer": "Sí, pero requiere paciencia los primeros dos días porque el eje delantero es muy suelto y reactivo. Empieza en un suelo liso y llano, con casco y muñequeras, flexionando bien las rodillas para bajar tu centro de gravedad."
+    },
+    {
+      "question": "¿Se puede bloquear el eje Meraki para usarlo como un skate normal?",
+      "answer": "No lleva tornillo de bloqueo como el antiguo V4. Está pensado para funcionar siempre como surfskate activo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el muelle S4 y el S5?",
+      "answer": "El S4 era más blando (4 mm) para niños o personas de menos de 50 kg; el S5 (5 mm) es el estándar incluido en todos los Meraki actuales para adultos de cualquier peso."
+    },
+    {
+      "question": "¿Dónde se fabrica YOW?",
+      "answer": "YOW (Your Own Wave) diseña y fabrica sus sistemas de ejes y tablas en el País Vasco (Irún, España), con arce canadiense/estadounidense de 7 láminas."
+    }
+  ],
+  "relatedSlugs": [
+    "catch-surf-odysea-log",
+    "mejores-surfskates-entrenar-surf",
+    "mejores-tablas-surf-principiantes",
+    "catch-surf-odysea-skipper"
+  ]
+}

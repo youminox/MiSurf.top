@@ -1,0 +1,202 @@
+{
+  "id": 90,
+  "slug": "como-elegir-medida-funda-tabla-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-transporte-seguridad",
+  "title": "Qué Medida de Funda Comprar Según el Largo y Ancho de tu Tabla",
+  "metaDescription": "Por qué añadir 2 a 4 pulgadas de margen y revisar si tu tabla es shortboard, híbrida o fish antes de encargar la funda.",
+  "primaryKeyword": "que talla funda tabla surf comprar",
+  "secondaryKeywords": [
+    "que talla funda tabla surf comprar amazon",
+    "que talla funda tabla surf comprar espana",
+    "que talla funda tabla surf comprar latinoamerica",
+    "guia practica que talla funda tabla surf comprar"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"que talla funda tabla surf comprar\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Guía de Tallaje de Fundas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Uso diario (5 mm) y Viajes (10 mm)",
+    "systemOrMaterial": "Nylon 600D + Espuma PE + Lona Térmica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar con la medida de la funda de tu tabla de surf, compra una funda entre 2 y 4 pulgadas más larga que tu tabla (si tienes una 6'0\", elige una funda 6'3\" o 6'4\") y comprueba el patrón de anchura según el tipo de tabla: las tablas fish, híbridas, evolutivas y softboards tienen la punta y la cola mucho más anchas y necesitan fundas etiquetadas como Hybrid, Fish o Funboard, aunque coincidan en el largo.",
+  "comparisonTable": {
+    "caption": "Guía rápida de talla y patrón de funda recomendada según el tipo de tabla",
+    "headers": [
+      "Tipo de Tabla",
+      "Ejemplo de Largo Real",
+      "Talla de Funda Recomendada",
+      "Patrón / Corte Necesario"
+    ],
+    "rows": [
+      [
+        "Shortboard Performance",
+        "5'10\" – 6'2\"",
+        "+2 a +3 pulgadas (ej. 6'0\" -> 6'3\")",
+        "Thruster / Shortboard estándar (20\"–21\" ancho)"
+      ],
+      [
+        "Fish / Híbrida / Groveler",
+        "5'6\" – 6'0\"",
+        "+3 a +4 pulgadas (ej. 5'8\" -> 6'0\")",
+        "Hybrid / Fish / Wide (22\"–23,5\" ancho)"
+      ],
+      [
+        "Evolutiva / Mid-Length / Funboard",
+        "6'8\" – 7'6\"",
+        "+2 a +4 pulgadas (ej. 7'0\" -> 7'2\"/7'4\")",
+        "Funboard / Hybrid / Mid-Length (23\"–24\" ancho)"
+      ],
+      [
+        "Longboard / Softboard 8'0\"",
+        "8'0\" – 9'2\"",
+        "+2 a +6 pulgadas (ej. 8'0\" -> 8'6\")",
+        "Longboard (24\"–25\" ancho + fuelle para quilla)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dakine Daylight Surfboard Bag (Thruster / Hybrid / Longboard)",
+      "badge": "Patrón Más Preciso por Tipo de Tabla",
+      "bestFor": "Uso diario en coche y trayectos cortos con protección térmica de 6,5 mm y cortes específicos para cada shape",
+      "priceRange": "75–115 € / 80–125 $",
+      "keySpecs": [
+        "Acolchado de espuma de celda cerrada de 6,5 mm",
+        "Tejido exterior resistente al agua y reflector del calor",
+        "Cremallera YKK #10 anticorrosión con protección interna",
+        "Disponible en cortes específicos: Thruster, Hybrid y Longboard"
+      ],
+      "pros": [
+        "Ofrece versiones Hybrid mucho más anchas para fish, evolutivas y softboards",
+        "El acolchado de 6,5 mm protege mejor que las fundas básicas de 5 mm",
+        "Bolsillo externo amplio para quillas y parafina"
+      ],
+      "cons": [
+        "No tiene suficiente grosor para facturar en avión sin acolchado extra",
+        "El tejido plateado puede marcarse con roces de baca si no se protege"
+      ],
+      "analysis": "La gran ventaja de la <a href=\"/dakine-daylight-surfboard-bag/\">Dakine Daylight Surfboard Bag</a> a la hora de elegir talla es que Dakine divide su catálogo por geometría real de tabla, no solo por longitud. Su versión Thruster está pensada para shortboards estrechos de punta afilada, mientras que la versión Hybrid añade varias pulgadas extra en el nose y en el tail para alojar tablas fish, grovelers anchos o evolutivas sin forzar las cremalleras. Además, su espuma de 6,5 mm ofrece un plus de seguridad frente a golpes de puertas o escaleras.",
+      "queryES": "Dakine Daylight Surfboard Bag",
+      "queryUS": "Dakine Daylight Surfboard Bag"
+    },
+    {
+      "name": "FCS Classic Funboard / All Purpose Cover",
+      "badge": "Alternativa Ligera de Uso Diario",
+      "bestFor": "Surfistas que buscan una funda de 5 mm ligera, fácil de plegar y con fuelle para quillas",
+      "priceRange": "65–95 € / 70–100 $",
+      "keySpecs": [
+        "Espuma de alta densidad de 5 mm",
+        "Refuerzo adicional en la zona de la punta",
+        "Fuelle trasero expandible para dejar las quillas puestas (en modelos Funboard/Longboard)",
+        "Correa de hombro ergonómica desmontable"
+      ],
+      "pros": [
+        "Muy ligera para caminar tramos largos hasta la playa",
+        "Cremalleras de resina marina resistentes al salitre",
+        "Buen ajuste en tablas híbridas y evolutivas"
+      ],
+      "cons": [
+        "Acolchado de 5 mm justo para impactos fuertes",
+        "Menos aislamiento térmico al sol que las fundas con cara plateada completa"
+      ],
+      "analysis": "La gama FCS Classic es una alternativa estupenda si buscas una funda de diario que ocupe poco espacio cuando la guardas en el maletero. Su versión Funboard resulta especialmente útil para tablas entre 6'6\" y 7'6\" porque incorpora una anchura generosa y te permite meter la tabla con las quillas montadas sin que la cremallera quede tirante.",
+      "queryES": "FCS Classic Funboard funda tabla surf",
+      "queryUS": "FCS Classic Funboard surfboard bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-las-2-a-4-pulgadas",
+      "heading": "Por qué nunca debes comprar la funda de la medida exacta de tu tabla",
+      "level": 2,
+      "paragraphs": [
+        "Si tu tabla mide 6'0\" (183 cm) y compras una funda marcada como 6'0\", en muchos fabricantes te llevarás una sorpresa desagradable: o la cremallera cerrará tan justa que rozará los cantos de la cola, o directamente no entrará si la tabla es gruesa o tiene la punta redondeada.",
+        "La regla práctica universal es añadir entre 2 y 4 pulgadas de margen respecto al largo de la tabla (por ejemplo, para una 6'0\" busca una 6'3\" o 6'4\"; para una 7'0\" busca una 7'2\" o 7'4\"). Ese pequeño espacio extra permite cerrar la cremallera sin pellizcar la fibra, absorbe mejor un golpe frontal en la punta y te deja margen para meter una toalla o el poncho en el interior."
+      ],
+      "bullets": [
+        "Shortboards de punta fina: +2 a +3 pulgadas suele ser suficiente.",
+        "Fish, evolutivos y tablas gruesas: +3 a +4 pulgadas para compensar el volumen.",
+        "Fundas de viaje para avión (10 mm): añade +4 a +6 pulgadas para poder añadir espuma de protección en punta y cola."
+      ]
+    },
+    {
+      "id": "el-error-del-ancho-shortboard-vs-hybrid",
+      "heading": "El error más común: fijarse en el largo y olvidar el ancho y la forma de la punta",
+      "level": 2,
+      "paragraphs": [
+        "Un fish de 5'8\" con 21,5 pulgadas de ancho y punta ancha (round nose) NO cabe en una funda de shortboard de 6'0\" aunque sea cuatro pulgadas más corta. El motivo es el patrón de corte: las fundas de shortboard (Thruster) se estrechan agresivamente en el primer tercio, bloqueando la entrada de cualquier tabla con nariz ancha.",
+        "Antes de añadir al carrito, revisa la anchura máxima de tu tabla (suele venir escrita junto al stringer en pulgadas, por ejemplo 21 1/2\") y compárala con la anchura interior declarada de la funda. Si tu tabla supera las 20,5 pulgadas de ancho o tiene cola swallow/round ancha, compra obligatoriamente una funda con corte Hybrid, Fish o Funboard. Puedes ver ejemplos concretos por categoría en nuestra guía de <a href=\"/mejores-fundas-tablas-surf/\">mejores fundas para tablas de surf</a>."
+      ]
+    },
+    {
+      "id": "quillas-puestas-o-desmontadas",
+      "heading": "¿Vas a guardar la tabla con las quillas puestas o quitadas?",
+      "level": 2,
+      "paragraphs": [
+        "Con sistemas rápidos como FCS II muchos surfistas dejan las quillas montadas para ahorrar tiempo, pero eso exige espacio adicional en la cola de la funda. Si usas una funda de diario estándar con las quillas puestas y la talla es demasiado justa, la quilla central empujará la cremallera hasta abrirla o romper los dientes.",
+        "Para llevar quillas puestas, asegúrate de que la funda sea al menos 3–4 pulgadas más larga que la tabla o que cuente con un fuelle trasero con cremallera (fin gusset) diseñado para alojar la quilla central de un single fin o longboard."
+      ],
+      "callout": {
+        "label": "Medida Rápida en Casa",
+        "text": "Mide tu tabla con cinta métrica desde la punta hasta el centro de la cola pasando por la curva del deck (no en línea recta por el suelo): en tablas con mucho rocker, la longitud real de superficie es 1 o 2 pulgadas mayor que la medida teórica."
+      }
+    },
+    {
+      "id": "fundas-diario-vs-calcetin-vs-viaje",
+      "heading": "Funda calcetín vs funda de diario (5–6 mm) vs funda de viaje (10 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Las fundas tipo calcetín (board sock) son elásticas y se ajustan a cualquier medida aproximada, pero solo protegen contra arañazos leves y evitan que la parafina manche la tapicería del coche; no amortiguan golpes.",
+        "Para el día a día y para transportar la tabla en el techo del coche (como explicamos en <a href=\"/como-atar-tablas-surf-techo-coche-sin-ruido/\">cómo atar tablas de surf en el techo del coche sin ruido</a> y con las <a href=\"/mejores-bacas-blandas-coche-surf/\">mejores bacas blandas de surf</a>), necesitas una funda acolchada de 5 a 6,5 mm con lona térmica. Si vas a facturar en avión, sube a 10 mm de acolchado y deja al menos 4 pulgadas de margen para añadir aislante de tubería en los cantos."
+      ]
+    },
+    {
+      "id": "caso-especial-softboards-corchopanes",
+      "heading": "Cómo elegir funda para un softboard o corchopán",
+      "level": 2,
+      "paragraphs": [
+        "Los softboards de iniciación (7'0\", 8'0\") tienen cantos muy gruesos (hasta 3,5 pulgadas de espesor) y anchuras de 22 a 24 pulgadas. Por ese volumen extra, nunca uses el largo exacto: para un corchopán de 7'0\" necesitarás una funda Funboard de 7'4\" o 7'6\", y para un 8'0\" una funda Longboard de 8'6\"."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist en 10 segundos antes de comprar tu funda",
+    "paragraphs": [
+      "1) Suma 2–4 pulgadas al largo de tu tabla. 2) Verifica que el corte (Thruster, Hybrid, Funboard o Longboard) coincide con la anchura de la nariz y la cola. 3) Si dejas las quillas puestas o es un softboard grueso, elige la talla superior ante la duda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pasa algo si la funda me queda 5 o 6 pulgadas más grande que la tabla?",
+      "answer": "Para uso diario en el maletero no pasa nada, simplemente sobrará algo de tela en la punta. Sin embargo, si la vas a atar a la baca del coche en autopista, una funda demasiado larga flanea con el viento y hace ruido; en ese caso conviene plegar o sujetar la punta sobrante."
+    },
+    {
+      "question": "¿Las tablas de 6'2\" caben en una funda de 6'2\"?",
+      "answer": "Normalmente entran muy forzadas o no cierran bien si tienen la cola ancha o quillas montadas. Lo recomendable para una 6'2\" es comprar una funda 6'4\" o 6'6\"."
+    },
+    {
+      "question": "¿Qué grosor de espuma necesito para transportar la tabla en el coche?",
+      "answer": "Un acolchado de 5 mm a 6,5 mm es el estándar ideal para el coche y la baca: protege contra golpes cotidianos, aísla del calor solar y no resulta pesada ni voluminosa al guardarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bacas-blandas-coche-surf",
+    "mejores-fundas-tablas-surf",
+    "dakine-daylight-surfboard-bag",
+    "como-atar-tablas-surf-techo-coche-sin-ruido"
+  ]
+}

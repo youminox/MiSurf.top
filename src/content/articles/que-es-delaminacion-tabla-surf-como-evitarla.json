@@ -1,0 +1,197 @@
+{
+  "id": 104,
+  "slug": "que-es-delaminacion-tabla-surf-como-evitarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "Delaminación en Tablas de Surf: Por Qué Salen Burbujas y Prevención",
+  "metaDescription": "El peligro oculto de dejar la tabla dentro del coche al sol y cómo reconocer una burbuja estructural antes de que empeore.",
+  "primaryKeyword": "delaminacion tabla surf evitar",
+  "secondaryKeywords": [
+    "delaminacion tabla surf evitar amazon",
+    "delaminacion tabla surf evitar espana",
+    "delaminacion tabla surf evitar latinoamerica",
+    "guia practica delaminacion tabla surf evitar"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"delaminacion tabla surf evitar\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Cuidado Estructural de Tablas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Tablas PU, Epoxi EPS y Softboards",
+    "systemOrMaterial": "Adhesión Fibra de Vidrio / Núcleo de Espuma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La delaminación es la separación física entre la capa exterior de fibra de vidrio y el núcleo interior de espuma de la tabla, manifestándose como una zona blanda, abombada o una burbuja esponjosa bajo los pies. Sus dos causas principales son dejar la tabla expuesta al calor extremo (dentro del coche cerrado o al sol directo) y el agua salada atrapada tras un golpe mal secado.",
+  "comparisonTable": {
+    "caption": "Causas principales de delaminación según el tipo de construcción de tu tabla",
+    "headers": [
+      "Causa",
+      "Por Qué Ocurre",
+      "Tablas Más Vulnerables",
+      "Cómo Prevenirlo"
+    ],
+    "rows": [
+      [
+        "Calor extremo en coche o playa",
+        "El aire interno se expande y despega la fibra",
+        "Epoxi / EPS (las más sensibles) y Softboards",
+        "Nunca dejar al sol ni en coche cerrado; usar funda térmica"
+      ],
+      [
+        "Agua atrapada bajo un golpe",
+        "El agua se evapora con el calor y empuja el laminado",
+        "Epoxi / EPS y Poliéster PU",
+        "Secar por completo antes de sellar con resina"
+      ],
+      [
+        "Fatiga por pisadas repetidas",
+        "Hundimientos profundos rompen el vínculo resina-foam",
+        "Shortboards ultraligeros de competición",
+        "Usar grip trasero y evitar apoyarse con rodillas en seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Solarez Epoxy Ding Repair Kit (Resina UV)",
+      "badge": "Sellado Preventivo Rápido",
+      "bestFor": "Cerrar de inmediato pequeñas grietas o golpes secos antes de que entre agua y provoquen delaminación",
+      "priceRange": "15–22 € / 16–24 $",
+      "keySpecs": [
+        "Resina epoxi con fibra de vidrio integrada",
+        "Curado solar UV en 3 minutos",
+        "Segura para núcleos EPS (Epoxi) y PU (Poliéster)",
+        "Incluye lija de doble grano"
+      ],
+      "pros": [
+        "Frena la entrada de agua que origina la mayoría de las burbujas",
+        "No derrite núcleos EPS como haría una resina de poliéster",
+        "Muy fácil de llevar en el coche para reparaciones rápidas"
+      ],
+      "cons": [
+        "No sirve para reparar una delaminación extensa ya formada (requiere inyección o taller)",
+        "Solo debe aplicarse sobre espuma 100 % seca"
+      ],
+      "analysis": "La mejor forma de evitar una delaminación costosa en el taller es sellar cualquier fisura en el mismo día en que ocurre (una vez seca la tabla). El kit <a href=\"/solarez-epoxy-vs-polyester/\">Solarez Epoxy</a> te permite cerrar toques pequeños en minutos en cualquier núcleo sin riesgo de quemar la espuma.",
+      "queryES": "Solarez Epoxy kit reparacion surf",
+      "queryUS": "Solarez Epoxy ding repair"
+    },
+    {
+      "name": "Dakine Daylight Surfboard Bag (Funda Térmica)",
+      "badge": "Escudo Térmico Diario",
+      "bestFor": "Proteger la tabla del calor solar directo en trayectos, parkings y baca del coche",
+      "priceRange": "75–115 € / 80–125 $",
+      "keySpecs": [
+        "Exterior reflectante resistente al calor y agua",
+        "Acolchado de espuma de 6,5 mm",
+        "Cremallera YKK anticorrosión",
+        "Cortes Thruster, Hybrid y Longboard"
+      ],
+      "pros": [
+        "Reduce drásticamente la temperatura superficial bajo el sol",
+        "Evita golpes leves que abren vías de entrada de agua",
+        "Muy práctica para transporte diario"
+      ],
+      "cons": [
+        "No sustituye la sombra si dejas la tabla horas dentro de un coche cerrado",
+        "Precio superior a una funda calcetín básica"
+      ],
+      "analysis": "Guardar la tabla en una funda con capa térmica reflectante cuando sales del agua y caminas o esperas en la playa reduce la radiación directa sobre la parafina y el laminado, evitando el sobrecalentamiento que dispara la presión interna del núcleo EPS.",
+      "queryES": "Dakine Daylight Surfboard Bag",
+      "queryUS": "Dakine Daylight Surfboard Bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-reconocer-una-delaminacion-a-tiempo",
+      "heading": "Cómo reconocer una delaminación antes de que se extienda por toda la tabla",
+      "level": 2,
+      "paragraphs": [
+        "Una delaminación empieza casi siempre de forma discreta. Al principio puedes notar que una zona del deck —habitualmente donde apoyas el pecho al remar o el pie delantero— se siente ligeramente esponjosa al presionar con el pulgar, o que forma un pequeño bulto cuando hace calor.",
+        "La prueba infalible es dar golpecitos suaves con los nudillos por toda la superficie de la tabla. En las zonas sanas escucharás un sonido seco, firme y agudo; en cuanto pases por una zona delaminada, el sonido cambia de golpe a un tono hueco y sordo, porque la fibra ya no está pegada al foam."
+      ],
+      "bullets": [
+        "Sonido hueco al golpear suavemente con los nudillos.",
+        "Sensación esponjosa o de 'colchón de aire' al presionar con la mano.",
+        "Burbujas visibles que crecen al sol y se encogen a la sombra."
+      ]
+    },
+    {
+      "id": "el-coche-al-sol-enemigo-numero-uno",
+      "heading": "Por qué dejar la tabla dentro del coche al sol es la causa número uno",
+      "level": 2,
+      "paragraphs": [
+        "En un día soleado de primavera o verano, el interior de un coche cerrado supera fácilmente los 55–65 °C en menos de treinta minutos. A esa temperatura ocurren dos fenómenos destructivos a la vez: la resina epoxi empieza a reblandecerse (alcanzando su temperatura de transición vítrea) y el aire atrapado dentro de las microceldas de la espuma EPS se expande con fuerza.",
+        "Ese gas expandido empuja desde dentro contra el laminado ablandado hasta despegar la fibra de vidrio de la espuma, creando burbujas gigantes en el deck o en el bottom. Incluso las tablas softboard (corchopán) sufren este efecto y terminan con el slick inferior despegado."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Calor",
+        "text": "Si tienes que dejar la tabla en el coche después de surfear, busca siempre sombra, deja dos dedos de ventanilla bajados para que circule el aire y coloca la tabla dentro de una funda térmica con el deck hacia abajo."
+      }
+    },
+    {
+      "id": "agua-atrapada-y-reparaciones-mal-hechas",
+      "heading": "Agua salada atrapada y errores de reparación que causan burbujas",
+      "level": 2,
+      "paragraphs": [
+        "La segunda gran causa de delaminación es seguir surfeando con un toque abierto o taparlo antes de que seque. Cuando entra agua en un núcleo EPS y sellas el agujero con resina, esa humedad queda encerrada. En cuanto la tabla se calienta un poco, el agua se transforma en vapor y despega la fibra alrededor de la reparación.",
+        "También ocurre cuando se usa resina de poliéster por error sobre una tabla de epoxi (EPS): el estireno de la resina de poliéster disuelve literalmente la espuma interna creando un cráter hueco bajo la fibra intacta. Repasa siempre nuestras guías de <a href=\"/kits-reparacion-tablas-surf-solarez/\">kits de reparación de tablas de surf</a> y <a href=\"/solarez-epoxy-vs-polyester/\">Solarez Epoxy vs Polyester</a> antes de reparar."
+      ]
+    },
+    {
+      "id": "presion-en-el-deck-y-parafina-oscura",
+      "heading": "Por qué las tablas pintadas de negro u oscuro se delaminan antes",
+      "level": 2,
+      "paragraphs": [
+        "Las tablas con pintura oscura, acabados de carbono visible o diseños negros absorben muchísima más radiación solar que una tabla blanca tradicional. Dejar una tabla negra apoyada en la arena solo diez minutos mientras te cambias puede elevar la temperatura del laminado por encima de los 50 °C.",
+        "Si tu tabla es oscura o de construcción epoxi ligera, acostúmbrate a dejarla siempre a la sombra o tapada con una toalla o funda, y mantén una buena capa de cera (puedes ver opciones en <a href=\"/mejores-ceras-parafinas-surf/\">mejores ceras y parafinas de surf</a> o <a href=\"/mr-zogs-sex-wax-quick-humps/\">Mr. Zog's Sex Wax</a>) para repartir mejor las presiones de apoyo."
+      ]
+    },
+    {
+      "id": "se-puede-reparar-una-delaminacion",
+      "heading": "¿Se puede reparar una tabla delaminada o hay que tirarla?",
+      "level": 2,
+      "paragraphs": [
+        "Si la burbuja es pequeña (del tamaño de una mano) y la espuma interior no está podrida, un shaper profesional puede repararla haciendo pequeños taladros perimetrales, inyectando resina epoxi fluida con microbalones y aplicando vacío o peso uniforme hasta que cure.",
+        "Si la delaminación cubre más de un tercio del deck, la reparación en taller suele ser cara y añade bastante peso a la tabla, por lo que conviene valorar si merece la pena repararla o dejarla como tabla secundaria."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuatro hábitos sencillos para que tu tabla no se delamine nunca",
+    "paragraphs": [
+      "1) Nunca dejes la tabla al sol directo fuera del agua ni dentro de un coche cerrado al sol. 2) Usa siempre una funda reflectante. 3) Revisa los cantos y la cola tras cada baño y seca por completo cualquier fisura antes de sellarla. 4) Utiliza exclusivamente resina epoxi si no estás 100 % seguro de que tu tabla sea de poliéster."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las tablas de Epoxi (EPS) se delaminan más fácil que las de Poliéster (PU)?",
+      "answer": "Sí, frente al calor extremo y al agua atrapada las tablas EPS son más sensibles porque su espuma contiene más aire en microceldas abiertas que se expande rápido con la temperatura. En cambio, ante golpes secos cotidianos el epoxi es más resistente que el poliéster."
+    },
+    {
+      "question": "¿Los bollos normales de los pies (pressure dings) son delaminación?",
+      "answer": "No. Los pequeños hundimientos donde apoyas los talones o las rodillas son compresión normal de la espuma mientras la fibra siga pegada al foam. Solo hay delaminación cuando la fibra se despega y suena hueca al golpear."
+    },
+    {
+      "question": "¿Puedo seguir surfeando si mi tabla tiene una pequeña delaminación?",
+      "answer": "Si la fibra no está agrietada y no entra agua, puedes surfear un par de baños más, pero la zona irá creciendo con el peso de tu cuerpo. Lo ideal es repararla cuanto antes para que no afecte al stringer ni parta el laminado."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-epoxy-vs-polyester"
+  ]
+}

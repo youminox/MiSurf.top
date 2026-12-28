@@ -1,0 +1,200 @@
+{
+  "id": 186,
+  "slug": "como-mantener-cremallera-funda-surf-sin-salitre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-transporte-seguridad",
+  "title": "Cremallera Atascada por Salitre en tu Funda: Cómo Destrabarla",
+  "metaDescription": "Limpieza con vinagre templado y cepillo suave sin romper los dientes plásticos ni forzar el carro metálico.",
+  "primaryKeyword": "cremallera funda surf atascada salitre",
+  "secondaryKeywords": [
+    "cremallera funda surf atascada salitre amazon",
+    "cremallera funda surf atascada salitre espana",
+    "cremallera funda surf atascada salitre latinoamerica",
+    "guia practica cremallera funda surf atascada salitre"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"cremallera funda surf atascada salitre\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Gear Aid Zipper Cleaner + Lubricant (Zip Care)",
+    "Dakine Daylight Surfboard Bag"
+  ],
+  "surfSpecBadge": {
+    "category": "Mantenimiento de Fundas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Uso diario y viajes en costa salina",
+    "systemOrMaterial": "Cremalleras YKK plásticas / Delrin + Lubricante seco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1435,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando la cremallera de tu funda de surf se atasca por el salitre cristalizado, nunca tires con fuerza del carro porque partirás el tirador o abrirás los dientes plásticos. Empapa la zona bloqueada con agua tibia y vinagre blanco al 50% durante 10 minutos, frota suavemente con un cepillo de dientes viejo para disolver los cristales de sal y lubrica después con cera de vela o lubricante específico para cremalleras marinas.",
+  "comparisonTable": {
+    "caption": "Qué funciona y qué debes evitar al limpiar una cremallera de funda de surf",
+    "headers": [
+      "Producto / Método",
+      "Efectividad contra Salitre",
+      "Seguridad para Dientes/Tela",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Agua tibia + Vinagre blanco (1:1)",
+        "Muy alta (disuelve calcio y sal)",
+        "Totalmente seguro en plástico y nylon",
+        "Método casero nº 1 para destrabar"
+      ],
+      [
+        "Lubricante marino específico (Zip Care)",
+        "Alta + protección duradera",
+        "No mancha la funda ni atrae arena",
+        "Ideal para mantenimiento preventivo mensual"
+      ],
+      [
+        "Cera de vela o parafina dura en los dientes",
+        "Media (no limpia, solo lubrica)",
+        "Segura, pero puede atrapar algo de arena",
+        "Útil tras haber limpiado bien la sal"
+      ],
+      [
+        "Aceites tipo WD-40 o grasa mecánica",
+        "Engañosa (afloja al inicio)",
+        "Atrae arena y deteriora plásticos/costuras",
+        "Evitar siempre en fundas de surf"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gear Aid Zipper Cleaner + Lubricant (Zip Care)",
+      "badge": "Limpieza y Protección",
+      "bestFor": "Cremalleras de fundas de viaje, mochilas estancas y neoprenos expuestos al mar",
+      "priceRange": "10–15 € / $",
+      "keySpecs": [
+        "Fórmula sin silicona que limpia sal, arena y óxido superficial",
+        "Cabezal con cepillo aplicador integrado para llegar entre dientes",
+        "Deja una película protectora seca que no pega la arena de la playa",
+        "Bote compacto de 60 ml apto para llevar en la maleta de surf"
+      ],
+      "pros": [
+        "Limpia y lubrica en un solo paso sin manchar la lona de la funda",
+        "Previene el sulfatado verde en carros metálicos",
+        "Cunde para varias temporadas con un uso mensual"
+      ],
+      "cons": [
+        "Si el carro ya está completamente soldado por óxido severo, primero requiere baño de vinagre",
+        "Bote pequeño si tienes cuatro o cinco fundas grandes"
+      ],
+      "analysis": "El Zip Care de Gear Aid resuelve el problema principal de los lubricantes caseros: mientras la vaselina o los aceites convencionales convierten la cremallera en un imán para la arena de la playa, esta fórmula deja un acabado limpio y seco que repele la humedad salina. Su cabezal con cepillo facilita rascar la costra blanca acumulada justo en la boca del carro, devolviendo la suavidad a cremalleras de fundas diarias y de viaje en apenas dos minutos.",
+      "queryES": "Gear Aid Zip Care limpiador cremallera",
+      "queryUS": "Gear Aid Zipper Cleaner Lubricant Zip Care"
+    },
+    {
+      "name": "Dakine Daylight Surfboard Bag (Cremalleras YKK anticorrosión)",
+      "badge": "Funda de Referencia",
+      "bestFor": "Quienes necesitan renovar una funda cuya cremallera ya rompió por corrosión",
+      "priceRange": "75–110 € / $",
+      "keySpecs": [
+        "Cremallera YKK de diente plástico grueso resistente a la corrosión marina",
+        "Acolchado de espuma de 6,5 mm con lona térmica reflectante",
+        "Bolsillo exterior con cremallera para quillas y parafina",
+        "Disponible para thruster, hybrid, fish y longboard"
+      ],
+      "pros": [
+        "Los dientes gruesos de resina Delrin apenas sufren atascos frente a cremalleras metálicas",
+        "Doble carro robusto fácil de manejar incluso con las manos frías",
+        "Protege la tabla del calor del coche y de pequeños golpes diarios"
+      ],
+      "cons": [
+        "Incluso las mejores cremalleras YKK requieren aclarado ocasional si se entierran en arena",
+        "No sustituye a una funda de 10 mm para vuelos internacionales"
+      ],
+      "analysis": "Si tu funda actual tiene el carro partido o los dientes arrancados, merece la pena pasar a un modelo con cremalleras marinas de diente grueso como la <a href=\"/dakine-daylight-surfboard-bag/\">Dakine Daylight Surfboard Bag</a>. Las fundas económicas suelen montar cremalleras finas o carros de aleación barata que se sulfatan tras un solo invierno en el maletero. Invertir en una de las <a href=\"/mejores-fundas-tablas-surf/\">mejores fundas para tablas de surf</a> te ahorra peleas en el aparcamiento antes de cada baño.",
+      "queryES": "Dakine Daylight funda tabla surf",
+      "queryUS": "Dakine Daylight surfboard bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-bloquean-las-cremalleras",
+      "heading": "Por qué se atasca la cremallera incluso siendo de plástico",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la mayoría de las fundas de surf modernas utilizan dientes de plástico grueso (resina Delrin o nylon) precisamente para que no se oxiden, el carro deslizante suele ser de aleación metálica o llevar un muelle interno. Cuando guardas la tabla mojada tras el baño, el agua salada se evapora dentro de la funda y deja microcristales de sal y arena fina dentro del carro.",
+        "Con el paso de las semanas, esa sal actúa como cemento y reacciona con el metal del carro generando una costra blanca o verdosa (sulfatación). Si en ese momento tiras con fuerza del tirador para abrir la funda en la playa, lo habitual es partir la lengüeta metálica o desencajar el carro de los dientes, dejando la funda inutilizable."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-vinagre",
+      "heading": "Protocolo paso a paso para destrabarla sin romper nada",
+      "level": 2,
+      "paragraphs": [
+        "La clave para salvar una cremallera bloqueada es la paciencia química, no la fuerza bruta. El ácido acético suave del vinagre blanco doméstico disuelve las incrustaciones calcáreas y los cristales de sal en cuestión de minutos sin atacar la lona térmica ni el plástico de los dientes.",
+        "Sigue este orden exacto antes de intentar mover el carro ni un milímetro:"
+      ],
+      "bullets": [
+        "Saca la tabla por el otro extremo si la funda tiene doble carro o abre con cuidado el tramo libre para trabajar cómodo sin dañar los cantos.",
+        "Mezcla agua tibia (no hirviendo) con vinagre blanco a partes iguales en un vaso o pulverizador.",
+        "Empapa bien el carro atascado y unos 10 cm de dientes por delante y por detrás usando un trapo húmedo o sumergiendo la esquina de la funda en un cubo durante 10 minutos.",
+        "Cepilla suavemente las ranuras del carro y la base de los dientes con un cepillo de dientes viejo para desalojar la arena y la sal ablandada.",
+        "Mueve el carro con vaivenes cortos y suaves (un milímetro adelante, otro atrás) hasta que libere por completo el tramo."
+      ],
+      "callout": {
+        "label": "Qué Hacer si el Tirador se Rompe",
+        "text": "Si ya has partido la lengüeta metálica pero el cuerpo del carro sigue entero sobre los dientes, pasa un trozo de cordino de invento o una brida resistente por el puente del carro. Tendrás un tirador nuevo que nunca se oxida."
+      }
+    },
+    {
+      "id": "lubricacion-correcta-y-errores",
+      "heading": "Cómo lubricar después: por qué debes evitar el WD-40 y aceites",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que la cremallera desliza con suavidad y está completamente seca, conviene protegerla para que no vuelva a bloquearse al mes siguiente. El error más común es rociar aceite multiusos tipo WD-40 o grasa líquida. Aunque al instante parece milagroso, el aceite queda pegajoso, mancha el interior de la funda y actúa como un imán para la arena fina del aparcamiento, creando una pasta abrasiva que lija los dientes.",
+        "En su lugar, utiliza un lubricante seco específico como Zip Care, un spray de silicona seca o simplemente frota una vela de cera blanca dura (no parafina blanda de agua fría) a lo largo de los dientes limpios y pasa el carro dos o tres veces para repartirla."
+      ]
+    },
+    {
+      "id": "habitos-preventivos-en-el-aparcamiento",
+      "heading": "Tres hábitos rápidos para que no vuelva a ocurrir",
+      "level": 2,
+      "paragraphs": [
+        "Prevenir un atasco lleva menos de un minuto a la semana. El primer hábito es sacudir la tabla y el invento antes de meterlos en la funda para que no entre un puñado de arena mojada justo sobre el carril de la cremallera. El segundo es dejar la cremallera parcialmente abierta en casa si la tabla sigue húmeda, permitiendo que salga el vapor salino.",
+        "Por último, cada tres o cuatro semanas aprovecha una manguera de agua dulce para enjuagar todo el recorrido de la cremallera de tu funda y de tus <a href=\"/mejores-bacas-blandas-coche-surf/\">bacas y correas de techo</a>. Ese simple aclarado elimina el 95% de la sal acumulada antes de que cristalice."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena reparar y cuándo cambiar la funda",
+    "paragraphs": [
+      "Si el carro sigue intacto y los dientes plásticos no están mordidos ni separados, el baño de vinagre y una buena limpieza rescatan el 90% de las cremalleras atascadas. En cambio, si el carro se ha partido en dos o faltan varios dientes en la zona de la cola, el arreglo en zapatero suele costar casi lo mismo que una funda nueva básica.",
+      "Para el próximo cambio, busca siempre fundas con cremalleras de diente plástico grueso de doble carro y refuerzo textil interior que proteja los cantos de la tabla al cerrar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar parafina de surf para lubricar la cremallera de la funda?",
+      "answer": "Solo si es cera base muy dura y en muy poca cantidad. La parafina normal de agua fría o templada es demasiado pegajosa: con el calor del coche se derrite, mancha la lona y pega la arena a los dientes."
+    },
+    {
+      "question": "¿Funciona la Coca-Cola o el bicarbonato para destrabar cremalleras?",
+      "answer": "El bicarbonato mezclado con agua ayuda a frotar suavemente, pero el vinagre blanco templado es mucho más eficaz y limpio para disolver la sal cristalizada sin dejar residuos azucarados."
+    },
+    {
+      "question": "¿Se puede cambiar solo el carro de la cremallera sin descoser toda la funda?",
+      "answer": "Sí, si los dientes están intactos, en mercerías o tiendas de reparación de toldos y neoprenos venden carros de repuesto (normalmente medida #8 o #10 para fundas de surf) que se colocan quitando el tope final de la cremallera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bacas-blandas-coche-surf",
+    "mejores-fundas-tablas-surf",
+    "dakine-daylight-surfboard-bag",
+    "como-atar-tablas-surf-techo-coche-sin-ruido"
+  ]
+}

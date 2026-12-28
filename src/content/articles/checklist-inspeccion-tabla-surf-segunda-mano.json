@@ -1,0 +1,200 @@
+{
+  "id": 256,
+  "slug": "checklist-inspeccion-tabla-surf-segunda-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "Checklist para Revisar una Tabla de Surf de Segunda Mano",
+  "metaDescription": "Los 8 puntos que debes inspeccionar (stringer, cajas de quillas, presiones en deck y reparaciones ocultas bajo la cera) antes de pagar.",
+  "primaryKeyword": "comprar tabla surf segunda mano revisar",
+  "secondaryKeywords": [
+    "comprar tabla surf segunda mano revisar amazon",
+    "comprar tabla surf segunda mano revisar espana",
+    "comprar tabla surf segunda mano revisar latinoamerica",
+    "guia practica comprar tabla surf segunda mano revisar"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"comprar tabla surf segunda mano revisar\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Solarez Polyester Ding Repair Kit",
+    "Solarez Epoxy Ding Repair Kit"
+  ],
+  "surfSpecBadge": {
+    "category": "Compra Inteligente y Reparación",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Tablas PU, Epoxi y Softboards",
+    "systemOrMaterial": "Inspección estructural y resina UV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1360,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de comprar una tabla de surf de segunda mano debes revisar ocho puntos críticos: filtraciones de agua (color amarillento u oscuro alrededor de golpes), estado del stringer y posibles grietas transversales, solidez de las cajas de quillas, delaminaciones en el deck, cantos y cola golpeados, tapón del invento, torsión del rocker y el estado real bajo la cera vieja.",
+  "comparisonTable": {
+    "caption": "Semáforo de inspección en tablas de segunda mano: qué aceptar y qué descartar",
+    "headers": [
+      "Punto inspeccionado",
+      "Señal verde (aceptable)",
+      "Señal amarilla (negociar precio)",
+      "Señal roja (no comprar)"
+    ],
+    "rows": [
+      [
+        "Deck (cubierta)",
+        "Abolladuras leves de talones sin grietas",
+        "Hundimientos profundos pero fibra intacta",
+        "Zona blanda que cruje o se hunde al pulsar (delaminación)"
+      ],
+      [
+        "Cajas de quillas",
+        "Al ras del bottom, sin fisuras alrededor",
+        "Microfisura superficial sellada en taller",
+        "Caja hundida, girada o con espuma oscura alrededor"
+      ],
+      [
+        "Stringer (alma central)",
+        "Recto, limpio y sin cortes",
+        "Reparación profesional en punta o cola",
+        "Línea blanca transversal en el centro (tabla partida y reparada)"
+      ],
+      [
+        "Peso y color del foam",
+        "Ligera y tono uniforme",
+        "Ligeramente amarillenta por el sol",
+        "Muy pesada o manchas oscuras/marrones bajo la fibra (agua dentro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Solarez Polyester Ding Repair Kit",
+      "badge": "Imprescindible en Tablas PU",
+      "bestFor": "Sellar pequeños toques en tablas tradicionales de poliuretano en 5 minutos",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Resina de poliéster mezclada con fibra de vidrio picada",
+        "Curado rápido con luz solar ultravioleta",
+        "Incluye lija de doble grano",
+        "Tubo de 2 oz (59 ml) suficiente para varias reparaciones"
+      ],
+      "pros": [
+        "Permite sellar una fisura pequeña el mismo día que compras la tabla",
+        "Acabado muy duro y fácil de lijar"
+      ],
+      "cons": [
+        "Nunca debe usarse sobre núcleos de EPS/epoxi porque derrite el foam",
+        "En reparaciones grandes no sustituye a la tela de fibra tradicional"
+      ],
+      "analysis": "Cuando compras una tabla de segunda mano en buen estado general, es habitual encontrar un par de microfisuras en los cantos o en la cola que el dueño anterior dejó pasar. Tener un tubo de Solarez Polyester en la mochila te permite sanear esos puntos en cinco minutos al sol antes de que entre una sola gota de agua salada al núcleo de poliuretano. Su mezcla con fibra picada aporta resistencia mecánica para toques pequeños, siempre que lijes y limpies bien la zona sin restos de parafina.",
+      "queryES": "solarez polyester kit reparacion surf",
+      "queryUS": "solarez polyester ding repair kit"
+    },
+    {
+      "name": "Solarez Epoxy Ding Repair Kit",
+      "badge": "Seguro para Epoxi y EPS",
+      "bestFor": "Reparaciones rápidas en tablas modernas de construcción EPS/Epoxi",
+      "priceRange": "16–24 €/$",
+      "keySpecs": [
+        "Fórmula epoxi libre de estireno segura para foam EPS",
+        "Curado mediante rayos UV del sol en unos 3 minutos",
+        "Tubo con boquilla aplicadora precisa",
+        "Incluye almohadilla de lijado"
+      ],
+      "pros": [
+        "No quema ni disuelve el núcleo de poliestireno expandido",
+        "Alta resistencia a la humedad y buena adherencia"
+      ],
+      "cons": [
+        "Si hay humedad atrapada dentro de la tabla, hay que secarla primero varios días",
+        "Precio ligeramente superior al poliéster"
+      ],
+      "analysis": "Cada vez circulan más tablas de segunda mano en construcción epoxi sobre núcleo EPS (desde Firewire o Torq hasta modelos híbridos de talleres locales). Si aplicas resina de poliéster convencional sobre una grieta profunda en una de estas tablas, el estireno comerá el corcho blanco interior creando un hueco. El kit Solarez Epoxy elimina ese riesgo y resulta ideal para dejar estanca una tabla recién comprada antes de estrenarla en el mar.",
+      "queryES": "solarez epoxy kit reparacion surf",
+      "queryUS": "solarez epoxy ding repair kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-revisar-sin-cera",
+      "heading": "El primer filtro: pide ver la tabla limpia y con buena luz",
+      "level": 2,
+      "paragraphs": [
+        "Una capa gruesa y sucia de parafina vieja es el mejor escondite del mercado de segunda mano para ocultar grietas transversales, delaminaciones y arreglos chapuceros hechos con masilla barata. Antes de quedar con el vendedor, pide que retire la cera con rasqueta o lleva tú una rasqueta y un trapo si vas a comprar una tabla de cierto valor.",
+        "Inspecciona siempre la tabla a plena luz del día o en un lugar muy bien iluminado, nunca de noche en un garaje oscuro. Si la tabla tiene cera encima y no se puede quitar en el momento, presiona con los pulgares de forma firme a lo largo de todo el deck para detectar zonas huecas."
+      ]
+    },
+    {
+      "id": "los-ocho-puntos-de-inspeccion",
+      "heading": "Los 8 puntos que debes comprobar uno por uno",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden sistemático de proa a popa para no dejarte ningún fallo estructural caro de reparar:"
+      ],
+      "bullets": [
+        "1. Stringer (alma de madera): mira a contraluz si hay una línea blanca o un escalón cruzando el centro de la tabla. Es señal de que se partió por la mitad y se volvió a unir.",
+        "2. Cajas de quillas (FCS, FCS II o Futures): comprueba que estén perfectamente enrasadas con el bottom y sin fisuras en las esquinas. Una caja hundida exige una reparación compleja de taller.",
+        "3. Presiones y delaminación en el deck: las abolladuras de talones son normales en tablas usadas, pero si al apretar con el pulgar la fibra cede como cartón blando o cruje, la fibra se ha despegado del foam.",
+        "4. Cola y punta (nose y tail): son las zonas que más golpes reciben contra el suelo. Si ves manchas marrones u oscuras bajo la fibra, ha entrado agua.",
+        "5. Cantos (rails): desliza la mano entera por ambos cantos de punta a cola; cualquier arista que raspe o enganche la uña es una microfisura abierta.",
+        "6. Tapón del invento (leash plug): asegúrate de que no gira sobre sí mismo ni tiene grietas alrededor de la resina.",
+        "7. Peso real: levanta la tabla con una mano. Una shortboard de 6'0\" que pesa como un tablón viejo probablemente está encharcada por dentro.",
+        "8. Torsión y simetría: apóyala en el suelo boca abajo y mírala desde la cola hacia la punta para comprobar que no está revirada por calor."
+      ]
+    },
+    {
+      "id": "diferenciar-reparacion-buena-de-chapuza",
+      "heading": "Cómo distinguir un arreglo profesional de una reparación casera",
+      "level": 2,
+      "paragraphs": [
+        "Una tabla reparada por un shaper o taller de confianza puede surfear exactamente igual que una nueva. Lo notarás porque la zona arreglada queda suave al tacto, sin escalones abruptos, y con la fibra de vidrio bien laminada siguiendo el contorno original del canto.",
+        "Por el contrario, desconfía de parches rugosos, bultos amarillos opacos hechos con masilla de coche o pegotes de silicona transparente. Si el toque es pequeño y quieres saber qué material usar para dejarlo impecable, consulta nuestra comparativa <a href=\"/solarez-epoxy-vs-polyester/\">Solarez Epoxy vs Polyester</a> y la guía de <a href=\"/kits-reparacion-tablas-surf-solarez/\">kits de reparación Solarez</a>."
+      ],
+      "callout": {
+        "label": "Truco de la Uña",
+        "text": "Pasa la uña suavemente sobre cualquier línea blanca que veas en el glass. Si la uña se frena o engancha, la grieta está abierta al exterior y deja pasar agua; si desliza lisa, es un estrés interno superficial."
+      }
+    },
+    {
+      "id": "negociar-precio-y-limpieza-inicial",
+      "heading": "Cuándo negociar el precio y qué hacer nada más comprarla",
+      "level": 2,
+      "paragraphs": [
+        "Un par de toques superficiales en el canto o un golpe leve en la cola no tienen por qué descartar una buena tabla, pero sí justifican descontar entre 30 y 60 euros del precio pedido si vas a llevarla a un taller. Nunca compres una tabla partida y pegada o con dos cajas de quillas arrancadas salvo que sea prácticamente regalada para decorar.",
+        "En cuanto la lleves a casa, retira toda la cera antigua, limpia los restos con un poco de aceite vegetal o producto específico, sella cualquier fisura pendiente antes del primer baño y aplica cera fresca siguiendo nuestra guía de <a href=\"/mejores-ceras-parafinas-surf/\">mejores ceras y parafinas de surf</a> o el análisis de <a href=\"/mr-zogs-sex-wax-quick-humps/\">Mr. Zog's Sex Wax Quick Humps</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de hacer el pago",
+    "paragraphs": [
+      "Comprueba siempre las medidas escritas en el stringer (pies, pulgadas y litros si aparecen) para confirmar que coinciden con el anuncio y que la tabla se ajusta a tu peso y nivel actual.",
+      "Si el vendedor te entrega quillas y funda junto con la tabla, revisa también las roscas de los tornillos de las cajas para asegurarte de que no están pasadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es grave que una tabla de segunda mano tenga el foam algo amarillo?",
+      "answer": "No necesariamente. Las resinas de poliéster amarillean de forma natural con la exposición solar aunque la tabla esté completamente estanca. Lo preocupante son las manchas oscuras o marrones localizadas alrededor de un golpe, que indican entrada de agua."
+    },
+    {
+      "question": "¿Cuánto cuesta reparar una caja de quillas dañada en un taller?",
+      "answer": "Dependiendo de la zona y del tipo de caja (FCS II o Futures), sustituir e instalar una caja nueva con su laminado ronda entre 45 y 80 euros."
+    },
+    {
+      "question": "¿Se puede arreglar una tabla delaminada?",
+      "answer": "Sí, pero requiere abrir la fibra despegada, inyectar resina o sustituir parte del laminado y prensar al vacío. Por el coste de mano de obra, casi nunca compensa en una tabla de segunda mano de precio medio."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-epoxy-vs-polyester"
+  ]
+}

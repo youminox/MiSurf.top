@@ -1,0 +1,252 @@
+{
+  "id": 205,
+  "slug": "fundas-calcetin-surfboard-socks",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "fundas-transporte-seguridad",
+  "title": "Mejores Fundas Calcetín Elásticas para Tablas de Surf",
+  "metaDescription": "Selección de surfboard socks ligeras con punta reforzada para evitar manchas de parafina en la tapicería y proteger del sol entre baños.",
+  "primaryKeyword": "funda calcetin tabla de surf",
+  "secondaryKeywords": [
+    "funda calcetin tabla de surf amazon",
+    "funda calcetin tabla de surf espana",
+    "funda calcetin tabla de surf latinoamerica",
+    "comparativa funda calcetin tabla de surf"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"funda calcetin tabla de surf\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ho Stevie! Surfboard Sock",
+    "FCS Stretch Cover",
+    "Curve Surfboard Sock",
+    "Northcore Stretch Sock"
+  ],
+  "surfSpecBadge": {
+    "category": "Protección Ligera y Transporte Diario",
+    "skillLevel": "Todos los Niveles",
+    "waveOrTempRange": "Trayectos Cortos, Coche y Almacenaje",
+    "systemOrMaterial": "Punto Elástico Terry/Acrílico + Punta Acolchada 600D"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 2012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una funda calcetín o surfboard sock es una cubierta ligera de tejido elástico pensada para trayectos diarios en coche y almacenaje en casa. Su función principal es evitar que la parafina manche la tapicería, bloquear los rayos UV que amarillean el poliéster o el epoxi y prevenir pequeños arañazos. No sustituye a una funda acolchada de viaje, pero resulta mucho más rápida de poner y ocupa muy poco espacio.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las mejores fundas calcetín para tabla de surf en Amazon",
+    "headers": [
+      "Modelo",
+      "Tejido y grosor",
+      "Refuerzo en punta",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Ho Stevie! Surfboard Sock",
+        "Punto elástico acrílico grueso",
+        "Punta acolchada + bolsillo interior para cera",
+        "Uso diario en coche y furgoneta; excelente relación calidad-precio"
+      ],
+      [
+        "FCS Stretch Cover",
+        "Algodón terry de alta densidad",
+        "Refuerzo frontal en poliéster 600D",
+        "Shortboards y funboards de uso frecuente que entran dentro del coche"
+      ],
+      [
+        "Curve Surfboard Sock",
+        "Tejido elástico de rizo pesado",
+        "Cono frontal acolchado con espuma",
+        "Longboards y mid-lengths que necesitan algo más de resistencia en el nose"
+      ],
+      [
+        "Northcore Stretch Sock",
+        "Acrílico elástico ligero y transpirable",
+        "Punta reforzada en lona resistente",
+        "Surfistas que buscan una funda muy compacta y fácil de lavar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ho Stevie! Surfboard Sock",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Surfistas diarios que meten la tabla dentro del coche y quieren evitar manchas de cera",
+      "priceRange": "30–45 € / $",
+      "keySpecs": [
+        "Tejido acrílico elástico de punto grueso con cordón de ajuste en la cola",
+        "Punta reforzada acolchada para proteger el nose de golpes contra el salpicadero",
+        "Bolsillo interior integrado con velcro para guardar pastilla de parafina y peine",
+        "Disponible desde 5'6 hasta 9'6 en versiones pointy nose y round nose"
+      ],
+      "pros": [
+        "El tejido acrílico no absorbe tanta humedad como el algodón puro",
+        "Incluye bolsillo para cera muy práctico en desplazamientos rápidos",
+        "Cobertura generosa que admite tablas con quillas puestas"
+      ],
+      "cons": [
+        "Si la tabla tiene cantos muy anchos tipo fish conviene subir una talla",
+        "El cordón inferior no lleva bloqueo metálico sino tope plástico estándar"
+      ],
+      "analysis": "La Ho Stevie! Surfboard Sock se ha ganado un hueco fijo en los maleteros de medio mundo por resolver dos problemas cotidianos sin complicaciones: mantener la parafina lejos de los asientos y proteger la punta de esos toques tontos contra la puerta del garaje o el portón trasero. Su tejido acrílico elástico cede lo suficiente para calzar la tabla en diez segundos incluso con las quillas montadas, y al ser sintético seca bastante más rápido que un calcetín de rizo de algodón si lo guardas con la tabla húmeda tras el baño. El refuerzo acolchado del nose aporta un extra de tranquilidad frente a roces leves, mientras que el bolsillo interior oculto evita que la pastilla de cera acabe rodando por el coche. Eso sí, si buscas protección real frente a impactos fuertes o transporte en baca exterior, sigue siendo necesario pasar a una funda térmica acolchada.",
+      "queryES": "Ho Stevie Surfboard Sock funda calcetin surf",
+      "queryUS": "Ho Stevie Surfboard Sock"
+    },
+    {
+      "name": "FCS Stretch Cover",
+      "badge": "Mejor Acabado de Marca",
+      "bestFor": "Quienes buscan ajuste limpio en shortboards, hybrids y evolutivas de uso diario",
+      "priceRange": "45–60 € / $",
+      "keySpecs": [
+        "Algodón terry de rizo grueso con buena elasticidad transversal",
+        "Protección frontal en poliéster 600D resistente a la abrasión",
+        "Cierre inferior mediante cordón con tensor robusto",
+        "Tallas específicas para shortboard, funboard y longboard"
+      ],
+      "pros": [
+        "Ajuste muy ceñido que no deja tela sobrante colgando",
+        "Tejido suave que no raya acabados gloss ni resinas tintadas",
+        "Costuras rematadas con buena durabilidad tras varios lavados"
+      ],
+      "cons": [
+        "El algodón retiene más humedad y tarda algo más en secar",
+        "Precio superior frente a alternativas genéricas o de acrílico"
+      ],
+      "analysis": "La FCS Stretch Cover apuesta por un tacto clásico de rizo grueso combinado con una puntera en poliéster 600D que aguanta mucho mejor el roce contra el suelo de hormigón o la grava del parking. En tablas de poliéster o epoxi con acabado pulido se nota especialmente cuidadosa, ya que el interior suave evita microarañazos y retiene los restos de arena fina para que no se incrusten en la resina. A diferencia de fundas demasiado holgadas, el patrón de FCS abraza bien el outline de shortboards modernos y evolutivas, permitiendo deslizar la tabla dentro de una funda rígida doble sin que se arrugue cuando viajas con varias tablas apiladas. Su único peaje es que el rizo de algodón absorbe humedad si metes la tabla recién salida del agua sin secarla con la toalla, por lo que conviene airearla en casa al volver.",
+      "queryES": "FCS Stretch Cover funda calcetin tabla surf",
+      "queryUS": "FCS Stretch Cover surfboard sock"
+    },
+    {
+      "name": "Curve Surfboard Sock",
+      "badge": "Mejor para Tablas Grandes",
+      "bestFor": "Mid-lengths, evolutivas anchas y longboards que sufren más en la punta",
+      "priceRange": "38–55 € / $",
+      "keySpecs": [
+        "Tejido elástico de rizo pesado con alto gramaje",
+        "Cono frontal acolchado con espuma fina de protección",
+        "Disponible en formatos round nose y pointy nose",
+        "Cierre inferior con cordón y bolsillo interno para pequeños accesorios"
+      ],
+      "pros": [
+        "Puntera con acolchado real superior a la media de los calcetines",
+        "Ancho generoso válido para tablas de más de 21 pulgadas",
+        "Muy resistente a enganchones con las quillas"
+      ],
+      "cons": [
+        "Algo más voluminosa al doblarla que una funda acrílica fina",
+        "El stock en medidas intermedias fluctúa en Amazon España"
+      ],
+      "analysis": "Curve diseña sus fundas pensando en tablas que tienen más peso e inercia al manipularlas, algo clave cuando mueves un mid-length de 7'4 o un longboard de 9'0 por escaleras y pasillos estrechos. La diferencia más tangible frente a un calcetín básico está en el cono frontal: incorpora una capa fina de espuma acolchada bajo la tela exterior que amortigua pequeños golpes al apoyar la tabla verticalmente. El tejido de rizo pesado también aguanta mejor la tensión de las quillas cuando no quieres desmontar el thruster o el single fin cada tarde. Si sueles guardar la tabla en trasteros compartidos o apilar dos tablas dentro de una furgoneta, ese extra de gramaje evita que el contacto entre quillas y cantos acabe marcando la fibra.",
+      "queryES": "Curve Surfboard Sock funda tabla surf",
+      "queryUS": "Curve Surfboard Sock"
+    },
+    {
+      "name": "Northcore Stretch Sock",
+      "badge": "Más Ligera y Compacta",
+      "bestFor": "Surfistas de climas cálidos o viajes cortos que necesitan poco bulto",
+      "priceRange": "28–40 € / $",
+      "keySpecs": [
+        "Punto elástico acrílico ligero de secado rápido",
+        "Puntera reforzada en tejido tupido anti-abrasión",
+        "Cierre con cordón ajustable en el tail",
+        "Peso muy reducido para llevar en la mochila o guantera"
+      ],
+      "pros": [
+        "Se pliega en el tamaño de una camiseta y apenas pesa",
+        "No acumula olores a humedad gracias al acrílico transpirable",
+        "Precio contenido y fácil mantenimiento en lavadora"
+      ],
+      "cons": [
+        "Protección frente a golpes prácticamente nula más allá de la punta",
+        "El tejido fino puede engancharse si las quillas tienen bordes muy afilados"
+      ],
+      "analysis": "La Northcore Stretch Sock es la opción minimalista por excelencia para quienes surfean a diario en verano o llevan la tabla en el interior del coche y solo quieren aislar la parafina y el sol directo. Al estar confeccionada en punto acrílico ligero, se pone y se quita en segundos, no pesa nada cuando está mojada y cabe doblada en cualquier rincón de la mochila. En desplazamientos a pie hasta la playa también ayuda a que los rayos UV no calienten en exceso la cera antes de entrar al agua, evitando ese derretimiento molesto que deja la cubierta resbaladiza. No es la funda indicada si vas a transportar la tabla en <a href=\"/mejores-bacas-blandas-coche-surf/\">bacas blandas en el techo del coche</a> a velocidad de autopista, pero como primera capa limpia y económica cumple exactamente lo que promete.",
+      "queryES": "Northcore Stretch Sock funda calcetin surf",
+      "queryUS": "Northcore surfboard stretch sock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-usar-funda-calcetin",
+      "heading": "Cuándo conviene una funda calcetín frente a una funda acolchada",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar una funda calcetín es esperar que proteja la tabla igual que una <a href=\"/mejores-fundas-tablas-surf/\">funda acolchada convencional</a>. Un surfboard sock tiene entre 1 y 3 milímetros de tela elástica sin espuma de celda cerrada, por lo que no absorbe impactos secos contra el asfalto ni soporta la presión de cinchas en el techo del coche.",
+        "Su terreno natural es otro: el transporte dentro del habitáculo, el almacenaje en casa lejos de la luz solar directa y la protección interna cuando metes dos tablas juntas dentro de un boardbag de viaje. En ese uso cotidiano resulta infinitamente más cómoda porque pesa menos de 500 gramos y se guarda en cualquier guantera."
+      ],
+      "bullets": [
+        "Evita que la parafina blanda manche asientos, techos de furgoneta o paredes de casa.",
+        "Reduce la exposición UV que amarillea la resina de poliéster y degrada el epoxi.",
+        "Actúa como capa separadora anti-arañazos al apilar tablas en un quiver de viaje."
+      ]
+    },
+    {
+      "id": "como-elegir-talla-exacta",
+      "heading": "Cómo acertar con la talla y la forma del nose",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la talla correcta de una funda calcetín evita que el tejido quede tirante en la cola o haga bolsas enormes en la punta. Como regla general, conviene escoger una longitud igual o hasta 2 pulgadas superior a la medida de tu tabla si vas a dejar las quillas montadas, ya que la altura del thruster consume parte del largo útil.",
+        "Además de los pies y pulgadas, fíjate en el corte del nose. Las tablas shortboard y performance usan punteras afiladas (pointy nose), mientras que los retro fish, mini malibus, evolutivas y longboards requieren corte redondeado (round nose) para que la costura frontal no fuerce los cantos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si tu tabla mide 6'2 pero tiene mucho ancho en el tail (como un fish o un groveler de 21 pulgadas), elige la talla 6'4 o 6'6: la anchura extra consume elasticidad longitudinal."
+      }
+    },
+    {
+      "id": "acrilico-vs-algodon-terry",
+      "heading": "Tejido acrílico frente a algodón terry: diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon encontrarás dos grandes familias de surfboard socks según su composición. Las de punto acrílico son más ligeras, secan rápido y toleran mejor los restos de agua salada sin coger olor a humedad. Por el contrario, las de algodón terry (rizo tipo toalla) ofrecen un tacto más mullido y absorben mejor pequeños restos de cera o arena.",
+        "Si vives en zonas húmedas del norte de España o sueles guardar la tabla inmediatamente después de surfear sin secarla del todo, el acrílico te dará menos problemas de moho. Si surfeas en climas secos o buscas una sensación más gruesa y protectora en el garaje, el rizo de algodón de alto gramaje funciona mejor."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-baca-y-calor",
+      "heading": "Por qué no debes llevarla en el techo del coche ni al sol extremo",
+      "level": 2,
+      "paragraphs": [
+        "Llevar una tabla únicamente con una funda calcetín sobre <a href=\"/como-atar-tablas-surf-techo-coche-sin-ruido/\">el techo del coche</a> provoca dos problemas inmediatos: el viento hace vibrar la tela suelta a más de 80 km/h generando ruido constante y las cinchas terminan marcando los cantos por falta de acolchado. Para la baca, utiliza siempre una <a href=\"/dakine-daylight-surfboard-bag/\">funda de uso diario acolchada</a> de al menos 5 mm.",
+        "Tampoco confíes en un calcetín oscuro para dejar la tabla encerrada dentro de un coche al sol de agosto. Sin lámina reflectante térmica, el calor atraviesa el punto elástico, derrite la parafina por dentro de la tela y puede provocar deslaminaciones en tablas de epoxi."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al elegir tu funda calcetín en Amazon",
+    "paragraphs": [
+      "Antes de añadir una surfboard sock al carrito, revisa tres detalles técnicos: que la puntera tenga refuerzo de poliéster o espuma (es la zona que siempre choca primero), que el cierre inferior de la cola sea un cordón grueso fácil de aflojar con las manos frías y que la forma del nose coincida con tu tabla. Para shortboards afilados basta un patrón estándar; para evolutivas, softboards o fish anchos necesitas corte round nose.",
+      "Si además de proteger la tapicería buscas aislar la tabla de cambios bruscos de temperatura o transportarla en baca, combina el calcetín con una funda térmica de 5 mm o explora nuestra <a href=\"/categoria/fundas-transporte-seguridad/\">guía completa de fundas y transporte</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter la tabla en una funda calcetín con las quillas puestas?",
+      "answer": "Sí, la mayoría de fundas calcetín tienen elasticidad suficiente en la zona del tail para cubrir un juego thruster o twin sin desmontar las quillas, siempre que escojas una talla que no quede demasiado justa."
+    },
+    {
+      "question": "¿Se puede lavar en lavadora una funda calcetín manchada de parafina?",
+      "answer": "Puedes lavarla con agua fría en ciclo suave y sin suavizante, aunque la parafina incrustada no desaparece del todo a baja temperatura. Para evitar manchas persistentes, raspa primero los grumos grandes o deja secar la cera antes de guardar la tabla."
+    },
+    {
+      "question": "¿Sirve una funda calcetín para facturar la tabla en avión?",
+      "answer": "No por sí sola. En vuelos necesitas una funda de viaje acolchada de 10 mm o más. Sin embargo, muchos surfistas colocan el calcetín sobre la tabla y luego la introducen en el boardbag rígido para añadir una capa extra contra roces y manchas de cera."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una funda calcetín pointy nose y round nose?",
+      "answer": "La versión pointy nose termina en triángulo estrecho para shortboards y tablas híbridas afiladas; la round nose tiene punta redondeada y ancha para encajar sin tensión en longboards, mini malibus, evolutivas y tablas fish."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bacas-blandas-coche-surf",
+    "mejores-fundas-tablas-surf",
+    "dakine-daylight-surfboard-bag",
+    "como-atar-tablas-surf-techo-coche-sin-ruido"
+  ]
+}

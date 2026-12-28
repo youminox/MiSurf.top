@@ -1,0 +1,201 @@
+{
+  "id": 242,
+  "slug": "quillas-ecologicas-redes-pesca-recicladas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Quillas Sostenibles de Redes Recicladas y Bio-Resina: Rendimiento",
+  "metaDescription": "Análisis técnico de materiales reciclados en quillas modernas y cómo se comportan en peso y memoria elástica frente a la fibra clásica.",
+  "primaryKeyword": "quillas surf recicladas ecologicas",
+  "secondaryKeywords": [
+    "quillas surf recicladas ecologicas amazon",
+    "quillas surf recicladas ecologicas espana",
+    "quillas surf recicladas ecologicas latinoamerica",
+    "guia practica quillas surf recicladas ecologicas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"quillas surf recicladas ecologicas\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "FCS II Neo Glass Eco Blend Performer",
+    "Futures Alpha F4 / F6 (NetPlus)"
+  ],
+  "surfSpecBadge": {
+    "category": "Quillas Sostenibles y Materiales Reciclados",
+    "skillLevel": "Iniciación a Avanzado",
+    "waveOrTempRange": "Todo tipo de olas (0,5 m a 2,5 m según plantilla)",
+    "systemOrMaterial": "Poliamida NetPlus (redes de pesca) + fibra / bio-resina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1315,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las quillas sostenibles fabricadas con redes de pesca recicladas (NetPlus) y bio-resina ofrecen un rendimiento muy cercano al de las quillas Performance Core clásicas para el 85 % de los surfistas. Son ligeramente más ligeras que la fibra maciza, resisten muy bien golpes contra rocas sin astillarse y mantienen una memoria elástica progresiva ideal en olas pequeñas y medianas, cediendo solo algo de rigidez en giros extremos de surfistas muy pesados.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de materiales en quillas: recicladas vs fibra tradicional",
+    "headers": [
+      "Material de Quilla",
+      "Composición Principal",
+      "Flex y Respuesta",
+      "Peso y Resistencia a Golpes",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Futures Alpha (NetPlus)",
+        "Redes de pesca recicladas + carbono C6 infundido",
+        "Medio-vivo · Muy buena proyección en olas flojas",
+        "Ultra ligeras · No se astillan al tocar fondo",
+        "Surfistas ligeros/medios en olas cotidianas"
+      ],
+      [
+        "FCS II Neo Glass Eco Blend",
+        "50 % fibra de vidrio + bio-resina vegetal",
+        "Flex progresivo con retorno suave",
+        "Ligeras · Alta durabilidad en uso diario",
+        "Iniciación avanzada a intermedio"
+      ],
+      [
+        "Performance Core (PC) / Honeycomb",
+        "Núcleo espuma RTM + fibra de vidrio y resina",
+        "Equilibrado y preciso en todo rango de olas",
+        "Ligeras · Pueden astillarse en golpes secos",
+        "Surfistas intermedios a expertos"
+      ],
+      [
+        "Glass Flex / Plástico básico",
+        "Nylon moldeado por inyección estándar",
+        "Muy blando · Pierde empuje al apretar el giro",
+        "Pesadas pero casi irrompibles",
+        "Solo primeras sesiones de iniciación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Neo Glass Eco Blend Performer Thruster",
+      "badge": "Referencia Eco FCS II",
+      "bestFor": "Surfistas que buscan una quilla polivalente más sostenible que el plástico estándar con buen agarre real",
+      "priceRange": "65–82 € / $",
+      "keySpecs": [
+        "50 % fibra de vidrio combinada con bio-resina derivada de fuentes renovables",
+        "Plantilla all-round Performer equilibrada en velocidad, flujo y respuesta",
+        "Sistema FCS II de clic sin tornillos",
+        "Tallas S, M y L disponibles según peso"
+      ],
+      "pros": [
+        "Aproximadamente un 30 % más económica que la versión Performance Core",
+        "Flexión amigable que ayuda a girar con suavidad sin exigir piernas de competidor",
+        "Menor huella de carbono en fabricación que las resinas petroquímicas puras"
+      ],
+      "cons": [
+        "En olas muy potentes o para surfistas de más de 85 kg tiene algo más de flex que una PC Carbon",
+        "Menor rigidez torsional en la base que las versiones de núcleo Honeycomb"
+      ],
+      "analysis": "La serie Neo Glass Eco Blend de FCS sustituye las resinas convencionales por bio-resina sin renunciar al refuerzo del 50 % de fibra de vidrio. En la práctica, sobre la plantilla Performer ofrece exactamente esa sensación predecible y noble que ha hecho famosa a la familia, con un punto extra de elasticidad en la punta que facilita enlazar giros en olas de playa cotidianas.",
+      "queryES": "fcs ii neo glass eco performer quillas",
+      "queryUS": "fcs ii neo glass eco blend performer fins"
+    },
+    {
+      "name": "Futures Alpha F6 / F4 Thruster (NetPlus)",
+      "badge": "Redes de Pesca Recicladas",
+      "bestFor": "Tablas con cajas Futures que buscan ligereza extrema y resistencia a golpes",
+      "priceRange": "68–85 € / $",
+      "keySpecs": [
+        "Fabricadas en California con nylon NetPlus 100 % redes de pesca recicladas",
+        "Inyección con tecnología de carbono C6 infundido en matriz de aire",
+        "Plantilla neutra F4 (S), F6 (M) o F8 (L)",
+        "Peso entre las quillas más ligeras del mercado"
+      ],
+      "pros": [
+        "Sensación muy viva y ligera bajo la cola de la tabla",
+        "Si rozas una roca o la orilla, el borde se marca pero no se delamina ni abre por la mitad",
+        "Proyecto real de economía circular limpiando redes fantasma del océano"
+      ],
+      "cons": [
+        "No tiene la rigidez seca de unas Blackstix o Techflex en olas por encima de 2 metros",
+        "Solo compatibles con cajetines Futures"
+      ],
+      "analysis": "La línea Alpha de Futures demostró que el material reciclado podía competir de tú a tú en rendimiento. Al combinar polímeros recuperados de redes de pesca (NetPlus) con aire inyectado y carbono C6, lograron una quilla sorprendentemente ligera y con una respuesta elástica muy divertida en olas medianas, además de ser mucho más barata y resistente a impactos que la fibra tradicional.",
+      "queryES": "futures alpha f6 quillas surf",
+      "queryUS": "futures alpha f6 thruster surf fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "de-donde-salen-los-materiales-reciclados",
+      "heading": "De redes fantasma y aceites vegetales al cajetín de tu tabla",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas, la fabricación de quillas de surf dependió casi exclusivamente de resinas de poliéster o epoxi derivadas del petróleo combinadas con fibra de vidrio o plásticos vírgenes inyectados. Hoy, dos vías principales han madurado en la industria dentro de las <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf FCS y Futures</a>: el reciclaje mecánico de redes de pesca desechadas (NetPlus, desarrollado junto a Bureo) y el uso de bio-resinas con menor huella de carbono.",
+        "Lejos de ser un simple cambio de etiqueta verde, estos compuestos permiten moldear quillas con geometrías internas huecas o reforzadas con carbono picado que reducen el peso final de la cola de la tabla."
+      ]
+    },
+    {
+      "id": "comportamiento-en-el-agua-peso-y-flex",
+      "heading": "Rendimiento real en el agua: peso, flexión y memoria elástica",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que se nota al montar unas Futures Alpha o unas FCS II Neo Glass Eco respecto a quillas de fibra maciza es el peso reducido y una flexión algo más permisiva en la mitad superior de la quilla. En olas de medio metro a metro y medio, ese flex extra actúa como un muelle suave: la quilla carga energía en el bottom turn y la libera al salir del giro sin frenar la tabla.",
+        "Por el contrario, cuando el mar supera los dos metros o si eres un surfista corpulento con una pisada trasera muy agresiva, la diferencia frente a una <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer Performance Core</a> o una <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator PC</a> se vuelve perceptible: la fibra con núcleo Honeycomb mantiene mejor la trazada a máxima velocidad sin ceder."
+      ],
+      "callout": {
+        "label": "Durabilidad en Playas de Roca o Arena",
+        "text": "Una ventaja poco comentada de las quillas de redes recicladas inyectadas es su tenacidad al impacto: si golpeas el fondo o un canto de la funda al viajar, tienden a abollarse ligeramente en el borde en lugar de partirse o deslaminarse como la fibra rígida."
+      }
+    },
+    {
+      "id": "comparativa-frente-a-fcs-y-futures-clasicos",
+      "heading": "Cuándo compensa elegir quillas ecológicas frente a gama alta tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Si estás haciendo la transición desde las quillas básicas de plástico que traía tu primera tabla, dar el salto a una Neo Glass Eco o a una Futures Alpha supone una mejora enorme en agarre y velocidad por unos 65–80 euros, ahorrando entre 30 y 50 euros frente a las gamas Performance Core Carbon.",
+        "Además, como su construcción está disponible tanto para cajetines FCS II como para Futures (puedes repasar las diferencias en <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures: sistema de quillas</a>), no tienes que cambiar de tabla para probarlas."
+      ],
+      "bullets": [
+        "Elígelas si pesas menos de 80 kg y surfeas olas cotidianas de playa (0,5 a 1,8 m).",
+        "Elígelas si viajas mucho y quieres quillas resistentes que no se astillen en la funda.",
+        "Quédate en Performance Core / Techflex si buscas máxima rigidez en olas grandes y potentes."
+      ]
+    },
+    {
+      "id": "cuidado-y-fin-de-vida",
+      "heading": "Cuidado básico para alargar su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el nylon reciclado y la bio-resina resisten muy bien el agua salada, conviene evitar dejar la tabla dentro del coche cerrado a más de 50 °C en verano, ya que el calor extremo puede ablandar ligeramente los polímeros termoplásticos. Si alguna esquina sufre un pequeño raspón contra una piedra, basta pasar una lija fina al agua de grano 400 para dejar el borde hidrodinámico limpio en dos minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tus quillas sostenibles",
+    "paragraphs": [
+      "Fíjate antes en la talla según tu peso corporal (S para menos de 65 kg, M entre 65 y 80 kg, L para más de 80 kg) que en el material. Un juego ecológico de tu talla correcta rendirá mucho mejor que la quilla de carbono más cara del mercado en una talla equivocada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las quillas hechas de redes de pesca recicladas se doblan demasiado?",
+      "answer": "No. Modelos como las Futures Alpha combinan el nylon reciclado NetPlus con fibra o carbono infundido para lograr una rigidez en la base equivalente a quillas intermedias de alta calidad, con un flex controlado en la punta."
+    },
+    {
+      "question": "¿Duran menos que las quillas normales de fibra de vidrio?",
+      "answer": "De hecho suelen resistir mejor los golpes secos y caídas accidentales en el parking porque el polímero reforzado absorbe impactos sin astillarse ni abrirse en capas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Neo Glass Eco y Glass Flex en FCS?",
+      "answer": "Glass Flex es plástico moldeado básico pensado solo para iniciación; Neo Glass Eco incorpora un 50 % de fibra de vidrio con bio-resina, ofreciendo mucha mayor respuesta, velocidad y agarre en pared."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

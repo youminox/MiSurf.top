@@ -1,0 +1,205 @@
+{
+  "id": 68,
+  "slug": "como-instalar-quitar-quillas-fcs-ii-sin-romper",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Cómo Poner y Quitar Quillas FCS II Sin Cortarte ni Forzar la Caja",
+  "metaDescription": "Técnica de palanca con toalla doblada, cuándo añadir tornillos de seguridad en olas grandes y errores que dañan los tapones.",
+  "primaryKeyword": "como poner y quitar quillas fcs ii",
+  "secondaryKeywords": [
+    "como poner y quitar quillas fcs ii amazon",
+    "como poner y quitar quillas fcs ii espana",
+    "como poner y quitar quillas fcs ii latinoamerica",
+    "guia practica como poner y quitar quillas fcs ii"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como poner y quitar quillas fcs ii\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Instalación y Mantenimiento de Quillas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Sistema FCS II (Click-in + Tornillo opcional)",
+    "systemOrMaterial": "Llave Allen 3/32\" + Técnica de palanca hacia delante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para poner quillas FCS II sin forzar la caja, apoya la tabla boca abajo sobre una superficie blanda, engancha primero el gancho delantero de la base dentro del tapón y presiona la parte trasera hacia abajo hasta oír el clic. Para quitarlas, envuelve la quilla con una toalla gruesa doblada y haz palanca firme hacia el nose (de atrás hacia delante), nunca hacia los lados.",
+  "comparisonTable": {
+    "caption": "Resumen técnico de instalación, extracción y uso de tornillos en el sistema FCS II",
+    "headers": [
+      "Fase",
+      "Dirección de fuerza",
+      "Herramienta recomendada",
+      "Error que rompe la caja"
+    ],
+    "rows": [
+      [
+        "Instalación",
+        "Gancho delantero primero -> presión vertical atrás",
+        "Mano desnuda (revisar que no haya arena)",
+        "Golpear con el puño o forzar sin encajar la guía frontal"
+      ],
+      [
+        "Extracción",
+        "Palanca firme desde el borde de fuga hacia el nose",
+        "Toalla gruesa doblada o extractor Fin Puller",
+        "Tirar hacia arriba en recto o retorcer lateralmente"
+      ],
+      [
+        "Bloqueo seguridad",
+        "Apriete suave hasta tope en el tornillo trasero",
+        "Llave estándar FCS (Allen 3/32\")",
+        "Pasar de rosca el tornillo presionando la base"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Performer PC Carbon Tri Set",
+      "badge": "Quillas Polivalentes FCS II",
+      "bestFor": "Surfistas que quieren un juego todo terreno fácil de montar y con gran respuesta",
+      "category": "Juego de Quillas Thruster",
+      "priceRange": "95–125 € / $",
+      "keySpecs": [
+        "Sistema click-in FCS II compatible con tornillos de seguridad",
+        "Construcción Performance Core Carbon (PC Carbon)",
+        "Geometría equilibrada para beach breaks y olas de todo tipo",
+        "Disponibles en tallas S, M y L según peso del surfista"
+      ],
+      "pros": [
+        "Ajuste preciso dentro de los tapones originales FCS II",
+        "Respuesta rápida en giros cortos y buena proyección",
+        "Equilibrio ideal entre rigidez en base y flex en punta"
+      ],
+      "cons": [
+        "Bordes afilados en la versión PC Carbon: conviene usar toalla al quitarlas",
+        "Precio elevado frente a quillas básicas de nylon"
+      ],
+      "analysis": "Las FCS II Performer son la plantilla de referencia de la marca para comprobar lo bien que funciona el sistema sin tornillos cuando los tapones están limpios. Su base moldeada con precisión entra con un clic nítido y ofrece una transición inmediata entre cantos en todo tipo de olas.",
+      "queryES": "FCS II Performer quillas",
+      "queryUS": "FCS II Performer PC Carbon"
+    },
+    {
+      "name": "FCS Ratchet Fin Key Llave de Quillas",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Apretar tornillos de seguridad en quillas FCS II o usar el kit de adaptadores FCS I",
+      "category": "Llave de Quillas con Carraca",
+      "priceRange": "12–18 € / $",
+      "keySpecs": [
+        "Punta Allen estándar 3/32\" compatible con FCS, FCS II y Futures",
+        "Mecanismo de carraca reversible para apretar sin sacar la llave",
+        "Mango ergonómico antideslizante para manos mojadas",
+        "Incluye juego de tornillos de repuesto en algunos packs"
+      ],
+      "pros": [
+        "Mucho más cómoda y rápida que las llaves metálicas diminutas",
+        "Evita redondear la cabeza del tornillo por mal ángulo",
+        "Imprescindible si añades tornillos de seguridad en días grandes"
+      ],
+      "cons": [
+        "El mecanismo de carraca puede oxidarse si se guarda mojado en salitre",
+        "Más grande que una llave plana de bolsillo"
+      ],
+      "analysis": "Aunque FCS II nació como un sistema sin herramientas, cualquier surfista con experiencia lleva siempre una buena llave en la funda. La FCS Ratchet Fin Key facilita enormemente colocar o retirar los tornillos traseros de seguridad antes de un baño potente o montar quillas antiguas FCS I con el kit adaptador.",
+      "queryES": "FCS llave quillas surf",
+      "queryUS": "FCS Ratchet Fin Key"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-limpieza-cajas",
+      "heading": "Antes de empezar: limpia la arena y revisa la barra de titanio",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los problemas al poner o quitar quillas FCS II no vienen de un defecto de fabricación, sino de granos de arena o restos de parafina atrapados dentro del cajetín. Antes de encajar la quilla, sopla o pasa un cepillo por la ranura para comprobar que la varilla metálica (titanium rod) y el clip de goma se mueven libres.",
+        "Apoya siempre la tabla boca abajo sobre césped, arena limpia, la funda acolchada o una toalla gruesa en el suelo; nunca sobre el hormigón desnudo del parking, donde la presión de la mano al empujar la quilla puede abollar o marcar el deck."
+      ]
+    },
+    {
+      "id": "como-poner-quillas-paso-a-paso",
+      "heading": "Cómo instalar quillas FCS II paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Colocar la quilla es un movimiento en dos tiempos muy sencillo si respetas el ángulo de entrada. Nunca intentes meter la base completamente plana de arriba abajo.",
+        "Sigue esta secuencia exacta para las tres quillas (recuerda que las quillas laterales tienen la cara plana hacia el centro de la tabla y la cara curva hacia el canto):"
+      ],
+      "bullets": [
+        "1. Inserta el gancho delantero de la base de la quilla bajo la barra metálica frontal del tapón en un ángulo de unos 30 grados.",
+        "2. Comprueba que la base queda bien asentada al fondo de la parte delantera.",
+        "3. Presiona con firmeza la parte trasera de la base hacia abajo con la palma de la mano (protegida con una toalla si el borde es afilado) hasta escuchar un clic seco.",
+        "4. Verifica con la vista que no queda ningún hueco entre la base de la quilla y el laminado de la tabla."
+      ]
+    },
+    {
+      "id": "como-quitar-quillas-sin-cortarte",
+      "heading": "Cómo quitarlas sin cortarte ni arrancar el tapón de la tabla",
+      "level": 2,
+      "paragraphs": [
+        "Quitar unas quillas FCS II nuevas o de carbono con las manos desnudas es la causa número uno de cortes en las palmas en los parkings de surf. El borde de fuga de las quillas Performance Core Carbon o Glass Flex es lo bastante fino como para cortar la piel mojada cuando haces fuerza.",
+        "La técnica profesional es infalible: dobla una toalla gruesa o el poncho cambiador en cuatro capas sobre el borde trasero de la quilla, sujeta la quilla por arriba con una mano y la tabla firme por el canto con la otra, y haz un movimiento seco de palanca hacia el nose (hacia delante, no hacia arriba ni hacia los lados). La parte trasera saltará del clip de retención al instante y luego solo tendrás que desenganchar la guía delantera."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si una quilla está durísima y no sale a la primera, NO la golpees con un martillo ni hagas palanca lateral contra el canto de la tabla; puedes rajar el laminado alrededor de la caja. Aplica una gota de agua dulce con jabón en el tapón, espera un minuto y repite la palanca recta hacia delante con la toalla."
+      }
+    },
+    {
+      "id": "cuando-usar-tornillos-seguridad",
+      "heading": "Cuándo conviene añadir tornillos de seguridad en FCS II",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el sistema esté diseñado para usarse sin tornillos, todos los cajetines FCS II traen un orificio roscado en la parte trasera. ¿Cuándo merece la pena poner ese tornillo? Básicamente en dos escenarios: cuando el mar supera el metro y medio con fuerza (donde un golpe de labio o una caída sobre la tabla puede desencajar la quilla por impacto) o cuando surfeas sobre arrecifes someros y algas densas.",
+        "Un detalle importante: en tablas de construcción EPS/Epoxy o en viajes en avión donde quitas y pones quillas a menudo, llevar el tornillo trasero puesto sin apretarlo en exceso (solo hasta hacer tope suave) te garantiza no perder una quilla de 45 euros en mitad de un baño épico. Recuerda desenroscarlo por completo antes de hacer palanca para quitarlas."
+      ]
+    },
+    {
+      "id": "comparativa-fcs-ii-vs-futures",
+      "heading": "FCS II frente a Futures y uso de quillas FCS antiguas",
+      "level": 2,
+      "paragraphs": [
+        "Si vienes del sistema de dos tornillos antiguo o estás eligiendo tabla nueva, puedes consultar nuestra comparativa técnica de <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a> para entender cómo varía el reparto de cargas en el laminado.",
+        "Además, si ya tienes juegos antiguos de quillas FCS de doble pestaña y no quieres gastar en un juego nuevo todavía, puedes montarlos en cajetines FCS II usando el kit de relleno de silicona y dos tornillos. Y si buscas renovar tu juego principal, echa un vistazo a las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a>, las <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a> o nuestra guía general de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de entrar al agua con FCS II",
+    "paragraphs": [
+      "Tira suavemente de cada quilla hacia arriba y hacia los lados después de oír el clic para confirmar que ha asentado por completo. Si notas holgura o ves la base levantada un milímetro, sácala y limpia la arena del fondo del cajetín.",
+      "Lleva siempre una toalla pequeña o un extractor específico en la mochila del coche y una llave de quillas con un par de tornillos de repuesto para los días con más tamaño."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede perder una quilla FCS II en el agua si no lleva tornillo?",
+      "answer": "En olas pequeñas y medianas es muy raro si la quilla estaba bien encajada, pero puede ocurrir si golpeas una roca, tocas fondo en la orilla o recibes el impacto directo de un labio potente en olas de más de 1,5 metros. Para días grandes o arrecifes, poner el tornillo trasero de seguridad elimina el riesgo."
+    },
+    {
+      "question": "¿Por qué no hace clic mi quilla FCS II al intentar meterla?",
+      "answer": "Las dos causas más habituales son un grano de arena bloqueando el fondo del cajetín o que estés intentando meter la quilla plana en lugar de enganchar primero la guía delantera bajo la varilla metálica."
+    },
+    {
+      "question": "¿Se pueden poner quillas antiguas FCS (de dos pestañas) en cajetines FCS II?",
+      "answer": "Sí. Necesitas el kit adaptador FCS II Infill Kit (unas piezas de goma que rellenan el hueco delantero del cajetín) y fijar las dos pestañas con los tornillos laterales de las cajas FCS II."
+    },
+    {
+      "question": "¿Puedo poner tornillos en las cajas laterales y dejar la central sin tornillo?",
+      "answer": "Sí, aunque lo más habitual si decides poner tornillos de seguridad es colocar uno en el orificio trasero de cada una de las tres cajas para asegurar todo el juego por igual."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

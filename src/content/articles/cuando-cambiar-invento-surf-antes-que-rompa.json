@@ -1,0 +1,202 @@
+{
+  "id": 102,
+  "slug": "cuando-cambiar-invento-surf-antes-que-rompa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "inventos-leashes-grips",
+  "title": "Cuándo Cambiar tu Invento Antes de que Se Rompa en una Serie",
+  "metaDescription": "Inspección de muescas de quilla en el uretano, desgaste del velcro salino y señales de fatiga que anticipan una rotura en el peor momento.",
+  "primaryKeyword": "cuando cambiar invento surf",
+  "secondaryKeywords": [
+    "cuando cambiar invento surf amazon",
+    "cuando cambiar invento surf espana",
+    "cuando cambiar invento surf latinoamerica",
+    "guia practica cuando cambiar invento surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"cuando cambiar invento surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Seguridad e Inspección de Leash",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Revisión cada 10–15 baños",
+    "systemOrMaterial": "Uretano + Quitavueltas + Cuerda de Plug + Velcro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes cambiar tu invento de surf cada 12 a 18 meses con uso habitual, o de inmediato si detectas cualquiera de estas cuatro señales críticas: una muesca o corte superficial en el uretano (hecho por una quilla), zonas blanquecinas u opacas por estiramiento extremo, grietas junto a los moldes de los extremos o velcro de la tobillera que se despega con facilidad.",
+  "comparisonTable": {
+    "caption": "Checklist de inspección rápida del invento y nivel de riesgo en el agua",
+    "headers": [
+      "Zona Inspeccionada",
+      "Señal de Desgaste",
+      "Nivel de Riesgo",
+      "Acción Recomendada"
+    ],
+    "rows": [
+      [
+        "Cordón de uretano",
+        "Corte o muesca de quilla (>1 mm)",
+        "CRÍTICO (parte al instante en serie)",
+        "Sustituir el invento completo"
+      ],
+      [
+        "Unión cordón-molde",
+        "Color blanquecino o microgrietas",
+        "ALTO (punto de rotura del 90 %)",
+        "Cambiar antes de días de >1,5 m"
+      ],
+      [
+        "Cuerda de nylon del tapón",
+        "Hilos deshilachados o roce de canto",
+        "CRÍTICO (suelta la tabla entera)",
+        "Cambiar la cuerda (cuesta <2 €)"
+      ],
+      [
+        "Velcro de tobillera / railsaver",
+        "No cierra firme o lleno de hilos",
+        "ALTO (se abre en revolcón fuerte)",
+        "Limpiar o jubilar el invento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dakine Kainui Team Leash 6'",
+      "badge": "Reemplazo Todo Terreno",
+      "bestFor": "Surfistas que quieren renovar su invento viejo por un modelo de 6,5 mm muy duradero y con quitavueltas suaves",
+      "priceRange": "32–42 € / 35–45 $",
+      "keySpecs": [
+        "Cordón Dura-Cord de uretano de 6,5 mm",
+        "Doble quitavueltas de acero inoxidable marino",
+        "Tobillera acolchada de 40 mm antideslizante",
+        "Cuerda de plug y railsaver de 25 mm incluidos"
+      ],
+      "pros": [
+        "Excelente resistencia a la fatiga por estiramiento en olas de hasta 2,5 m",
+        "Velcro de alta duración que no pierde agarre rápido con la sal",
+        "Muy fluido en el agua sin enredos"
+      ],
+      "cons": [
+        "Más grueso que un leash comp de 5 mm para olas diminutas",
+        "Precio medio-alto frente a inventos genéricos"
+      ],
+      "analysis": "Cuando llega el momento de jubilar un invento castigado, invertir en un modelo fiable como el <a href=\"/dakine-kainui-team-leash/\">Dakine Kainui Team Leash</a> evita sustos en días de series grandes. Su uretano Dura-Cord tarda mucho más en cristalizarse por el sol y sus uniones moldeadas absorben muy bien los tirones repetidos.",
+      "queryES": "Dakine Kainui Team Leash 6",
+      "queryUS": "Dakine Kainui Team Leash 6"
+    },
+    {
+      "name": "Dakine Bruce Irons Pro Traction Pad",
+      "badge": "Control del Tren Trasero",
+      "bestFor": "Surfistas que renuevan el equipo trasero y buscan máximo agarre del pie sin rozar el tapón",
+      "priceRange": "38–48 € / 40–50 $",
+      "keySpecs": [
+        "Grip de 5 piezas con arco de 7 mm",
+        "Kick tail elevado de 25 mm",
+        "Espuma EVA Positraction",
+        "Adhesivo 3M resistente al agua salada"
+      ],
+      "pros": [
+        "Mejora el apoyo en maniobras potentes",
+        "Protege el deck de la cola frente a talones",
+        "Mantiene el pie alejado de la zona del tapón del leash"
+      ],
+      "cons": [
+        "Requiere limpiar perfectamente la cera antes de pegarlo",
+        "Arco central marcado"
+      ],
+      "analysis": "Al renovar el invento es buen momento para revisar también el estado del grip trasero: si las piezas se están despegando en las esquinas, un pad sólido como el <a href=\"/dakine-bruce-irons-pro-pad/\">Dakine Bruce Irons Pro Pad</a> garantiza tracción firme en la cola.",
+      "queryES": "Dakine Bruce Irons Pro Pad",
+      "queryUS": "Dakine Bruce Irons Pro Pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-muesca-de-quilla-es-mortal",
+      "heading": "La muesca de quilla: cómo un corte de 1 milímetro parte el invento",
+      "level": 2,
+      "paragraphs": [
+        "El uretano con el que se fabrican los inventos funciona de maravilla bajo tracción uniforme, pero es extremadamente vulnerable a cualquier muesca lateral. Si durante un revolcón el cordón roza con el borde afilado de una quilla y sufre un pequeño corte de apenas un milímetro, ese punto se convierte en una brecha de propagación inmediata.",
+        "En condiciones normales de olas pequeñas puede aguantar un par de baños sin que te des cuenta, pero en cuanto te pilla una serie de metro y medio y el cordón se estira al límite, la tensión se concentra en esa muesca y el invento parte de golpe como si lo cortaran con tijeras. Pasa los dedos a lo largo de todo el cordón cada pocas sesiones: si notas cualquier rasguño profundo, cámbialo."
+      ],
+      "bullets": [
+        "Revisa especialmente el último metro junto al railsaver (la zona más cercana a las quillas).",
+        "No intentes 'reparar' un corte en el uretano con cinta aislante ni pegamento.",
+        "Si el invento es viejo, guárdalo solo como repuesto de emergencia para días de medio metro."
+      ]
+    },
+    {
+      "id": "blanqueamiento-y-cristalizacion-del-uretano",
+      "heading": "Blanqueamiento y rigidez: las señales invisibles de fatiga del material",
+      "level": 2,
+      "paragraphs": [
+        "Incluso sin cortes de quilla, el uretano tiene fecha de caducidad funcional. La exposición acumulada a los rayos UV, el salitre y los estiramientos repetidos en olas fuertes degradan los enlaces elásticos del polímero.",
+        "Verás dos pistas claras a simple vista: primero, el cordón transparente o de color vivo empieza a volverse opaco, amarillento o con zonas blanquecinas justo junto a los conectores de los extremos (signo de microfracturas internas por estiramiento límite). Segundo, al estirarlo con las manos tarda más en recuperar su longitud inicial o se siente quebradizo."
+      ]
+    },
+    {
+      "id": "velcro-y-cuerda-del-tapon-los-olvidados",
+      "heading": "El velcro de la tobillera y la cuerda del tapón: fallos igual de peligrosos",
+      "level": 2,
+      "paragraphs": [
+        "A veces el cordón de uretano está impecable, pero pierdes la tabla porque falla uno de los dos extremos. Con el tiempo, el velcro de la tobillera acumula algas, hilos del neopreno y arena, perdiendo fuerza de cierre. Si en un baño pequeño notas que la tobillera se abre un poco al tirar con la mano, no arriesgues en un día grande.",
+        "Igual de crítica es la cuerdita de nylon que une el railsaver al tapón (plug) de la tabla. Si esa cuerda es demasiado larga, roza el canto de fibra y se deshilacha en silencio hasta partirse. Cámbiala cada seis meses por una cuerda nueva de nylon resistente y asegúrate de que el railsaver apoye sobre el canto, nunca la cuerda."
+      ],
+      "callout": {
+        "label": "Test de 5 Segundos",
+        "text": "Antes de entrar al agua en un día de olas grandes, da un tirón seco al velcro de la tobillera ya abrochado y revisa los dos extremos del cordón: tardas 5 segundos y te ahorras nadar 300 metros sin tabla."
+      }
+    },
+    {
+      "id": "cada-cuanto-renovar-segun-tu-frecuencia",
+      "heading": "Vida útil estimada según cuántas veces surfeas al año",
+      "level": 2,
+      "paragraphs": [
+        "Si surfeas 3 o 4 veces por semana durante todo el año, especialmente en playas con olas potentes o fondos de roca, lo prudente es renovar tu invento principal una vez al año (por ejemplo, al inicio de la temporada de otoño antes de que lleguen los swells grandes de invierno).",
+        "Si solo entras al agua en verano y fines de semana tranquilos, un invento de buena calidad bien endulzado y colgado a la sombra puede durar perfectamente 2 o 3 años antes de mostrar fatiga. Puedes consultar modelos recomendados por grosor en nuestra guía de <a href=\"/mejores-inventos-leashes-surf/\">mejores inventos y leashes de surf</a> y completar el tren trasero con los <a href=\"/mejores-grips-traccion-tabla-surf/\">mejores grips de tracción para tabla de surf</a>."
+      ]
+    },
+    {
+      "id": "que-hacer-si-parte-en-el-agua",
+      "heading": "Qué hacer si el invento se rompe en medio de una serie",
+      "level": 2,
+      "paragraphs": [
+        "Si pese a todo el invento parte en el agua, mantén la calma: recuerda que sigues siendo capaz de flotar y nadar. Quítate el trozo de cordón que cuelga del tobillo para que no te frene al nadar, observa si tu tabla ha salido hacia la orilla sin golpear a nadie y aprovecha la espuma de las olas para regresar nadando en diagonal hacia el canal o la arena."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla inteligente de rotación para tu quiver de inventos",
+    "paragraphs": [
+      "En lugar de esperar a que tu único invento rompa en el peor día del invierno, compra un invento nuevo cada otoño para las sesiones de olas serias y pasa el invento antiguo (si no tiene cortes) a tu tabla de verano para días pequeños."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un invento más grueso (7 mm) dura más que uno fino (5 mm)?",
+      "answer": "Sí, en igualdad de calidad de uretano, un cordón de 7 mm soporta mucha más tracción y tarda más en fatigarse que un cordón de competición de 5 mm, aunque también genera algo más de arrastre en olas pequeñas."
+    },
+    {
+      "question": "¿Puedo usar un invento que tiene un pequeño corte de quilla si lo cubro con cinta?",
+      "answer": "No. Ninguna cinta ni pegamento aguanta el estiramiento elástico del uretano bajo tensión. Un corte en el cordón significa que romperá en cuanto reciba un tirón fuerte."
+    },
+    {
+      "question": "¿Por qué se abre la tobillera del invento si el velcro parece limpio?",
+      "answer": "Con los años los ganchos plásticos del velcro se aplastan y los bucles de tela se desgastan por el salitre. Además, si colocas el extremo del velcro sin presionar bien toda la superficie, una ola potente puede despegarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "dakine-kainui-team-leash",
+    "mejores-grips-traccion-tabla-surf",
+    "mejores-inventos-leashes-surf",
+    "dakine-bruce-irons-pro-pad"
+  ]
+}

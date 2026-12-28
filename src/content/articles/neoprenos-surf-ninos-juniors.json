@@ -1,0 +1,255 @@
+{
+  "id": 243,
+  "slug": "neoprenos-surf-ninos-juniors",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "trajes-neopreno-termicos",
+  "title": "Mejores Trajes de Neopreno de Surf para Niños",
+  "metaDescription": "Qué neopreno infantil 3/2 o 4/3 comprar en Amazon para que los niños aguanten horas en el agua sin pasar frío y puedan ponérselo con facilidad.",
+  "primaryKeyword": "neopreno surf niños",
+  "secondaryKeywords": [
+    "neopreno surf niños amazon",
+    "neopreno surf niños espana",
+    "neopreno surf niños latinoamerica",
+    "comparativa neopreno surf niños"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"neopreno surf niños\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "O'Neill Reactor-2 Youth",
+    "Rip Curl Dawn Patrol Junior",
+    "Quiksilver Prologue Boy",
+    "Roxy Prologue Girl"
+  ],
+  "surfSpecBadge": {
+    "category": "Neoprenos Infantiles y Junior (4 a 16 años)",
+    "skillLevel": "Iniciación a Competición Junior",
+    "waveOrTempRange": "Aguas de 12 °C a 21 °C (3/2 mm y 4/3 mm)",
+    "systemOrMaterial": "Neopreno UltraFlex / E5 con Back Zip fácil o Chest Zip"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1732,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al elegir un traje de neopreno para niños, prioriza la facilidad para ponérselo (cremallera trasera Back Zip en menores de 10 años) y un buen sellado térmico porque los niños pierden calor más rápido que los adultos. El O'Neill Reactor-2 Youth 3/2 mm destaca por su elasticidad y precio ajustado para verano y campamentos, mientras que el Rip Curl Dawn Patrol Junior 4/3 mm con costuras GBS es la mejor inversión para aguas frías.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores trajes de neopreno de surf para niños y juniors en Amazon",
+    "headers": [
+      "Modelo",
+      "Grosor y Cierre",
+      "Costuras",
+      "Rango de Tallas",
+      "Mejor Uso"
+    ],
+    "rows": [
+      [
+        "O'Neill Reactor-2 Youth 3/2 mm",
+        "3/2 mm · Back Zip con tirador largo",
+        "Flatlock transpirable",
+        "Tallas 4 a 16 años",
+        "Verano, escuelas de surf y aguas templadas (16–21 °C)"
+      ],
+      [
+        "Rip Curl Dawn Patrol Junior 4/3 mm",
+        "4/3 mm · Chest Zip o Back Zip",
+        "GBS (encolado y cosido ciego) + cinta",
+        "Tallas 8 a 16 años",
+        "Todo el año en el norte y aguas frías (12–17 °C)"
+      ],
+      [
+        "Quiksilver Prologue Youth 3/2 y 4/3",
+        "3/2 mm o 4/3 mm · Back Zip",
+        "Flatlock (3/2) / GBS (4/3)",
+        "Tallas 6 a 16 años",
+        "Primer traje equilibrado y resistente para niños"
+      ],
+      [
+        "Roxy Prologue Girl 3/2 y 4/3",
+        "3/2 mm o 4/3 mm · Back Zip",
+        "Flatlock (3/2) / GBS (4/3)",
+        "Tallas 6 a 16 años",
+        "Patronaje junior femenino cómodo y fácil de vestir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Reactor-2 Youth 3/2mm Full Wetsuit",
+      "badge": "Mejor Calidad-Precio Verano",
+      "bestFor": "Niños de 4 a 14 años en escuelas de surf de verano, vacaciones y aguas templadas",
+      "priceRange": "85–115 € / $",
+      "keySpecs": [
+        "Neopreno UltraFlex combinado con paneles cortaviento en pecho y espalda",
+        "Cremallera trasera (Back Zip) amplia con cinta larga para subirla solos",
+        "Costuras Flatlock cómodas que no rozan la piel sensible",
+        "Rodilleras Krypto Knee Padz de alta resistencia a la abrasión"
+      ],
+      "pros": [
+        "Muy fácil de poner y quitar sin peleas ni lloros en la arena",
+        "Goma sorprendentemente elástica para su rango de precio",
+        "Rodilleras reforzadas que aguantan semanas arrastrándose sobre softboards"
+      ],
+      "cons": [
+        "Las costuras Flatlock dejan entrar agua en baños largos por debajo de 16 °C",
+        "No incluye forro térmico polar interior"
+      ],
+      "analysis": "El O'Neill Reactor-2 Youth es el traje infantil más popular en escuelas y familias porque resuelve las dos mayores frustraciones de los padres: que el niño tarde veinte minutos en meterse en el neopreno y que el traje cueste casi como el de un adulto cuando va a crecer en un año. Su abertura trasera Back Zip es muy generosa, permitiendo meter piernas y brazos sin forzar las costuras. En el torso incorpora goma lisa cortaviento para que no tirite al esperar en la orilla, y sus rodilleras reforzadas soportan perfectamente las horas de iniciación apoyando las rodillas en la tabla. Para baños de junio a octubre en casi toda España y costas templadas de Latinoamérica, es la compra más sensata.",
+      "queryES": "oneill reactor 2 youth neopreno ninos",
+      "queryUS": "oneill reactor 2 youth 3/2 wetsuit"
+    },
+    {
+      "name": "Rip Curl Dawn Patrol Junior 4/3mm",
+      "badge": "Mejor para Agua Fría",
+      "bestFor": "Juniors de 8 a 16 años que surfean todo el año en el Cantábrico, Galicia, Portugal o Chile",
+      "priceRange": "155–195 € / $",
+      "keySpecs": [
+        "Neopreno E5 de alta elasticidad en brazos y hombros",
+        "Forro térmico E5 Flash Lining en paneles del torso",
+        "Costuras GBS encoladas y cosidas ciegas con sellado interno",
+        "Disponible en Chest Zip y Back Zip según talla"
+      ],
+      "pros": [
+        "Mantiene al niño caliente durante 90–120 minutos en aguas de 12–15 °C",
+        "Secado más rápido gracias al forro interior drenante",
+        "Construcción casi idéntica a la versión de adultos"
+      ],
+      "cons": [
+        "Precio notablemente más alto que los modelos básicos de iniciación",
+        "La versión Chest Zip exige que el niño tenga paciencia o ayuda para sacar los hombros"
+      ],
+      "analysis": "Cuando un niño empieza a surfear en serio durante el otoño o el invierno, un traje barato de 3/2 mm con costuras abiertas convierte el baño en un suplicio a los veinte minutos. Los niños tienen menor masa muscular y superficie corporal más expuesta al enfriamiento que los adultos. El Rip Curl Dawn Patrol Junior 4/3 replica la tecnología del modelo adulto (neopreno E5 elástico, costuras estancas GBS y forro térmico interior), logrando que aguanten sesiones largas con energía. Si surfeas en aguas frías todo el año, esta diferencia térmica evita que abandonen el surf por pasar frío.",
+      "queryES": "rip curl dawn patrol junior 4/3 neopreno",
+      "queryUS": "rip curl dawn patrol junior 4/3 wetsuit"
+    },
+    {
+      "name": "Quiksilver Prologue Youth 3/2mm y 4/3mm",
+      "badge": "Más Resistente",
+      "bestFor": "Niños activos que combinan surf, bodyboard y juegos en la orilla",
+      "priceRange": "85–135 € / $",
+      "keySpecs": [
+        "Neopreno Freemax combinado con Hyperstretch 3.0 en mangas",
+        "Paneles térmicos de goma lisa en pecho y espalda",
+        "Cremallera trasera YKK con solapa interior anti-entrada",
+        "Disponible en 3/2 mm (Flatlock) y 4/3 mm (GBS en versiones superiores)"
+      ],
+      "pros": [
+        "Tejido exterior muy sufrido frente a roces con rocas, arena y parafina",
+        "Cuello suave ajustable con velcro que no raspa la barbilla",
+        "Buena relación durabilidad-precio para pasar de hermano mayor a pequeño"
+      ],
+      "cons": [
+        "Un punto menos elástico en hombros que el O'Neill Reactor-2",
+        "El tallaje tiende a ser algo estrecho en niños de complexión robusta"
+      ],
+      "analysis": "El Quiksilver Prologue Youth es un clásico todoterreno pensado para resistir el trote diario de niños que no paran quietos ni fuera ni dentro del agua. Su tejido laminado exterior aguanta muy bien los arrastrones por la orilla y el contacto con las tablas de espuma, por lo que suele llegar en buen estado para heredarlo un hermano menor. En versión 3/2 mm es ideal para verano y campamentos; si buscas otoño o primavera en el norte, elige la versión 4/3 mm con costuras selladas.",
+      "queryES": "quiksilver prologue neopreno nino",
+      "queryUS": "quiksilver prologue boys wetsuit"
+    },
+    {
+      "name": "Roxy Prologue Girl 3/2mm y 4/3mm",
+      "badge": "Mejor Patronaje Niña",
+      "bestFor": "Niñas y chicas junior de 6 a 16 años que buscan comodidad y ajuste suave",
+      "priceRange": "85–135 € / $",
+      "keySpecs": [
+        "Neopreno Freemax de elasticidad progresiva y piedra caliza",
+        "Patronaje anatómico junior femenino con cuello Hydrowrap",
+        "Cremallera trasera fácil de abrochar",
+        "Rodilleras Supratex flexibles"
+      ],
+      "pros": [
+        "Ajuste muy cómodo en cintura y hombros sin exceso de goma en la espalda",
+        "Cuello suave que evita irritaciones en pieles delicadas",
+        "Colores visibles en el agua para localizarlas rápido desde la orilla"
+      ],
+      "cons": [
+        "La versión 3/2 mm Flatlock se queda justa si sopla viento frío fuera de verano",
+        "Tallas intermedias pueden volar rápido en temporada alta"
+      ],
+      "analysis": "El Roxy Prologue Girl comparte la robustez constructiva de Quiksilver pero adaptada al patronaje infantil y juvenil femenino. Un punto a favor muy valorado por padres e hijas es que sus combinaciones de colores vivos ayudan a distinguir rápidamente a la niña entre las espumas desde la playa, y su cuello sellado suave evita las molestas marcas rojas tras dos horas de baño.",
+      "queryES": "roxy prologue neopreno nina",
+      "queryUS": "roxy prologue girls wetsuit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-ninos-pasan-frio-antes",
+      "heading": "Por qué los niños pierden calor antes y qué grosor elegir",
+      "level": 2,
+      "paragraphs": [
+        "A igual temperatura del agua, un niño de 8 años se enfría mucho antes que un adulto de 75 kg. Tienen menor capa de grasa subcutánea, menos masa muscular generando calor al remar y pasan más tiempo mojados en la orilla entrando y saliendo entre olas.",
+        "Por eso, si dudas entre comprar un <a href=\"/mejores-trajes-neopreno-surf/\">traje de neopreno de surf</a> de 2 mm o un 3/2 mm para verano en el Atlántico, elige siempre el 3/2 mm largo (protege también rodillas y codos de rozaduras). Y si surfean entre octubre y mayo en aguas de 12–16 °C, da el salto a un 4/3 mm GBS acompañado de unos <a href=\"/mejores-escarpines-neopreno-surf/\">escarpines de neopreno</a>."
+      ]
+    },
+    {
+      "id": "back-zip-vs-chest-zip-en-ninos",
+      "heading": "Cremallera trasera (Back Zip) vs frontal (Chest Zip) según la edad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque en adultos recomendamos trajes sin cremallera trasera como el <a href=\"/oneill-hyperfreak-chest-zip/\">O'Neill Hyperfreak Chest Zip</a> o el <a href=\"/rip-curl-dawn-patrol-4-3/\">Rip Curl Dawn Patrol 4/3</a> por su estanqueidad, en niños menores de 10 o 11 años el Back Zip es casi siempre mejor opción.",
+        "Un niño cansado y con frío tras salir del agua suele agobiarse intentando sacar el hombro por la abertura estrecha de un Chest Zip. Con Back Zip, abres la espalda entera en dos segundos y el traje sale sin tirones. A partir de los 12 años, si ya surfean con autonomía en invierno, el Chest Zip sí les aporta un plus térmico claro."
+      ],
+      "callout": {
+        "label": "La Tentación de Comprar 2 Tallas Más",
+        "text": "Es comprensible querer que el neopreno le dure tres veranos, pero comprar un traje dos tallas grande es tirar el dinero: entrará agua fría por el cuello y las muñecas en cada ola, formará bolsas que pesan y le quitará las ganas de volver al agua."
+      }
+    },
+    {
+      "id": "como-acertar-la-talla-infantil",
+      "heading": "Cómo acertar la talla por altura y peso (y no solo por edad)",
+      "level": 2,
+      "paragraphs": [
+        "Las etiquetas de talla infantil (6, 8, 10, 12, 14, 16) corresponden aproximadamente a la edad, pero dos niños de 10 años pueden medir 15 cm y pesar 12 kg de diferencia. Ignora la edad del etiquetado y mide altura y peso exactos antes de pedir en Amazon.",
+        "Si el niño está justo en el límite superior de una talla, sube una talla (como máximo un margen de 3–4 cm de largo en tobillos que se puede doblar un dedo hacia dentro), siempre que el pecho y la cintura sigan quedando ceñidos sin bolsas."
+      ],
+      "bullets": [
+        "Talla 6: ~115–122 cm y 20–24 kg.",
+        "Talla 8: ~125–133 cm y 24–30 kg.",
+        "Talla 10: ~135–143 cm y 30–36 kg.",
+        "Talla 12: ~145–153 cm y 36–43 kg.",
+        "Talla 14: ~155–163 cm y 43–51 kg.",
+        "Talla 16: ~165–172 cm y 51–58 kg (ya cerca de talla XS/S adulto)."
+      ]
+    },
+    {
+      "id": "trucos-para-vestirlos-y-cuidar-el-traje",
+      "heading": "Trucos rápidos para ponerles el neopreno sin peleas y cuidarlo",
+      "level": 2,
+      "paragraphs": [
+        "Si el traje está ligeramente húmedo o al niño le cuesta pasar el pie por el tobillo, coloca una bolsa de plástico fina (o unos calcetines viejos) sobre el pie antes de meter la pierna: resbalará hasta arriba en dos segundos. Al llegar a casa, aclara el traje con agua dulce fría para quitar la arena de la cremallera y sécalo a la sombra por el revés."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo elegir según la frecuencia de baño",
+    "paragraphs": [
+      "Para campamentos de verano, vacaciones y baños ocasionales entre mayo y septiembre, el O'Neill Reactor-2 Youth 3/2 mm (o Quiksilver/Roxy Prologue 3/2) ofrece todo lo necesario por unos 90–110 €.",
+      "Para niños que van a escuela de surf todo el año en el norte o sur frío, merece la pena invertir en un Rip Curl Dawn Patrol Junior 4/3 mm con costuras GBS para que disfruten del agua sin tiritar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Conviene comprar un traje corto (shorty) o largo 3/2 para niños en verano?",
+      "answer": "Casi siempre conviene el traje largo 3/2 mm. Además de proteger del viento, cubre las rodillas y los codos, evitando quemaduras solares y rozaduras contra la parafina y la tabla blanda."
+    },
+    {
+      "question": "¿A partir de qué edad pueden usar neopreno Chest Zip?",
+      "answer": "Suele ser cómodo a partir de los 11–12 años, cuando ya tienen fuerza en los brazos y paciencia para ponerse y quitarse el panel del pecho sin ayuda."
+    },
+    {
+      "question": "¿Cuánto suele durar un neopreno infantil antes de quedarse pequeño?",
+      "answer": "Con un crecimiento normal, un traje bien elegido suele servir entre 1 y 2 temporadas completas (unos 12 a 18 meses)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-escarpines-neopreno-surf",
+    "mejores-trajes-neopreno-surf",
+    "oneill-hyperfreak-chest-zip",
+    "rip-curl-dawn-patrol-4-3"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 132,
+  "slug": "quillas-para-olas-pequenas-vs-olas-grandes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Qué Quillas Montar en Olas Pequeñas vs Marejadas Potentes",
+  "metaDescription": "Cómo adaptar el tamaño, rake (inclinación), foil y rigidez de tus quillas según el tamaño de la ola: por qué cambiar de quillas transforma tu tabla.",
+  "primaryKeyword": "quillas olas pequenas vs grandes",
+  "secondaryKeywords": [
+    "quillas olas pequenas vs grandes amazon",
+    "quillas olas pequenas vs grandes espana",
+    "quillas olas pequenas vs grandes latinoamerica",
+    "guia practica quillas olas pequenas vs grandes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"quillas olas pequenas vs grandes\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Selección Técnica de Quillas",
+    "skillLevel": "Intermedio y Avanzado",
+    "waveOrTempRange": "Olas Pequeñas (< 1 m) vs Marejadas (+1,8 m)",
+    "systemOrMaterial": "Honeycomb / Flex (Pequeñas) vs Fibra Sólida / Carbono (Grandes)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En olas pequeñas y con poca fuerza conviene montar quillas con mayor superficie (o configuración Quad/Twin), menor inclinación (rake bajo), perfil plano o foil interior que genere sustentación y construcción ligera con algo de flex (como Honeycomb) para acelerar al mínimo bombeo. En olas grandes y potentes necesitas quillas más rígidas (Performance Glass o carbono), mayor rake (inclinación hacia atrás) y un área firme que aporte agarre y control a alta velocidad.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos recomendados según el tamaño y la fuerza del mar",
+    "headers": [
+      "Parámetro de la Quilla",
+      "Olas Pequeñas / Fofas (< 1 m)",
+      "Olas Medianas (1 – 1,8 m)",
+      "Marejadas Potentes (> 1,8 m)"
+    ],
+    "rows": [
+      [
+        "Configuración ideal",
+        "Quad o Twin (menos arrastre) / Thruster ligero",
+        "Thruster estándar (3 quillas)",
+        "Thruster firme o Quad con quillas grandes"
+      ],
+      [
+        "Construcción / Rigidez",
+        "Honeycomb / Neo Glass (más flex y ligereza)",
+        "Performance Core (PC) equilibrado",
+        "Performance Glass (PG) o Carbono (máxima rigidez)"
+      ],
+      [
+        "Rake (inclinación atrás)",
+        "Bajo / vertical (pivote rápido en poco espacio)",
+        "Medio (plantilla neutral tipo Performer)",
+        "Alto / inclinado (giros amplios y estables)"
+      ],
+      [
+        "Talla respecto a tu peso",
+        "Tu talla o una talla más grande en cola ancha",
+        "Tu talla exacta según peso",
+        "Tu talla o ligeramente más firme para no derrapar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Performer Performance Core (PC)",
+      "badge": "Para Olas Pequeñas y Diarias",
+      "bestFor": "Generar velocidad fácil y mantener fluidez en olas pequeñas y medianas de playa",
+      "priceRange": "105–125 € / $",
+      "keySpecs": [
+        "Construcción Performance Core (núcleo ligero de espuma hexagonal)",
+        "Inside Foil Technology (IFT) para mejorar la sustentación lateral",
+        "Rake equilibrado (33.7°) muy ágil en secciones cortas"
+      ],
+      "pros": [
+        "Acelera con suavidad desde el primer bombeo",
+        "Muy predecible tanto en beach breaks flojos como en paredes ordenadas"
+      ],
+      "cons": [
+        "En tubos muy pesados o bajadas rápidas a máxima velocidad tiene menos mordida que una plantilla rígida de fibra sólida",
+        "Precio de gama alta"
+      ],
+      "analysis": "Como vimos en nuestra reseña de las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer Thruster</a>, son el punto de referencia para olas diarias de medio metro a metro y medio: su núcleo PC aporta la flexión viva necesaria para que la tabla no se quede muerta en las secciones planas.",
+      "queryES": "FCS II Performer PC quillas",
+      "queryUS": "FCS II Performer PC thruster fins"
+    },
+    {
+      "name": "FCS II Accelerator Performance Core / PG",
+      "badge": "Para Olas Potentes",
+      "bestFor": "Control, agarre y velocidad en olas rápidas, huecas o días de marejada seria",
+      "priceRange": "110–130 € / $",
+      "keySpecs": [
+        "Plantilla Oversized All-Around con punta más llena para máximo agarre",
+        "Diseñada para soportar giros a alta velocidad en olas críticas",
+        "Disponible en PC y PC Carbon / Performance Glass"
+      ],
+      "pros": [
+        "Sujeta la cola con firmeza cuando la ola coge fuerza y pendiente",
+        "Inspira mucha confianza en el bottom turn de días grandes"
+      ],
+      "cons": [
+        "En días muy pequeños y fofos pueden sentirse algo lentas o rígidas si pesas poco",
+        "Exigen algo más de pierna para hacerlas girar en espacio corto"
+      ],
+      "analysis": "Cuando el periodo sube de 14 segundos y las series pasan del metro y medio, unas quillas demasiado blandas empiezan a vibrar o perder el canto en mitad de la bajada. Las <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a> aportan ese extra de área y sujeción en la cola para atacar secciones críticas sin que la tabla derrape.",
+      "queryES": "FCS II Accelerator PC quillas",
+      "queryUS": "FCS II Accelerator PC thruster fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambiar-quillas-segun-tamano",
+      "heading": "Por qué cambiar de quillas cambia tu tabla más de lo que crees",
+      "level": 2,
+      "paragraphs": [
+        "Muchos surfistas montan un juego de quillas el día que compran la tabla y no lo vuelven a tocar en cinco años. Sin embargo, las quillas son la suspensión y los neumáticos de tu tabla: en olas pequeñas necesitas velocidad gratuita y giro rápido; en olas grandes ya tienes toda la velocidad que te regala la propia pendiente y lo que necesitas es control y tracción.",
+        "Entender tres variables —rigidez del material, inclinación (rake) y superficie— te permite adaptar una misma tabla a condiciones muy distintas sin tener que comprar una tabla nueva para cada parte de olas."
+      ]
+    },
+    {
+      "id": "que-buscar-en-olas-pequenas-y-fofas",
+      "heading": "Olas pequeñas (< 1 metro): busca flex, ligereza y perfil recto",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la ola es baja y tiene poca fuerza, tu principal enemigo es el arrastre (drag). Una quilla muy inclinada hacia atrás o demasiado rígida exige mucha presión del pie trasero para girar y frena la tabla al pasar por secciones planas.",
+        "Para esos días busca quillas con núcleo Honeycomb o Performance Core (ligeras y con algo de flexión elástica que proyecta la tabla al salir del giro), un ángulo más vertical (rake bajo) para pivotar rápido en una pared corta y, si tu tabla tiene 5 cajas, prueba a pasar de Thruster a Quad para liberar la cola y ganar velocidad extra."
+      ],
+      "bullets": [
+        "Material recomendado: Honeycomb, Neo Glass o Performance Core",
+        "Configuración: Quad o Twin en días muy fofos; Thruster vertical (tipo Reactor/Performer) en beach breaks rápidos pequeños",
+        "Foil lateral: un foil cóncavo interior (inside foil) genera sustentación extra a baja velocidad"
+      ]
+    },
+    {
+      "id": "que-buscar-en-olas-grandes-y-potentes",
+      "heading": "Marejadas potentes (+1,8 metros): rigidez, rake alto y sujeción",
+      "level": 2,
+      "paragraphs": [
+        "En una ola potente con mucho periodo, bajas la pendiente a gran velocidad. Si llevas quillas muy flexibles o pequeñas, al apoyar el canto en el bottom turn la quilla doblará demasiado y notarás que la cola pierde agarre (spin-out) justo cuando más estabilidad necesitas.",
+        "En marejadas fuertes manda la rigidez: materiales como Performance Glass (fibra de vidrio sólida) o refuerzos de carbono en la base mantienen el perfil exacto bajo cargas extremas. Además, una quilla con mayor rake (inclinada hacia atrás, estilo Carver o Accelerator) dibuja arcos más largos, suaves y controlados en paredes grandes. Puedes repasar las opciones de ambos sistemas en nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf</a> y comprobar las diferencias entre cajas en <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a>."
+      ],
+      "callout": {
+        "label": "Truco Económico de Ajuste",
+        "text": "Si surfeas casi siempre con Thruster en olas medianas y llega un día grande, no hace falta cambiar todo el juego: a veces basta con sustituir solo la quilla central por una ligeramente más pequeña para soltar un poco, o subir a una central más rígida de fibra sólida para ganar aplomo."
+      }
+    },
+    {
+      "id": "como-influye-tu-peso-en-esta-ecuacion",
+      "heading": "El factor peso: cuándo subir o bajar de talla según el mar",
+      "level": 2,
+      "paragraphs": [
+        "La talla de quilla (S, M, L) va ligada primero a tu peso corporal, pero el tamaño de la ola también modula esa elección. Un surfista de 75 kg (talla M estándar) puede bajar a una talla S o M ligera si surfea una shortboard estrecha en olas muy pequeñas y quiere máxima agilidad.",
+        "Al revés, ese mismo surfista de 75 kg en un día de olas potentes de dos metros agradecerá montar una talla M rígida (fibra/carbono) o incluso una talla L en tablas con cola ancha para asegurar que los cantos muerden la pared sin resbalar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar un quiver de dos juegos de quillas inteligente",
+    "paragraphs": [
+      "No necesitas diez juegos de quillas en el cajón. Con dos juegos bien elegidos cubres el 95% de los baños del año: un juego todoterreno ligero en Honeycomb o Performance Core para días pequeños y diarios, y un juego más firme (con más área o refuerzo de fibra/carbono) para los días de marejada potente.",
+      "Antes de comprar, verifica siempre si tus cajas son FCS II, FCS I o Futures para no equivocarte de base."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué las quillas Quad van mejor en olas pequeñas?",
+      "answer": "Al eliminar la quilla central, desaparece el freno que genera justo en el eje de la cola. El agua fluye limpia entre las dos parejas de quillas laterales, generando más velocidad y sustentación en olas flojas."
+    },
+    {
+      "question": "¿Qué pasa si monto quillas demasiado pequeñas en olas grandes?",
+      "answer": "Notarás la tabla nerviosa, inestable en la bajada y con tendencia a que la cola derrape (spin-out) cuando aprietas el giro en el bottom turn."
+    },
+    {
+      "question": "¿Qué material de quilla es mejor para empezar?",
+      "answer": "Si estás empezando con tabla rígida, unas quillas de composite/nylon o Honeycomb económico son ideales por precio y durabilidad; cuando empieces a correr la pared con fluidez, notarás un salto claro al pasar a fibra de vidrio o Performance Core."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

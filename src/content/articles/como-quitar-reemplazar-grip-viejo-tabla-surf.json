@@ -1,0 +1,191 @@
+{
+  "id": 118,
+  "slug": "como-quitar-reemplazar-grip-viejo-tabla-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "inventos-leashes-grips",
+  "title": "Cómo Quitar un Grip Viejo y Limpiar el Pegamento sin Dañar la Fibra",
+  "metaDescription": "Guía paso a paso para despegar un tail pad viejo, eliminar los restos de adhesivo 3M sin quemar la resina y pegar un grip nuevo con agarre perfecto.",
+  "primaryKeyword": "como quitar grip tabla surf",
+  "secondaryKeywords": [
+    "como quitar grip tabla surf amazon",
+    "como quitar grip tabla surf espana",
+    "como quitar grip tabla surf latinoamerica",
+    "guia practica como quitar grip tabla surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como quitar grip tabla surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Mantenimiento y Tracción de Tabla",
+    "skillLevel": "Todos los Niveles",
+    "waveOrTempRange": "Tablas PU, Epoxy/EPS y Softboards",
+    "systemOrMaterial": "Adhesivo 3M + Disolvente Suave / Calor Controlado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar un grip viejo sin dañar la tabla debes calentar ligeramente la espuma con un secador de pelo a potencia media para reblandecer el adhesivo, despegar las piezas tirando despacio en ángulo raso y limpiar los restos de pegamento con un paño impregnado en aguarrás mineral, alcohol isopropílico o quitapegamentos cítrico. Nunca uses cuchillas metálicas ni acetona pura sobre tablas epoxy.",
+  "comparisonTable": {
+    "caption": "Productos seguros y prohibidos para limpiar restos de adhesivo 3M en tablas de surf",
+    "headers": [
+      "Producto / Herramienta",
+      "Apto para Poliéster (PU)",
+      "Apto para Epoxy (EPS)",
+      "Eficacia sobre Adhesivo 3M"
+    ],
+    "rows": [
+      [
+        "Secador de pelo + rasqueta plástica",
+        "Sí (con calor moderado)",
+        "Sí (sin sobrecalentar)",
+        "Alta para levantar la espuma EVA"
+      ],
+      [
+        "Disolvente cítrico (Goo Gone / similar)",
+        "Sí",
+        "Sí",
+        "Muy alta, disuelve la goma sin atacar resina"
+      ],
+      [
+        "Alcohol isopropílico",
+        "Sí",
+        "Sí",
+        "Media-alta, ideal para el desengrasado final"
+      ],
+      [
+        "Acetona pura o disolvente universal",
+        "Con precaución",
+        "NO (puede dañar resina/EPS si hay fisura)",
+        "Rápida, pero riesgosa para el laminado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dakine Bruce Irons Pro Traction Pad",
+      "badge": "Reemplazo de Referencia",
+      "bestFor": "Sustituir un grip desgastado con un pad de 5 piezas de arco alto y kick tail pronunciado",
+      "priceRange": "42–52 € / $",
+      "keySpecs": [
+        "Diseño de 5 piezas adaptable a distintos anchos de cola",
+        "Arco central de 7 mm y kick tail vertical de 25 mm",
+        "Adhesivo 3M de grado marino de alta fijación"
+      ],
+      "pros": [
+        "Adhesivo 3M que no se levanta por las esquinas si la superficie está bien limpia",
+        "Espuma EVA duradera que mantiene el agarre tras decenas de baños"
+      ],
+      "cons": [
+        "El arco de 7 mm puede resultar alto si prefieres pads completamente planos",
+        "Requiere medir bien el espaciado entre sus 5 piezas al pegarlo"
+      ],
+      "analysis": "Cuando te tomas el trabajo de retirar un grip viejo y dejar la cola impecable, merece la pena instalar un reemplazo que no vuelva a despegarse al tercer baño. El Dakine Bruce Irons Pro Pad utiliza espuma EVA Positraction y pegamento original 3M de grado marino, lo que garantiza una unión duradera siempre que hayas eliminado por completo la parafina y los restos de disolvente antes de pegarlo.",
+      "queryES": "Dakine Bruce Irons Pro Pad grip surf",
+      "queryUS": "Dakine Bruce Irons Pro traction pad"
+    },
+    {
+      "name": "Gorilla Grip Skinny / Jane Traction Pad",
+      "badge": "Alternativa Ligera",
+      "bestFor": "Tablas de cantos finos o surfistas que prefieren un pad de 3 piezas con perfil bajo",
+      "priceRange": "38–48 € / $",
+      "keySpecs": [
+        "Espuma EVA ultraligera con ranuras de tracción variadas",
+        "Adhesivo industrial de alta resistencia al agua salada",
+        "Formato clásico de 3 piezas fácil de alinear"
+      ],
+      "pros": [
+        "Sensación muy directa de la tabla bajo el pie trasero",
+        "Instalación rápida en colas squash, round o swallow"
+      ],
+      "cons": [
+        "Menos acolchado bajo el talón en aterrizajes fuertes",
+        "Los colores claros muestran más la suciedad de la parafina"
+      ],
+      "analysis": "Si prefieres sentir al máximo el canto de la tabla sin un arco grueso bajo el puente del pie, Gorilla Grip ofrece una de las espumas más adherentes del mercado en formato de tres piezas, ideal para completar el cambio tras limpiar la cola.",
+      "queryES": "Gorilla Grip surf traction pad",
+      "queryUS": "Gorilla Grip surfboard traction pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-toca-cambiar-el-grip",
+      "heading": "Cuándo merece la pena cambiar un grip viejo",
+      "level": 2,
+      "paragraphs": [
+        "Un buen tail pad suele durar entre dos y cuatro años, pero llega un momento en que la espuma EVA se aplasta, pierde sus relieves de tracción o empieza a despegarse por las puntas dejando entrar arena y agua salada debajo. Si notas que el pie trasero resbala al empujar en el bottom turn o que la pieza trasera baila al apoyarte, es momento de cambiarlo.",
+        "También es muy habitual retirar un grip mal colocado en una tabla de segunda mano (por ejemplo, pegado demasiado adelantado respecto a la quilla trasera) para recolocar uno nuevo en la posición correcta."
+      ]
+    },
+    {
+      "id": "herramientas-seguras-para-despegar",
+      "heading": "Paso a paso para despegar el grip sin arrancar fibra ni pintura",
+      "level": 2,
+      "paragraphs": [
+        "El mayor riesgo al tirar en frío de un adhesivo 3M viejo es levantar alguna capa superficial de pintura o astillar el glaseado fino de una tabla ligera de competición. La paciencia y el calor suave son tus mejores aliados."
+      ],
+      "bullets": [
+        "1. Calienta por secciones: pasa un secador de pelo a temperatura media durante 20–30 segundos a unos 10 cm de una esquina del pad. No uses decapador industrial ni dejes la tabla al sol hirviendo.",
+        "2. Levanta una esquina con plástico: introduce con suavidad un peine de parafina, una tarjeta de crédito vieja o una rasqueta de plástico bajo el borde.",
+        "3. Tira despacio y en ángulo raso: en lugar de tirar hacia arriba en vertical, dobla el pad hacia atrás paralelo a la tabla mientras aplicas aire templado justo en la línea de despegue.",
+        "4. Retira los restos de goma: la espuma saldrá, pero quedará una película pegajosa gris o transparente sobre la fibra."
+      ],
+      "callout": {
+        "label": "Precaución con la Resina",
+        "text": "Nunca utilices un cúter, espátula metálica ni estropajo verde abrasivo sobre el laminado: rayarás el hot coat de la tabla y crearás microvías por donde entrará humedad."
+      }
+    },
+    {
+      "id": "como-limpiar-pegamento-sin-danar-fibra",
+      "heading": "Cómo eliminar el pegamento residual paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Con el pad fuera, empapa un trapo de algodón limpio o papel resistente en aguarrás mineral (white spirit) o en un quitapegamentos cítrico suave. Extiéndelo sobre el residuo de cola y déjalo actuar dos minutos para que ablande el adhesivo.",
+        "Después, ve arrastrando el pegamento hecho bolitas con la tarjeta de plástico y limpia con otro paño seco. Una vez que no quede ningún rastro pegajoso, realiza una pasada final con alcohol isopropílico para eliminar cualquier resto graso del disolvente; de lo contrario, el grip nuevo no pegará bien. Puedes revisar más opciones de pads en nuestra guía de <a href=\"/mejores-grips-traccion-tabla-surf/\">mejores grips de tracción</a> o ver el análisis del <a href=\"/dakine-bruce-irons-pro-pad/\">Dakine Bruce Irons Pro Pad</a>."
+      ]
+    },
+    {
+      "id": "preparar-y-pegar-el-nuevo-pad",
+      "heading": "Cómo alinear y fijar el grip nuevo para que no se levante",
+      "level": 2,
+      "paragraphs": [
+        "Antes de retirar el papel protector del nuevo grip, preséntalo sobre la cola seca. La regla técnica estándar es colocar el borde trasero del pad justo por encima o unos 2 cm por delante del tapón del invento (leash plug), asegurándote de que la parte trasera del pie quede alineada sobre la quilla central.",
+        "Pega primero la pieza central presionando del centro hacia los bordes para no atrapar burbujas de aire, y después las laterales dejando entre 0,5 y 1 cm de separación si es de tres piezas. Deja reposar la tabla 24 horas en un lugar seco antes de entrar al agua. Aprovecha también para revisar el estado de tu cuerda en nuestra guía de <a href=\"/mejores-inventos-leashes-surf/\">mejores inventos de surf</a> o en la reseña del <a href=\"/dakine-kainui-team-leash/\">Dakine Kainui Team Leash</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el grip de reemplazo",
+    "paragraphs": [
+      "Mide el ancho de la cola de tu tabla a unos 10 cm de la punta trasera: si tienes un fish o una tabla con tail muy ancho (swallow o round amplio), un grip de 3 o 5 piezas te permite abrir ligeramente las alas laterales para cubrir más superficie útil.",
+      "Si tu tabla tiene un tail estrecho tipo pin o squash clásico, un grip de 3 piezas compacto evitará que los bordes queden colgando sobre el canto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar acetona para quitar el pegamento del grip?",
+      "answer": "En tablas de poliéster (PU) sin grietas puede usarse con mucha moderación, pero es desaconsejable en tablas de Epoxy (EPS) o si hay cualquier toque cercano, porque la acetona puede dañar el núcleo y amarillear el acabado. El alcohol isopropílico o un limpiador cítrico son mucho más seguros."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar tras pegar el grip nuevo?",
+      "answer": "Espera un mínimo de 24 horas a temperatura ambiente antes de meter la tabla al mar para que el adhesivo 3M alcance su máxima fuerza de curado."
+    },
+    {
+      "question": "¿Se puede reutilizar un grip viejo que se ha despegado?",
+      "answer": "No suele merecer la pena si ha estado en contacto con agua salada y arena, aunque si solo se levantó una esquina pequeña puedes limpiarla, secarla bien y pegarla con un poco de adhesivo de contacto flexible."
+    }
+  ],
+  "relatedSlugs": [
+    "dakine-kainui-team-leash",
+    "mejores-grips-traccion-tabla-surf",
+    "mejores-inventos-leashes-surf",
+    "dakine-bruce-irons-pro-pad"
+  ]
+}

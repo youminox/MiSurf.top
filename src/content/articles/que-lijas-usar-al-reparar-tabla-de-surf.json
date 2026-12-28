@@ -1,0 +1,205 @@
+{
+  "id": 232,
+  "slug": "que-lijas-usar-al-reparar-tabla-de-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "Guía de Granos de Lija al Agua para Reparar Tablas de Surf",
+  "metaDescription": "Secuencia exacta desde grano 80/120 para desbastar hasta 320/600 al agua para conseguir un acabado suave igual al laminado original.",
+  "primaryKeyword": "que lijas usar reparar tabla surf",
+  "secondaryKeywords": [
+    "que lijas usar reparar tabla surf amazon",
+    "que lijas usar reparar tabla surf espana",
+    "que lijas usar reparar tabla surf latinoamerica",
+    "guia practica que lijas usar reparar tabla surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"que lijas usar reparar tabla surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Solarez UV Cure Epoxy Kit",
+    "Surtido Lijas al Agua 80 a 2000"
+  ],
+  "surfSpecBadge": {
+    "category": "Reparación y Acabado de Tablas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Compatible con resina Epoxi (EPS) y Poliéster (PU)",
+    "systemOrMaterial": "Carburo de silicio al agua (granos 80 a 1000)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1401,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reparar una tabla de surf con acabado profesional usa una secuencia progresiva de lija al agua de carburo de silicio: grano 80 o 120 en seco para abrir el golpe y desbastar el exceso de resina curada, grano 180–240 para nivelar con el laminado sin comerse la fibra sana y grano 320–600 en húmedo para igualar el tacto mate o satinado original.",
+  "comparisonTable": {
+    "caption": "Secuencia exacta de granos de lija según la fase de reparación de la tabla",
+    "headers": [
+      "Grano de Lija",
+      "En Seco o al Agua",
+      "Función en la Reparación",
+      "Precaución Clave"
+    ],
+    "rows": [
+      [
+        "80 – 100",
+        "En seco (con taco)",
+        "Preparar el golpe antes de resinar y rebajar bultos gruesos de resina",
+        "Nunca tocar el laminado sano alrededor del parche"
+      ],
+      [
+        "120 – 150",
+        "En seco",
+        "Dar forma al canto (rail) o a la cola tras curar la masilla/resina",
+        "Usar movimientos largos siguiendo la curva del canto"
+      ],
+      [
+        "180 – 240",
+        "Seco o húmedo suave",
+        "Nivelar el borde del parche con la superficie de la tabla",
+        "Parar en cuanto desaparezca el escalón al tacto"
+      ],
+      [
+        "320 – 400",
+        "Al agua (siempre mojada)",
+        "Borrar rayas del grano 240 y dejar acabado mate/satinado estándar",
+        "Limpiar el polvillo blanco con agua con frecuencia"
+      ],
+      [
+        "600 – 1200",
+        "Al agua",
+        "Solo en tablas con acabado brillo (gloss polish) antes de pulir",
+        "Innecesario en tablas mate (sanded finish)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Solarez UV Cure Epoxy & Polyester Repair Kit",
+      "badge": "Kit Más Práctico",
+      "bestFor": "Arreglos rápidos en minutos en casa o de viaje con lija incluida de arranque",
+      "priceRange": "18–26 € / $",
+      "keySpecs": [
+        "Resina reforzada con fibra de vidrio picada de curado UV",
+        "Curado completo en 3 minutos bajo luz solar directa",
+        "Incluye almohadilla de lijado de doble grano (60/240)",
+        "Versiones específicas para Epoxi (EPS) y Poliéster (PU)"
+      ],
+      "pros": [
+        "Permite salir al agua en menos de 15 minutos tras detectar un toque",
+        "No requiere mezclar catalizador si el sol es directo",
+        "La versión Epoxy es segura para cualquier tabla sin derretir el foam"
+      ],
+      "cons": [
+        "La lija incluida se queda corta para un acabado fino por encima de grano 240",
+        "En días muy nublados tarda bastante más en curar por completo"
+      ],
+      "analysis": "Los tubos de Solarez son el estándar de emergencia para cualquier surfista porque combinan resina con fibra picada y curado ultravioleta en minutos. Sin embargo, la esponja abrasiva que traen de serie (habitualmente 60/240) solo sirve para desbastar y nivelar lo básico. Si acompañas tu kit Solarez con un surtido barato de lijas al agua de carburo de silicio (120, 240, 400 y 600), el arreglo pasará de parecer un pegote áspero a quedar integrado al tacto como salido de taller.",
+      "queryES": "solarez kit reparacion tabla surf",
+      "queryUS": "solarez surfboard repair kit"
+    },
+    {
+      "name": "Pack Surtido Lijas al Agua Carburo de Silicio (80 a 1000)",
+      "badge": "Complemento Obligatorio",
+      "bestFor": "Conseguir un acabado liso sin arañazos alrededor del arreglo",
+      "priceRange": "9–15 € / $",
+      "keySpecs": [
+        "Hojas de carburo de silicio resistentes al agua (wet & dry)",
+        "Rango completo desde grano 80 hasta 1000 o 2000",
+        "Soporte de papel látex flexible que se adapta a cantos curvos",
+        "Apto para resinas epoxi, poliéster y barnices"
+      ],
+      "pros": [
+        "Cuesta menos de 15 euros y da para decenas de reparaciones",
+        "Evita que el polvillo de fibra de vidrio se disperse al lijar en húmedo",
+        "Permite igualar el acabado mate (320/400) o brillo (800/1200)"
+      ],
+      "cons": [
+        "Si lijas sin taco en zonas planas puedes marcar surcos con la presión de los dedos",
+        "El grano 80 se embota rápido si la resina no ha curado del todo"
+      ],
+      "analysis": "Comprar un surtido completo de lijas al agua de carburo de silicio te da el control total sobre el acabado de cualquier arreglo. A diferencia de las lijas amarillas de madera para carpintería, el carburo de silicio negro no se deshace al mojarlo y corta la resina curada con mucha limpieza, evitando levantar la fibra sana alrededor del parche.",
+      "queryES": "pack lijas al agua carburo silicio surtido",
+      "queryUS": "wet dry sandpaper assortment silicon carbide"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-lija-seco-y-al-agua",
+      "heading": "Por qué usar lijas al agua de carburo de silicio y no lija de madera",
+      "level": 2,
+      "paragraphs": [
+        "La lija marrón o roja de ferretería (óxido de aluminio para madera) está pensada para trabajar en seco, su grano se embota enseguida con el polvillo blanco de la resina y su papel rígido marca surcos profundos en los cantos curvos de la tabla. Para reparar tablas necesitas hojas flexibles de carburo de silicio negras o grises etiquetadas como \"al agua\" o \"wet & dry\".",
+        "Trabajar en húmedo a partir del grano 240 cumple dos funciones: evita que respires polvo fino de fibra de vidrio y lubrica el corte para dejar una superficie sedosa sin rayas visibles."
+      ]
+    },
+    {
+      "id": "secuencia-paso-a-paso",
+      "heading": "La secuencia exacta de granos desde la preparación hasta el pulido",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar resina de uno de los <a href=\"/kits-reparacion-tablas-surf-solarez/\">kits de reparación de tablas de surf</a>, limpia el golpe retirando esquirlas sueltas y pasa una lija de grano 80 o 120 por los bordes de la grieta para abrir poro y asegurar que el parche agarre mecánicamente. Rodea la zona con cinta de carrocero para proteger la pintura o el laminado sano.",
+        "Una vez aplicada y curada la resina (asegúrate primero de respetar las diferencias entre <a href=\"/solarez-epoxy-vs-polyester/\">resina epoxi vs poliéster</a> para no fundir un núcleo EPS), sigue este orden:"
+      ],
+      "bullets": [
+        "Grano 80 o 120 en seco: solo si quedó un bulto alto de resina. Lija únicamente sobre el parche, nunca sobre la tabla sana.",
+        "Grano 180 o 240: retira la cinta de carrocero y nivela la transición entre la resina nueva y el laminado original usando un taco blando de goma o espuma.",
+        "Grano 320 al agua: moja la tabla y la lija con un pulverizador o cubo. Haz pasadas suaves en círculos amplios para borrar las marcas del 240.",
+        "Grano 400–600 al agua: acabado final para el 90 % de las tablas modernas mate (sanded finish). Solo sube a 800–1200 si tu tabla es un longboard o retro con acabado brillo espejo."
+      ]
+    },
+    {
+      "id": "truco-del-taco-y-cantos",
+      "heading": "Cómo lijar cantos (rails) sin dejar planos ni comerse la fibra",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al lijar a mano sin experiencia es presionar con las yemas de los dedos sobre un punto concreto: eso crea depresiones irregulares y acaba perforando la capa de fibra de vidrio que rodea el arreglo (lo que los shapers llaman \"quemar la tela\").",
+        "En superficies planas del deck o del bottom, envuelve la lija alrededor de un taco semirrígido de corcho o goma EVA. En los cantos redondeados, sujeta la hoja con ambas manos como si lustraras un zapato y realiza pasadas largas siguiendo la curva natural del rail sin detenerte en un punto."
+      ],
+      "callout": {
+        "label": "Señal de Alarma al Lijar",
+        "text": "Si ves aparecer un patrón cuadriculado blanco (la textura de la malla de fibra de vidrio) alrededor del parche, detente al instante: has atravesado la capa superficial de resina (hot coat) y necesitas dar una capa fina de sellado encima."
+      }
+    },
+    {
+      "id": "seguridad-al-lijar",
+      "heading": "Protección básica: mascarilla y limpieza de parafina previa",
+      "level": 2,
+      "paragraphs": [
+        "Nunca empieces a lijar cerca de restos de <a href=\"/mejores-ceras-parafinas-surf/\">parafina de surf</a>. Si la lija toca la cera, se empasta al instante y traslada grasa al parche, impidiendo cualquier capa extra de resina. Retira la cera con un peine y limpia la zona con un poco de alcohol o disolvente suave antes de empezar.",
+        "Además, incluso en reparaciones pequeñas en el balcón o garaje, ponte una mascarilla FFP2 y gafas de protección cuando trabajes en seco con granos 80–180: el polvo de fibra de vidrio y resina curada es muy irritante para las vías respiratorias y la piel."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit básico de lijas conviene tener siempre en casa",
+    "paragraphs": [
+      "No necesitas comprar paquetes industriales de 50 hojas de cada número. Con tener 2 hojas de grano 120, 2 de grano 240, 2 de grano 400 y 1 de grano 600 al agua dentro de una carpeta junto a tu tubo de resina, cubres prácticamente cualquier toque en cantos, punta o cola.",
+      "Corta cada hoja en cuartos o sextos con tijeras viejas antes de empezar: trabajarás con trozos manejables y aprovecharás mucho mejor cada pliego."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué grano de lija se deja el acabado mate normal de una tabla?",
+      "answer": "El acabado mate estándar de fábrica (sanded finish) se logra terminando con lija al agua de grano 320 o 400. A partir de 600 empieza a aparecer un ligero satinado."
+    },
+    {
+      "question": "¿Puedo lijar resina epoxi si todavía está un poco pegajosa al tacto?",
+      "answer": "No. Si está pegajosa es que no ha curado por completo (falta de sol en UV o mala proporción de mezcla en epoxi de dos componentes). Lijarla así solo embotará la lija y arrancará trozos del parche."
+    },
+    {
+      "question": "¿Hace falta pulir la tabla después de lijar con grano 400?",
+      "answer": "Solo si tu tabla tiene acabado brillo espejo (gloss polish). En el 90 % de las tablas actuales de acabado mate, el grano 400 al agua ya deja el deslizamiento y tacto definitivos."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-epoxy-vs-polyester"
+  ]
+}

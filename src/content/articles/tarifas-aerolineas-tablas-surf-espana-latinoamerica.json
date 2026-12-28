@@ -1,0 +1,207 @@
+{
+  "id": 74,
+  "slug": "tarifas-aerolineas-tablas-surf-espana-latinoamerica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-transporte-seguridad",
+  "title": "Equipaje de Surf en Aerolíneas de España y Latinoamérica: Qué Revisar",
+  "metaDescription": "Medidas máximas habituales, límites de peso de 23 a 32 kg y consejos para declarar material deportivo sin recargos sorpresa en el mostrador.",
+  "primaryKeyword": "tarifas aerolineas tablas surf",
+  "secondaryKeywords": [
+    "tarifas aerolineas tablas surf amazon",
+    "tarifas aerolineas tablas surf espana",
+    "tarifas aerolineas tablas surf latinoamerica",
+    "guia practica tarifas aerolineas tablas surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"tarifas aerolineas tablas surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Viajes de Surf y Equipaje Aéreo",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Peso 23–32 kg · Longitud máx. 200–300 cm según ruta",
+    "systemOrMaterial": "Funda Travel 10 mm + Protección de cantos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al volar con tablas de surf desde España o Latinoamérica debes revisar tres parámetros antes de comprar el billete: si la aerolínea permite incluir la funda dentro de tu franquicia de maleta facturada (como Iberia o LATAM en ciertas tarifas) o cobra suplemento deportivo fijo (como Vueling o Ryanair), el límite de peso por bulto (23 kg o 32 kg) y la longitud máxima admitida (habitualmente 200–277 cm; los longboards de 9'0\" suelen quedar fuera en aviones pequeños).",
+  "comparisonTable": {
+    "caption": "Criterios habituales de equipaje de surf en aerolíneas clave de España y Latinoamérica (verificar condiciones vigentes al reservar)",
+    "headers": [
+      "Aerolínea",
+      "Peso máximo habitual",
+      "Longitud máxima aprox.",
+      "Política típica y detalle clave"
+    ],
+    "rows": [
+      [
+        "Iberia",
+        "23 kg (hasta 32 kg con sobrecargo)",
+        "Hasta 200–250 cm (según avión)",
+        "En largo radio suele contar como pieza especial o franquicia según tarifa"
+      ],
+      [
+        "Vueling / Ryanair",
+        "20 kg (Ryanair) / 23 kg (Vueling)",
+        "200–277 cm (limitado en rutas cortas)",
+        "Suplemento deportivo específico por trayecto; reservar online siempre más barato"
+      ],
+      [
+        "Air Europa",
+        "23 kg",
+        "Hasta 250–300 cm en fuselaje ancho",
+        "Tarifa deportiva por trayecto en vuelos europeos y transoceánicos"
+      ],
+      [
+        "LATAM Airlines",
+        "23 kg (hasta 32 kg según ruta)",
+        "Hasta 300 cm lineales",
+        "Admite funda con hasta 2–3 tablas dentro del peso límite"
+      ],
+      [
+        "Avianca / Copa / Aeroméxico",
+        "23 kg estándar",
+        "203–292 cm lineales",
+        "Copa permite incluir equipo deportivo en franquicia en varias rutas; Avianca aplica tarifa especial"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS Travel 1 All Purpose Surfboard Cover (10 mm)",
+      "badge": "Funda Aérea Segura",
+      "bestFor": "Viajes en avión con una tabla (o Travel 2 / 3 para quiver completo) con protección real",
+      "category": "Funda de Viaje 10 mm",
+      "priceRange": "135–175 € / $",
+      "keySpecs": [
+        "Espuma de alta densidad de 10 mm en cuerpo y refuerzos extra en nose y tail",
+        "Cremallera PK marina anticorrosión con protección interna",
+        "Bolsillo interno de compresión y ventilación integrada",
+        "Correa ergonómica acolchada desmontable"
+      ],
+      "pros": [
+        "Absorbe impactos de cintas transportadoras y carga en bodega",
+        "Peso contenido para no consumir kilos de tu franquicia de 23 kg",
+        "Permite meter toallas o neopreno alrededor de los cantos como acolchado extra"
+      ],
+      "cons": [
+        "Más voluminosa de guardar en casa que una funda diaria de 5 mm",
+        "Solo admite una tabla (para 2 o 3 tablas elige la versión Travel 2 o Travel 3)"
+      ],
+      "analysis": "Facturar una tabla en una funda diaria fina es jugar a la ruleta rusa. La FCS Travel 1 con sus 10 mm de espuma densa y refuerzos en nariz y cola es el mínimo recomendable para cualquier vuelo internacional, ya sea hacia Canarias, Marruecos, Costa Rica o Perú. Su peso ligero ayuda a mantenerse por debajo de los 23 kg al añadir ropa y traje.",
+      "queryES": "FCS Travel 1 funda surf",
+      "queryUS": "FCS Travel 1 All Purpose Surfboard Cover"
+    },
+    {
+      "name": "Dakine Daylight Surfboard Bag (Uso en Destino)",
+      "badge": "Complemento en Destino",
+      "bestFor": "Llevarla dentro de la funda Travel grande para tener funda diaria ligera al llegar",
+      "category": "Funda Diaria Reflectante 6,5 mm",
+      "priceRange": "80–105 € / $",
+      "keySpecs": [
+        "Espuma de 6,5 mm ligera y flexible",
+        "Exterior blanco reflectante ideal para climas tropicales",
+        "Se aplana fácilmente dentro de una funda doble o triple",
+        "Cremallera resistente y bolsillo exterior para cera"
+      ],
+      "pros": [
+        "Añade una capa extra de 6,5 mm en el vuelo si metes la tabla dentro",
+        "En destino te evita cargar con la funda pesada de viaje en tuk-tuks o taxis",
+        "Protege del calor extremo en Latinoamérica y Canarias"
+      ],
+      "cons": [
+        "No debe facturarse sola sin refuerzos adicionales",
+        "Suma unos 1,5 kg al peso total de la funda de viaje"
+      ],
+      "analysis": "Un truco clásico de los surf trips es meter la tabla dentro de una <a href=\"/dakine-daylight-surfboard-bag/\">Dakine Daylight</a> y todo el conjunto dentro de una funda Travel doble: sumas protección extra durante el vuelo y, al llegar al destino, tienes una funda ligera y reflectante para moverte a diario por la playa.",
+      "queryES": "Dakine Daylight funda tabla surf",
+      "queryUS": "Dakine Daylight Surfboard Bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "politicas-peso-y-medidas",
+      "heading": "Los 3 filtros que debes mirar antes de comprar el billete",
+      "level": 2,
+      "paragraphs": [
+        "Las tarifas y condiciones de equipaje deportivo cambian con frecuencia, pero la estructura de cobro de todas las aerolíneas gira siempre en torno a tres puntos: la inclusión o no en tu franquicia, el peso máximo por bulto y la longitud total de la funda.",
+        "Muchas compañías de bajo coste (Vueling, Ryanair, Volotea o Viva Aerobus) aplican un suplemento fijo por trayecto que puede duplicarse si lo pagas en el mostrador en lugar de añadirlo online al hacer la reserva. Por su parte, aerolíneas de red como Iberia, LATAM o Copa pueden aceptar tu funda como parte de tu maleta facturada en determinadas rutas si no supera los 23 kg y las dimensiones límite."
+      ],
+      "bullets": [
+        "Peso límite estándar: 23 kg (50 lb). Pasar de 23 a 24 kg dispara recargos de sobrepeso de 60–100 € por tramo.",
+        "Longitud crítica: en vuelos regionales con aviones pequeños (ATR o Embraer), las bodegas limitan los bultos a 190–200 cm; un mid-length de 7'6\" o un longboard de 9'0\" puede ser rechazado en puerta.",
+        "Número de tablas: algunas aerolíneas especifican '1 tabla por funda', aunque en la práctica rara vez abren la funda si pesa menos de 23 kg; otras permiten explícitamente hasta 2 o 3 tablas en una sola bolsa."
+      ]
+    },
+    {
+      "id": "como-embalar-para-bodega",
+      "heading": "Cómo embalar la tabla para que sobreviva a la bodega",
+      "level": 2,
+      "paragraphs": [
+        "Da igual cuánto pagues en el mostrador: si no proteges bien el nose, el tail y los cantos, la tabla puede llegar partida. Empieza siempre por una de las <a href=\"/mejores-fundas-tablas-surf/\">mejores fundas de viaje (Travel de 10 mm)</a>, nunca una funda diaria fina sin refuerzo.",
+        "Desmonta siempre las quillas (guárdalas en su estuche en la maleta de mano o en el bolsillo interno) y cubre todos los cantos de la tabla con aislante de tuberías de espuma (coquillas de fontanería partidas por la mitad) fijadas con cinta de carrocero. Coloca cartón rígido o el traje de neopreno doblado en el nose y el tail, y no metas objetos duros como candados o botellas sueltas apretados contra el laminado."
+      ],
+      "callout": {
+        "label": "Consejo en Mostrador",
+        "text": "Haz fotos detalladas de tus tablas y de la funda cerrada justo antes de entregarla en el mostrador de equipajes especiales. Si sufres un daño en tránsito, debes abrir el parte de irregularidad (PIR) antes de salir de la zona de recogida de equipajes."
+      }
+    },
+    {
+      "id": "vuelos-conexion-y-destinos",
+      "heading": "Cuidado con las escalas entre aerolíneas distintas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los sustos más habituales al volar desde España hacia Latinoamérica (por ejemplo Madrid–Lima–Chicama o Madrid–San José–Nosara) ocurre cuando compras un billete combinado con dos aerolíneas diferentes o un tramo doméstico operado por avioneta.",
+        "Aunque la aerolínea transoceánica te haya permitido facturar una funda de 7'2\", la compañía local del último salto puede tener una puerta de bodega más estrecha o cobrarte una nueva tasa deportiva al re-facturar. Verifica siempre la política de equipaje especial de TODOS los operadores de tu itinerario."
+      ]
+    },
+    {
+      "id": "alquiler-vs-facturar-y-transporte-en-destino",
+      "heading": "Cuándo compensa facturar tu tabla y cuándo alquilar en destino",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas menos de 5 días con una aerolínea low-cost que cobra 65 € por trayecto (130 € ida y vuelta), a menudo sale más a cuenta alquilar una tabla decente en el destino que pagar el sobrecoste y asumir el riesgo de rotura. En cambio, para viajes de 10 días o más o cuando llevas tus tablas mágicas a un destino de olas perfectas, facturar compensa por comodidad y rendimiento.",
+        "Al llegar al aeropuerto de destino, si alquilas coche sin baca fija, recuerda llevar unas <a href=\"/mejores-bacas-blandas-coche-surf/\">bacas blandas plegables</a> en la maleta y repasar <a href=\"/como-atar-tablas-surf-techo-coche-sin-ruido/\">cómo atar las tablas al techo sin ruido</a> para evitar daños en carretera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist definitivo 48 horas antes de volar con tu tabla",
+    "paragraphs": [
+      "Reserva y paga el suplemento deportivo online al menos 48 horas antes del vuelo y guarda el recibo impreso o en el móvil. Pesa la funda completa en casa con una báscula de mano para asegurarte de que no supera los 22,5 kg.",
+      "Retira toda la parafina vieja si viajas a un destino tropical (se derrite dentro de la funda), quita las quillas, protege los cantos con espuma de tubería y coloca una etiqueta con tu teléfono y correo electrónico dentro y fuera de la funda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter ropa, neopreno y toallas dentro de la funda de surf?",
+      "answer": "Sí, de hecho es la mejor forma de añadir acolchado gratis alrededor de la cola y la nariz, siempre que no superes el límite de peso de 23 kg del bulto. Algunas aerolíneas piden declararlo solo como material deportivo, pero en la práctica casi todo el mundo aprovecha ese espacio."
+    },
+    {
+      "question": "¿Qué hago si mi tabla mide más de 200 cm y la aerolínea pone ese límite?",
+      "answer": "Llama directamente al servicio de atención al cliente de la aerolínea con tu código de reserva antes de volar para confirmar si la bodega del modelo de avión asignado admite esa longitud (muchos Airbus A320/Boeing 737 aceptan hasta 250–277 cm en la práctica)."
+    },
+    {
+      "question": "¿Es obligatorio quitar las quillas antes de facturar?",
+      "answer": "Sí, es prácticamente obligatorio para evitar que un golpe en la cinta transportadora arranque las cajas de quillas de cuajo, rompiendo el laminado de la tabla."
+    },
+    {
+      "question": "¿Cubre el seguro de viaje normal los daños en tablas de surf facturadas?",
+      "answer": "La mayoría de seguros básicos excluyen el equipamiento deportivo o ponen topes muy bajos por objeto. Si viajas con dos o tres tablas caras, revisa si tu seguro de viaje incluye cobertura específica de equipaje deportivo o contrata un anexo específico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bacas-blandas-coche-surf",
+    "mejores-fundas-tablas-surf",
+    "dakine-daylight-surfboard-bag",
+    "como-atar-tablas-surf-techo-coche-sin-ruido"
+  ]
+}

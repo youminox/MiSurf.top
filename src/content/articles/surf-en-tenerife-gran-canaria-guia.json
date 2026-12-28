@@ -1,0 +1,190 @@
+{
+  "id": 264,
+  "slug": "surf-en-tenerife-gran-canaria-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Tenerife y Gran Canaria: Spots, Escarpines y Temporadas",
+  "metaDescription": "Guía práctica de Playa de las Américas, El Médano y La Cícer en Las Canteras: fondos volcánicos, mareas y equipo ideal.",
+  "primaryKeyword": "surf en tenerife gran canaria",
+  "secondaryKeywords": [
+    "surf en tenerife gran canaria amazon",
+    "surf en tenerife gran canaria espana",
+    "surf en tenerife gran canaria latinoamerica",
+    "guia practica surf en tenerife gran canaria"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en tenerife gran canaria\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Casio G-Lide GBX-100",
+    "SurfEars 4.0"
+  ],
+  "surfSpecBadge": {
+    "category": "Guía de Destinos de Surf",
+    "skillLevel": "Principiante (La Cícer / El Médano) a Avanzado (La Izquierda)",
+    "waveOrTempRange": "Agua 19–23 °C / Swell N, NW y S (verano)",
+    "systemOrMaterial": "Neopreno 3/2 mm, escarpines reef y reloj de mareas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1173,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tenerife y Gran Canaria combinan comodidad urbana, vuelos frecuentes y olas durante los doce meses del año. Gran Canaria ofrece la consistencia diaria de La Cícer en Las Canteras (arena para todos los niveles) y los arrecifes del norte en El Confital o El Frontón, mientras Tenerife brilla en el sur con los reefs accesibles de Playa de las Américas y el ambiente salvaje del norte en Igueste o El Socorro.",
+  "comparisonTable": {
+    "caption": "Spots clave de Tenerife y Gran Canaria por tipo de fondo, marea y nivel",
+    "headers": [
+      "Isla y Spot",
+      "Fondo",
+      "Orientación de Swell",
+      "Nivel recomendado"
+    ],
+    "rows": [
+      [
+        "Gran Canaria – La Cícer (Las Canteras)",
+        "Arena",
+        "Norte / Noroeste",
+        "Principiante a Intermedio (todo el año)"
+      ],
+      [
+        "Gran Canaria – El Confital",
+        "Roca volcánica",
+        "Norte / Noroeste (invierno)",
+        "Avanzado / Experto (tubos rápidos)"
+      ],
+      [
+        "Tenerife – Playa de las Américas (La Izquierda / Medio)",
+        "Roca y callaos volcánicos",
+        "Noroeste grande o Sur en verano",
+        "Intermedio a Avanzado"
+      ],
+      [
+        "Tenerife – El Médano / La Tejita",
+        "Arena",
+        "Sur / Suroeste y viento",
+        "Principiante (sesiones sin viento fuerte)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio G-Lide GBX-100",
+      "badge": "Mejor Reloj Urbano de Mareas",
+      "bestFor": "Controlar coeficientes y horas de marea en La Cícer o Las Américas sin cargadores",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Pantalla MIP de altísimo contraste bajo sol intenso",
+        "Gráfico de mareas, fases lunares y amanecer/atardecer",
+        "Resistencia al agua 200 m y bisel metálico protector",
+        "Autonomía de pila de ~2 años sin recargas"
+      ],
+      "pros": [
+        "Legible al instante en el pico incluso con reflejo solar directo",
+        "No dependes de cables USB durante un surf trip de una semana"
+      ],
+      "cons": [
+        "No registra velocidad ni track GPS de tus olas",
+        "Configuración inicial algo más cómoda desde la app móvil"
+      ],
+      "analysis": "En Tenerife y Gran Canaria muchos spots de reef —especialmente en Playa de las Américas y la costa norte grancanaria— funcionan únicamente en una ventana concreta de media marea subiendo o bajando. El Casio G-Lide GBX-100 te muestra de un vistazo la curva exacta de marea y la altura relativa para no entrar justo cuando la laja volcánica queda descubierta. Además, su estética resistente aguanta igual dentro del agua salada que paseando por Las Palmas.",
+      "queryES": "casio g lide gbx 100 reloj mareas",
+      "queryUS": "casio g-shock gbx100 surf watch"
+    },
+    {
+      "name": "SurfEars 4.0",
+      "badge": "Protección en Viento Alisio",
+      "bestFor": "Evitar irritación auditiva en baños ventosos de El Médano o el norte",
+      "priceRange": "55–65 €/$",
+      "keySpecs": [
+        "Malla hidrofóbica que deja pasar el sonido",
+        "Cordón de seguridad y varias tallas de puntas",
+        "Carcasa reforzada y estuche ventilado"
+      ],
+      "pros": [
+        "Protege frente al alisio húmedo sin perder audición en picos concurridos",
+        "Ajuste seguro si surfeas olas rápidas sobre roca"
+      ],
+      "cons": [
+        "Coste superior a tapones desechables",
+        "Requiere aclarado con agua dulce tras el baño"
+      ],
+      "analysis": "Aunque las islas capitalinas gozan de clima suave, el viento alisio constante en zonas abiertas del norte o en El Médano enfría el canal auditivo con rapidez. Llevar unos SurfEars 4.0 te permite proteger los oídos sin renunciar a escuchar el entorno en picos muy concurridos como La Izquierda de Las Américas o La Cícer.",
+      "queryES": "surfears 4.0 tapones surf",
+      "queryUS": "surfears 4.0 surf ear plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gran-canaria-la-cicer-y-costa-norte",
+      "heading": "Gran Canaria: de la comodidad de La Cícer a los reefs del norte",
+      "level": 2,
+      "paragraphs": [
+        "Gran Canaria tiene una ventaja difícil de igualar: puedes alojarte en la ciudad de Las Palmas y bajar caminando con la tabla bajo el brazo a La Cícer, el extremo sur de la playa de Las Canteras. Al ser un fondo de arena abierto al Atlántico norte, recoge swell casi todo el año y cuenta con decenas de escuelas y picos repartidos para aprender con seguridad.",
+        "Cuando sube el tamaño en invierno y quieres olas de calidad superior, la costa norte (desde El Confital junto a la ciudad hasta Gáldar, Bocabarranco y el temido slab de El Frontón) ofrece derechas e izquierdas de nivel internacional, aunque todas exigen experiencia en entradas sobre roca."
+      ]
+    },
+    {
+      "id": "tenerife-playa-americas-vs-norte",
+      "heading": "Tenerife: Playa de las Américas en el sur vs olas salvajes del norte",
+      "level": 2,
+      "paragraphs": [
+        "En Tenerife el contraste entre norte y sur es enorme. El sur —con Playa de las Américas como epicentro (La Izquierda, El Medio, La Fitenia)— ofrece agua ligeramente más cálida, clima seco todo el año y olas de reef muy ordenadas que rompen casi siempre en el mismo sitio cuando entra swell de noroeste envolvente o marejada de sur en verano.",
+        "Por su parte, El Médano funciona para baños suaves de iniciación en los pocos días sin viento fuerte de kite/windsurf. Si prefieres playas de arena oscura con fuerza oceánica y menos turismo, el norte (El Socorro, Almáciga, Punta del Hidalgo) recibe toda la energía directa del Atlántico, pero con corrientes serias que conviene vigilar siguiendo nuestra guía sobre <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>."
+      ]
+    },
+    {
+      "id": "por-que-escarpines-y-reloj-mareas",
+      "heading": "Escarpines de suela dura y lectura de mareas en fondo volcánico",
+      "level": 2,
+      "paragraphs": [
+        "En las guías de viajes mucha gente piensa que por haber 21 °C no hacen falta escarpines. En Tenerife y en el norte de Gran Canaria los escarpines no se llevan por frío, sino para no cortarte las plantas de los pies con la lava afilada ni clavarte púas de erizo en las entradas y salidas.",
+        "Asimismo, controlar la tabla de mareas con un dispositivo de nuestra selección de <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> y revisar la dirección del viento en <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru</a> te ahorrará caminar hasta un reef que solo funciona en pleamar o encontrarte el pico cerrado."
+      ],
+      "callout": {
+        "label": "Respeto Local en Picos Pequeños",
+        "text": "Spots como La Izquierda de Las Américas o El Confital tienen zonas de despegue muy reducidas y alta densidad de surfistas locales. Respeta estrictamente la prioridad y no remes hacia el pico principal hasta dominar tu tabla."
+      }
+    },
+    {
+      "id": "mejor-epoca-y-neopreno-recomendado",
+      "heading": "Cuándo ir y qué neopreno meter en la maleta",
+      "level": 2,
+      "paragraphs": [
+        "La temporada más consistente para olas de calidad en ambas islas va de octubre a abril. En verano, Las Canteras y el norte de Tenerife siguen teniendo baños divertidos con tablas evolutivas o longboards, mientras que el sur de Tenerife puede encenderse con swells del hemisferio sur.",
+        "En cuanto al neopreno, un 3/2 mm largo cubre el 95% del año; en agosto y septiembre en el sur de Tenerife mucha gente surfea en bañador y licra UPF 50+. Si además surfeas en zonas ventosas, unos <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a> protegen tus oídos sin aislarte del pico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de volar a Tenerife o Gran Canaria",
+    "paragraphs": [
+      "Incluye un traje 3/2 mm, escarpines finos de suela gruesa (2 o 3 mm) para roca volcánica, protección solar alta y un kit de reparación rápida por si rozas una piedra en la orilla.",
+      "Si es tu primer viaje y aún estás consolidando el take-off, prioriza La Cícer en Gran Canaria o clases guiadas en Las Américas sobre fondos de arena antes de aventurarte en los reefs."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué isla es mejor para aprender a surfear: Tenerife o Gran Canaria?",
+      "answer": "Gran Canaria suele ser más cómoda para principiantes puros gracias a La Cícer (Playa de las Canteras), un arenal amplio, con olas constantes todo el año y sin rocas peligrosas en la zona de iniciación."
+    },
+    {
+      "question": "¿Hace falta llevar escarpines en Playa de las Américas?",
+      "answer": "Sí, es muy recomendable llevar escarpines de suela resistente aunque el agua esté templada, ya que el acceso en varios picos se hace caminando sobre piedra volcánica resbaladiza con presencia de erizos."
+    },
+    {
+      "question": "¿Qué grosor de neopreno necesito en invierno en Gran Canaria o Tenerife?",
+      "answer": "Con un 3/2 mm largo sellado irás cómodo todo el invierno, ya que el agua se mantiene entre 18.5 °C y 20 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

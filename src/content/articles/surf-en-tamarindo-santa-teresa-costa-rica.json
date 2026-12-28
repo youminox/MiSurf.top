@@ -1,0 +1,190 @@
+{
+  "id": 276,
+  "slug": "surf-en-tamarindo-santa-teresa-costa-rica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Tamarindo, Santa Teresa y Jacó (Costa Rica): Guía Pura Vida",
+  "metaDescription": "Temporada seca vs verde, aguas tropicales por encima de 26 °C, protección solar mineral y los mejores beach breaks por nivel.",
+  "primaryKeyword": "surf en tamarindo santa teresa costa rica",
+  "secondaryKeywords": [
+    "surf en tamarindo santa teresa costa rica amazon",
+    "surf en tamarindo santa teresa costa rica espana",
+    "surf en tamarindo santa teresa costa rica latinoamerica",
+    "guia practica surf en tamarindo santa teresa costa rica"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en tamarindo santa teresa costa rica\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Casio G-Lide GBX-100",
+    "SurfEars 4.0"
+  ],
+  "surfSpecBadge": {
+    "category": "Guía de Destinos de Surf",
+    "skillLevel": "Principiante (Tamarindo/Jacó) a Avanzado (Santa Teresa/Hermosa)",
+    "waveOrTempRange": "Agua 27–29 °C / Swell SW constante todo el año",
+    "systemOrMaterial": "Bañador, licra UPF 50+, reloj de mareas y protector mineral"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1129,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La costa del Pacífico de Costa Rica ofrece olas consistentes los 365 días del año con agua entre 27 °C y 29 °C. Tamarindo y Jacó son ideales para iniciarse y progresar en beach breaks nobles con escuelas y servicios, mientras que Santa Teresa y Playa Hermosa entregan bancos de arena más potentes y rápidos para surfistas intermedios y avanzados, especialmente durante la temporada verde de mayo a noviembre.",
+  "comparisonTable": {
+    "caption": "Spots principales del Pacífico de Costa Rica por nivel, fondo y mejor marea",
+    "headers": [
+      "Zona / Spot",
+      "Tipo de ola y fondo",
+      "Nivel recomendado",
+      "Mejor ventana / Marea"
+    ],
+    "rows": [
+      [
+        "Tamarindo (Guanacaste)",
+        "Beach break suave + boca de río",
+        "Principiante a Intermedio",
+        "Media marea subiendo a llena"
+      ],
+      [
+        "Playa Grande (junto a Tamarindo)",
+        "Beach break consistente con picos rápidos",
+        "Intermedio a Avanzado",
+        "Media marea (olas más huecas)"
+      ],
+      [
+        "Santa Teresa (Península de Nicoya)",
+        "Beach break potente y constante",
+        "Intermedio a Avanzado",
+        "Media marea subiendo (todo el año)"
+      ],
+      [
+        "Jacó y Playa Hermosa (Pacífico Central)",
+        "Arena suave (Jacó) / Arena pesada (Hermosa)",
+        "Principiante (Jacó) / Experto (Hermosa)",
+        "Temprano por la mañana antes del viento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio G-Lide GBX-100",
+      "badge": "Imprescindible por Mareas",
+      "bestFor": "Controlar la pleamar en Tamarindo y Santa Teresa sin depender del móvil",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Gráfico de mareas y horas exactas de amanecer/atardecer",
+        "Pantalla de alto contraste bajo sol ecuatorial",
+        "Resistencia 200 m y sin recargas semanales",
+        "Alarma de intervalos para controlar exposición solar"
+      ],
+      "pros": [
+        "En Costa Rica las mareas tienen mucha amplitud y cambian el pico por completo",
+        "Muy cómodo y ligero con calor tropical"
+      ],
+      "cons": [
+        "Sin GPS integrado para grabar sesiones",
+        "Requiere configurar tu puerto de referencia en la app antes de salir"
+      ],
+      "analysis": "En Costa Rica la diferencia entre marea baja y marea alta supera con facilidad los dos metros y medio, transformando un beach break amigable en una orillera cerrada en cuestión de dos horas. Llevar un Casio G-Lide GBX-100 en la muñeca te permite clavar las sesiones al amanecer (5:30–8:00 a.m.) con el punto exacto de marea sin preocuparte por baterías.",
+      "queryES": "casio g lide gbx 100 reloj surf",
+      "queryUS": "casio g-shock gbx100 surf watch"
+    },
+    {
+      "name": "SurfEars 4.0",
+      "badge": "Protección en Época Verde",
+      "bestFor": "Evitar infecciones de oído en desembocaduras de río y temporada de lluvias",
+      "priceRange": "55–65 €/$",
+      "keySpecs": [
+        "Malla acústica hidrofóbica que mantiene audición natural",
+        "Cordón de seguridad y ajuste en varias tallas",
+        "Estuche ventilado para clima húmedo"
+      ],
+      "pros": [
+        "Protege el oído frente a agua dulce arrastrada por esteros y ríos en época lluviosa",
+        "No reduce la percepción en picos concurridos"
+      ],
+      "cons": [
+        "Hay que secarlos bien fuera de la funda en clima húmedo",
+        "Precio superior a tapones básicos"
+      ],
+      "analysis": "Spots famosos como el estero de Tamarindo o ciertas playas de Nicoya reciben agua de río y escorrentías durante la temporada verde (mayo-noviembre). Usar SurfEars 4.0 reduce drásticamente el riesgo de otitis bacteriana del nadador sin aislarte del ambiente del pico.",
+      "queryES": "surfears 4.0 tapones surf",
+      "queryUS": "surfears 4.0 surf ear plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "temporada-seca-vs-temporada-verde",
+      "heading": "Temporada seca (diciembre-abril) vs temporada verde (mayo-noviembre)",
+      "level": 2,
+      "paragraphs": [
+        "En el Pacífico costarricense hay olas durante los doce meses, pero el clima y el tamaño cambian entre dos estaciones muy marcadas. De diciembre a abril es la temporada seca: días soleados, cero lluvias, agua cristalina y swells ordenados de tamaño medio, además de vientos terrales (Papagayo) en Guanacaste que dejan las olas de Tamarindo y Playa Grande peinadas durante horas.",
+        "De mayo a noviembre llega la temporada verde (lluvias vespertinas intensas, selva exuberante y mucha menos gente en los hoteles). Es también cuando entran los swells más grandes del hemisferio sur, encendiendo Santa Teresa y Playa Hermosa con marejadas potentes de largo periodo."
+      ]
+    },
+    {
+      "id": "tamarindo-santa-teresa-y-jaco-comparativa",
+      "heading": "Tamarindo, Santa Teresa o Jacó: dónde ir según tu nivel de surf",
+      "level": 2,
+      "paragraphs": [
+        "Tamarindo es la puerta de entrada clásica para principiantes y familias: bahía amplia de arena sin rocas peligrosas en la zona central, decenas de surf camps y la opción de cruzar en barca al lado norte hacia Playa Grande en cuanto quieras olas más verticales.",
+        "Santa Teresa (en la península de Nicoya) ofrece un ambiente más bohemio de calles sin asfaltar y kilómetros de beach breaks consistentes que funcionan todo el día para intermedios y avanzados. Jacó destaca por su cercanía a San José (apenas 1.5 horas en coche) y olas nobles para aprender, teniendo justo al lado Playa Hermosa para expertos cuando sube el mar."
+      ]
+    },
+    {
+      "id": "mareas-corrientes-y-fauna-costera",
+      "heading": "Mareas amplias, corrientes de retorno y precaución en esteros",
+      "level": 2,
+      "paragraphs": [
+        "El Pacífico tropical tiene mareas amplias que generan corrientes laterales y canales de retorno rápidos en playas largas como Playa Grande o Santa Teresa. Antes de entrar, dedica cinco minutos a localizar las zonas sin espuma rompiendo y ten clara la técnica de nuestra guía sobre <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>.",
+        "En zonas con desembocaduras de manglar (como el estero de Tamarindo), respeta las indicaciones locales sobre fauna y evita bañarte justo en la boca del río al amanecer o atardecer tras lluvias fuertes. Para planificar el tamaño y viento de cada mañana, apóyate en <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>."
+      ],
+      "callout": {
+        "label": "Madrugar es la Clave",
+        "text": "En Costa Rica amanece sobre las 5:30 a.m. Los mejores baños del día —sin viento y con menos gente— ocurren entre las 6:00 y las 9:00 de la mañana."
+      }
+    },
+    {
+      "id": "proteccion-solar-neopreno-y-equipo",
+      "heading": "Equipaje tropical: cero neopreno largo y protección UV real",
+      "level": 2,
+      "paragraphs": [
+        "Con el agua a 27–29 °C no necesitas traje completo. Lleva bañadores cómodos, dos camisetas licra UPF 50+ de manga larga para proteger los hombros del sol ecuatorial y crema solar mineral (zinc) resistente al agua que no dañe los arrecifes ni se escurra a los ojos.",
+        "Únicamente entre enero y marzo en Guanacaste (Tamarindo), si sopla viento Papagayo fuerte al amanecer, algún surfista friolero agradece un chaleco fino de neopreno de 1.5 mm. Completa tu mochila con un buen reloj de nuestra guía de <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> y unos <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a> para baños frecuentes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de equipaje para un surf trip a Costa Rica",
+    "paragraphs": [
+      "Mete parafina específica Tropical (para agua > 24 °C), un par de licras UPF 50+, protector solar mineral en barra para la cara, un kit rápido de reparación para tu tabla (el calor tropical dilata pequeños toques) y escarpines finos solo si planeas explorar point breaks de roca.",
+      "Si vuelas con tus propias tablas en época seca o verde, confirma siempre con antelación las tarifas de equipaje deportivo de las aerolíneas y protege bien cantos y cola."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor lugar de Costa Rica para aprender a surfear desde cero?",
+      "answer": "Tamarindo y Jacó son los dos mejores centros para principiantes puros gracias a sus fondos de arena suaves, olas constantes de tamaño manejable y amplia oferta de instructores locales."
+    },
+    {
+      "question": "¿Hace falta llevar traje de neopreno a Santa Teresa o Tamarindo?",
+      "answer": "No, el agua está entre 27 °C y 29 °C todo el año; con bañador y una licra UPF 50+ de manga larga es suficiente."
+    },
+    {
+      "question": "¿Cuándo hay menos lluvia y mejor tiempo en Costa Rica para surfear?",
+      "answer": "La temporada seca va de diciembre a abril, con sol constante y vientos offshore en Guanacaste; sin embargo, de mayo a noviembre (temporada verde) llegan los swells más potentes y hay menos masificación en los picos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

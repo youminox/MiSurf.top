@@ -1,0 +1,191 @@
+{
+  "id": 126,
+  "slug": "viento-offshore-onshore-cross-shore-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Viento Offshore, Onshore y Cross-Shore: Cómo Moldean la Ola",
+  "metaDescription": "Cómo afecta cada dirección del viento a la calidad de la ola, qué velocidad en nudos arruina el baño y cómo elegir la playa protegida según el parte.",
+  "primaryKeyword": "viento offshore onshore surf",
+  "secondaryKeywords": [
+    "viento offshore onshore surf amazon",
+    "viento offshore onshore surf espana",
+    "viento offshore onshore surf latinoamerica",
+    "guia practica viento offshore onshore surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"viento offshore onshore surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Meteorología y Lectura de Partes",
+    "skillLevel": "Todos los Niveles",
+    "waveOrTempRange": "0–25 Nudos (Glassy, Offshore, Cross, Onshore)",
+    "systemOrMaterial": "Dirección del Viento vs Orientación de la Playa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1054,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El viento offshore sopla desde tierra hacia el mar, sujetando el labio de la ola para que rompa limpia, ordenada y hueca; el viento onshore sopla desde el mar hacia la playa, aplastando la pared y creando mar desordenado (choppy); y el cross-shore sopla paralelo a la costa, generando corrientes laterales y secciones irregulares.",
+  "comparisonTable": {
+    "caption": "Efecto práctico de la dirección e intensidad del viento sobre las olas de surf",
+    "headers": [
+      "Tipo de Viento",
+      "Dirección",
+      "Efecto en la Ola",
+      "Velocidad Límite Aceptable"
+    ],
+    "rows": [
+      [
+        "Glassy (Calma)",
+        "Sin viento (< 3 nudos)",
+        "Superficie espejo perfecta y suave",
+        "0–3 nudos (ideal para todo nivel)"
+      ],
+      [
+        "Offshore (Terral)",
+        "De tierra hacia el mar",
+        "Peina la cara de la ola, retrasa el cierre y forma tubos",
+        "Hasta 15–18 nudos (más fuerte dificulta entrar en la ola)"
+      ],
+      [
+        "Cross-Shore (Lateral)",
+        "Paralelo a la línea de costa",
+        "Riza la pared en un sentido y crea deriva lateral fuerte",
+        "Hasta 10–12 nudos; si es cross-offshore aguanta más"
+      ],
+      [
+        "Onshore (De Mar)",
+        "Del mar hacia la tierra",
+        "Desordena el pico, rompe antes de tiempo y aplasta el labio",
+        "Aceptable hasta 8–10 nudos en olas con mucho periodo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SurfEars 3.0 / 4.0 Tapones de Oído para Surf",
+      "badge": "Protección frente al Viento",
+      "bestFor": "Evitar el oído de surfista (exostosis) en baños con viento offshore frío y agua por debajo de 17 °C",
+      "priceRange": "48–58 € / $",
+      "keySpecs": [
+        "Membrana acústica que deja pasar el sonido y bloquea agua y viento frío",
+        "Alas intercambiables de silicona para ajuste ergonómico",
+        "Incluye cordón de seguridad y estuche rígido"
+      ],
+      "pros": [
+        "Escuchas perfectamente en el pico sin sensación de aislamiento",
+        "Frena la evaporación del agua fría en el canal auditivo causada por el viento"
+      ],
+      "cons": [
+        "Requiere elegir bien la talla de silicona para que sellen sin molestar",
+        "Precio superior a tapones sencillos de farmacia"
+      ],
+      "analysis": "Cuando sopla viento offshore frío en invierno, el riesgo de desarrollar exostosis (crecimiento óseo en el oído por enfriamiento repetido) se multiplica, porque la evaporación del agua en el conducto auditivo combinada con el viento enfría el hueso muy rápido. Como explicamos en nuestro análisis de los <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a>, son el accesorio más rentable para proteger tus oídos sin perder audición.",
+      "queryES": "SurfEars tapones oidos surf",
+      "queryUS": "SurfEars ear plugs surfing"
+    },
+    {
+      "name": "Casio G-Shock G-Lide GBX-100",
+      "badge": "Control de Condiciones",
+      "bestFor": "Coordinar las ventanas de viento limpio de primera hora con la altura exacta de marea",
+      "priceRange": "140–170 € / $",
+      "keySpecs": [
+        "Gráfico de mareas, fase lunar y hora exacta de salida/puesta de sol",
+        "Pantalla MIP de alta visibilidad bajo sol y bruma",
+        "Resistencia 200 m y golpes"
+      ],
+      "pros": [
+        "Te permite aprovechar el baño del amanecer cuando el viento aún está en calma",
+        "Sin cables de carga durante dos años"
+      ],
+      "cons": [
+        "No muestra previsión de viento en tiempo real dentro del reloj",
+        "Sin GPS de registro"
+      ],
+      "analysis": "En la mayoría de costas, el viento térmico onshore se levanta a media mañana. Saber la hora exacta del amanecer y cruzarla con el punto de marea en un reloj fiable como el Casio G-Shock GBX-100 (ver más en <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas</a>) te ayuda a entrar al agua justo en la ventana glassy.",
+      "queryES": "Casio G-Shock GBX-100 surf",
+      "queryUS": "Casio G-Shock GBX-100 tide watch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "viento-offshore-por-que-es-el-favorito",
+      "heading": "Viento Offshore (terral): por qué limpia la ola y cuándo es demasiado fuerte",
+      "level": 2,
+      "paragraphs": [
+        "El viento offshore sopla desde la playa hacia el océano, empujando contra la cara de la ola que avanza hacia la orilla. Ese rozamiento en sentido contrario sujeta el labio durante unos segundos extra antes de que caiga, permitiendo que la ola se levante más vertical, rompa de forma ordenada y deje la pared lisa y cristalina.",
+        "Ahora bien, un offshore de 8 a 12 nudos es el paraíso, pero un offshore de 25 nudos puede estropear el baño: te lanza spray a los ojos al remar, levanta la punta de tu tabla al intentar bajar la ola y frena tu entrada en el pico. En días de viento terral muy fuerte, una tabla con algo más de peso (como PU tradicional frente a EPS ultraligero) entra mejor en la pared."
+      ]
+    },
+    {
+      "id": "viento-onshore-y-como-leer-su-intensidad",
+      "heading": "Viento Onshore (de mar): cómo destroza la pared y cuándo aún es surfeable",
+      "level": 2,
+      "paragraphs": [
+        "El viento onshore sopla en la misma dirección en la que viajan las olas. En lugar de sujetar la cresta, empuja la parte superior hacia delante haciendo que la ola se desmorone antes de tiempo, pierda fuerza en la pared y llene la superficie de baches (chop).",
+        "¿Significa eso que con onshore hay que quedarse en casa? No siempre. Si llega un swell potente con periodo largo (13–16 segundos) y el viento onshore es flojo (menos de 8–10 nudos), las olas siguen teniendo fuerza para abrir paredes divertidas, especialmente con tablas voluminosas o softboards. A partir de 15 nudos de onshore, suele ser mejor buscar una playa resguardada."
+      ],
+      "bullets": [
+        "Onshore flojo (< 8 nudos): molesta poco si hay buen periodo de swell",
+        "Onshore moderado (10–15 nudos): mar revuelto, olas rápidas que cierran fácil",
+        "Onshore fuerte (> 18 nudos): condiciones de mar de viento desordenadas, busca una bahía protegida"
+      ]
+    },
+    {
+      "id": "cross-shore-y-el-truco-de-buscar-espigones",
+      "heading": "Cross-Shore y cómo usar cabos y espigones a tu favor",
+      "level": 2,
+      "paragraphs": [
+        "Un mismo viento del oeste puede ser onshore en una playa orientada al oeste y perfectamente offshore o cross-offshore en una cala vecina protegida por un cabo o un espigón. Esta es la gran lección de la meteorología local: nunca mires solo la flecha del viento en general, compárala con la orientación exacta de la bahía.",
+        "Cuando el viento sopla cross-shore (lateral), busca el extremo de la playa que queda resguardado por un acantilado, un dique o una punta de rocas (a sotavento). Aunque las olas sean un poco más pequeñas ahí por la refracción, estarán mucho más limpias y sin corriente lateral. Puedes profundizar en la lectura de flechas y nudos en nuestra guía sobre <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>."
+      ],
+      "callout": {
+        "label": "Seguridad con Viento y Corriente",
+        "text": "El viento cross-shore continuo genera corrientes laterales constantes hacia un extremo de la playa. Toma siempre una referencia fija en la arena para no derivar hacia zonas de rocas, y repasa <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>."
+      }
+    },
+    {
+      "id": "la-ventana-magica-del-amanecer",
+      "heading": "Por qué suele estar glassy al amanecer y al atardecer",
+      "level": 2,
+      "paragraphs": [
+        "En días soleados de primavera y verano se produce un fenómeno térmico diario: durante el día la tierra se calienta mucho más rápido que el océano; el aire caliente sube sobre la costa y succiona aire fresco desde el mar hacia la playa, creando la brisa marina (onshore) a partir de las 11:00 o 12:00 del mediodía.",
+        "Al amanecer, la tierra está fría y esa diferencia térmica desaparece o incluso se invierte ligeramente (terral suave), regalando esas primeras horas glassy tan buscadas antes de que se levante el viento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápida antes de elegir playa según el viento",
+    "paragraphs": [
+      "Abre tu aplicación de partes de olas, localiza la dirección del viento en grados o puntos cardinales y compárala sobre el mapa satélite con la orientación de tus tres playas cercanas.",
+      "Si ves más de 12 nudos de onshore en tu playa principal, conduce 15 minutos hasta una esquina protegida por un cabo o un puerto: la diferencia en calidad de baño suele ser abismal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor viento para hacer surf?",
+      "answer": "El viento nulo (glassy) o un viento offshore suave de entre 3 y 10 nudos, ya que peina la superficie del mar y mantiene abierta y limpia la pared de la ola."
+    },
+    {
+      "question": "¿Por qué el viento offshore hace que cueste más entrar en la ola?",
+      "answer": "Porque sopla en tu cara mientras remas hacia la orilla y empuja el agua hacia atrás en el labio, obligándote a remar un par de brazadas más fuerte en el último segundo para bajar la pendiente."
+    },
+    {
+      "question": "¿Qué significa viento cross-offshore?",
+      "answer": "Es un viento diagonal que viene en parte paralelo a la costa y en parte desde tierra. Suele ofrecer condiciones muy limpias y surfeables, casi tan buenas como el offshore puro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

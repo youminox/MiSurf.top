@@ -1,0 +1,219 @@
+{
+  "id": 78,
+  "slug": "mejores-destinos-surf-latinoamerica-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Los Mejores Destinos de Surf en Latinoamérica por Nivel y Temporada",
+  "metaDescription": "Recorrido técnico por México, Costa Rica, Perú, Chile, El Salvador, Nicaragua, Ecuador y Argentina con tabla y neopreno ideal.",
+  "primaryKeyword": "mejores destinos surf latinoamerica",
+  "secondaryKeywords": [
+    "mejores destinos surf latinoamerica amazon",
+    "mejores destinos surf latinoamerica espana",
+    "mejores destinos surf latinoamerica latinoamerica",
+    "guia practica mejores destinos surf latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"mejores destinos surf latinoamerica\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Destinos de Surf en Latinoamérica",
+    "skillLevel": "Principiantes, Intermedios y Avanzados",
+    "waveOrTempRange": "Agua de 11 °C (Chile/Argentina) a 29 °C (Centroamérica)",
+    "systemOrMaterial": "Boardshorts hasta Neopreno 4/3 mm + Escarpines"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores destinos de surf en Latinoamérica se dividen en dos grandes franjas térmicas y de temporada: de abril a octubre brillan los swells del Pacífico Sur en México (Sayulita, Puerto Escondido), Nicaragua (Popoyo), Costa Rica (Tamarindo, Santa Teresa), El Salvador (Punta Roca, El Tunco), Ecuador (Montañita) y Perú (Chicama, Máncora); mientras que Chile (Pichilemu) y Argentina (Mar del Plata) exigen neopreno 4/3 mm todo el año.",
+  "comparisonTable": {
+    "caption": "Guía técnica de destinos de surf en Latinoamérica: temporada, agua, neopreno y nivel",
+    "headers": [
+      "País y spots clave",
+      "Mejor época",
+      "Temp. agua",
+      "Traje recomendado",
+      "Nivel ideal"
+    ],
+    "rows": [
+      [
+        "México (Sayulita / Puerto Escondido)",
+        "Abril – Octubre",
+        "26–29 °C",
+        "Bañador + lycra UV (o top 1,5 mm)",
+        "Sayulita: todos · Pto. Escondido: expertos"
+      ],
+      [
+        "Costa Rica (Tamarindo / Santa Teresa / Pavones)",
+        "Mayo – Noviembre (Pacífico)",
+        "26–29 °C",
+        "Bañador + lycra UV",
+        "Tamarindo: principiantes · Pavones: intermedio-avanzado"
+      ],
+      [
+        "El Salvador y Nicaragua (El Tunco / Popoyo)",
+        "Abril – Octubre",
+        "26–28 °C",
+        "Bañador + lycra",
+        "Intermedio y avanzado (point breaks y reefs)"
+      ],
+      [
+        "Perú (Chicama / Punta Hermosa / Máncora)",
+        "Abril – Octubre (todo el año)",
+        "16–22 °C (norte más cálido)",
+        "3/2 mm centro-norte · 4/3 mm Lima en invierno",
+        "Todos los niveles según playa"
+      ],
+      [
+        "Chile (Pichilemu / Arica)",
+        "Marzo – Noviembre",
+        "11–16 °C (centro-sur)",
+        "4/3 mm sellado + escarpines (Arica 3/2 mm)",
+        "Intermedio y avanzado (corrientes fuertes)"
+      ],
+      [
+        "Argentina (Mar del Plata / Miramar)",
+        "Marzo – Noviembre",
+        "10–20 °C",
+        "4/3 mm otoño-invierno · 3/2 mm verano",
+        "Principiantes en verano · Intermedios en invierno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Reactor-2 3/2 mm Back Zip",
+      "badge": "Neopreno Viajero Perú/Argentina",
+      "bestFor": "Viajes a Perú (Lima/Chicama), norte de Chile o verano en Argentina",
+      "category": "Traje de Neopreno 3/2 mm",
+      "priceRange": "135–175 € / $",
+      "keySpecs": [
+        "Grosor 3/2 mm de neopreno UltraFlex ligero",
+        "Cremallera trasera (Back Zip) fácil de poner y quitar",
+        "Paneles cortaviento en pecho y espalda",
+        "Rodilleras Krypto reforzadas resistentes al roce con la tabla"
+      ],
+      "pros": [
+        "Muy ligero para meter en la maleta o funda de tablas sin gastar peso",
+        "Precio excelente para viajes puntuales de 2–3 semanas",
+        "Cubre perfectamente el rango de 16 a 21 °C"
+      ],
+      "cons": [
+        "Costuras Flatlock: insuficiente si vas a Pichilemu en pleno invierno (ahí necesitas 4/3 mm GBS)",
+        "Entra algo de agua por el cuello en revolcones grandes"
+      ],
+      "analysis": "Para recorrer la costa de Perú o la zona norte de Chile fuera de los meses más fríos, llevar un 3/2 mm ligero como el O'Neill Reactor-2 te evita cargar con el peso de un 4/3 mm en el avión y te protege del viento fresco de la corriente de Humboldt.",
+      "queryES": "ONeill Reactor 2 3 2 neopreno",
+      "queryUS": "ONeill Reactor-2 3/2mm wetsuit"
+    },
+    {
+      "name": "SurfEars 4.0 Tapones Acústicos",
+      "badge": "Salud Auditiva en Viaje",
+      "bestFor": "Evitar otitis tropicales en agua caliente y exostosis en Chile, Perú o Argentina",
+      "category": "Tapones de Oídos de Surf",
+      "priceRange": "55–65 € / $",
+      "keySpecs": [
+        "Malla acústica hidrofóbica que deja pasar el sonido natural",
+        "Cordón desmontable y estuche rígido de viaje",
+        "Puntas y alas intercambiables para ajuste seguro",
+        "Bloquean agua contaminada tras lluvias o viento frío"
+      ],
+      "pros": [
+        "Previenen infecciones de oído frecuentes en zonas tropicales tras lluvias",
+        "Protegen frente al viento frío de la corriente de Humboldt en Chile y Perú",
+        "No te aíslan de los avisos en picos concurridos"
+      ],
+      "cons": [
+        "Inversión superior a tapones básicos de silicona",
+        "Requieren aclarado con agua dulce tras cada sesión"
+      ],
+      "analysis": "En un surf trip no hay nada más frustrante que quedarte tres días en la cama por una otitis. Usar <a href=\"/tapones-oidos-surf-surfears/\">SurfEars 4.0</a> en playas con desembocaduras de ríos tras lluvias tropicales o en aguas frías del Pacífico Sur salva literalmente tus vacaciones.",
+      "queryES": "SurfEars 4.0 tapones surf",
+      "queryUS": "SurfEars 4.0 surf ear plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mexico-centroamerica-agua-caliente",
+      "heading": "México y Centroamérica: olas de ensueño en bañador (abril–octubre)",
+      "level": 2,
+      "paragraphs": [
+        "La costa pacífica desde México hasta Costa Rica es el paraíso del surf en bañador cuando entran las marejadas del Pacífico Sur entre abril y octubre. Para principiantes e intermedios, Sayulita (Nayarit, México), Tamarindo y Nosara (Costa Rica) o Playa Maderas (Nicaragua) ofrecen fondos de arena nobles y escuelas con olas constantes.",
+        "Para surfistas intermedios y avanzados, El Salvador brilla con point breaks de derechas rápidas sobre piedra bola como Punta Roca y El Sunzal; Nicaragua ofrece viento offshore casi permanente gracias al efecto del lago en Popoyo; y Costa Rica regala una de las izquierdas más largas del mundo en Pavones cuando entra un swell potente del sur."
+      ],
+      "bullets": [
+        "Equipaje clave: lycra de manga larga con protección solar UPF 50+, parafina Tropical y gorra de surf o protector de zinc.",
+        "Atención en México: Puerto Escondido (Zicatela) es uno de los beach breaks más pesados del planeta, reservado exclusivamente a expertos."
+      ]
+    },
+    {
+      "id": "ecuador-y-peru-olas-infinitas",
+      "heading": "Ecuador y Perú: la tierra de las izquierdas interminables",
+      "level": 2,
+      "paragraphs": [
+        "Ecuador (Montañita y Ayampe) mantiene agua agradable todo el año (22–26 °C) con olas divertidas tanto de diciembre a marzo (swell del norte) como de mayo a septiembre (swell del sur). Es un destino excelente para progresar sin pasar frío.",
+        "Perú es historia viva del surf mundial. En el norte (Máncora, Lobitos y Órganos) el agua es templada y puedes surfear con 2/2 mm o bañador y lycra muchos meses; en Chicama tienes la ola izquierda más larga del mundo (hasta 2 km conectando secciones en días épicos), donde un 3/2 mm es ideal; y en Lima (Punta Hermosa, La Herradura) la corriente fría de Humboldt pide un 3/2 mm en verano y un 4/3 mm en invierno."
+      ]
+    },
+    {
+      "id": "chile-y-argentina-aguas-frias",
+      "heading": "Chile y Argentina: fuerza bruta del Pacífico y Atlántico Sur",
+      "level": 2,
+      "paragraphs": [
+        "La costa chilena recibe marejadas consistentes todo el año con enorme energía. Pichilemu (Punta de Lobos) es la meca nacional con izquierdas largas y potentes frente a los morros, aunque sus corrientes y el agua a 12–15 °C exigen nivel intermedio-avanzado, un 4/3 mm sellado y escarpines. Más al norte, Arica (El Gringo) ofrece tubos extremos sobre arrecife con agua más templada.",
+        "En Argentina, Mar del Plata (Playa Grande, Biología, Waikiki) y Miramar concentran la mayor cultura de surf del país. En verano (diciembre–marzo) el agua ronda los 19–20 °C y se surfea con 3/2 mm o shorty; en invierno baja hasta 10 °C y requiere traje 4/3 mm o 5/4 mm con capucha y escarpines."
+      ],
+      "callout": {
+        "label": "Lectura de Partes y Corrientes",
+        "text": "Antes de entrar en beach breaks grandes o point breaks desconocidos, revisa <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru</a> y repasa <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a> sin agotar tus brazos."
+      }
+    },
+    {
+      "id": "mareas-y-tablas-segun-destino",
+      "heading": "Qué tabla y reloj llevar en tu surf trip latinoamericano",
+      "level": 2,
+      "paragraphs": [
+        "Muchos reefs y point breaks de El Salvador, Nicaragua o Perú cambian radicalmente entre marea baja y marea alta: un pico noble con media marea puede quedar seco sobre erizos o rocas volcánicas en marea vacía. Llevar uno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> te ahorra sustos y te ayuda a clavar la hora exacta del baño.",
+        "En cuanto al quiver, si viajas a destinos de point breaks largos (Chicama, El Salvador, Pavones), lleva una tabla con un punto extra de longitud y remada para superar corrientes laterales y conectar secciones largas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para elegir tu destino en Latinoamérica",
+    "paragraphs": [
+      "Si buscas aprender o progresar en agua caliente con ambiente relajado, elige Tamarindo/Nosara (Costa Rica), Sayulita (México) o Montañita (Ecuador). Si ya tienes nivel intermedio y sueñas con derechas o izquierdas largas en bañador, apunta a El Salvador o Nicaragua entre mayo y septiembre.",
+      "Si buscas olas de clase mundial sin aglomeraciones extremas y no te importa llevar neopreno 3/2 o 4/3 mm, Perú (Lobitos, Chicama, Punta Hermosa) y Chile (Pichilemu) ofrecen la mayor consistencia de todo el continente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor época general para viajar a surfear a Centroamérica?",
+      "answer": "Entre abril y octubre (temporada de lluvias verdes) entran los swells más consistentes del Pacífico Sur hacia México, El Salvador, Nicaragua y Costa Rica, además de tener menos viento en contra por las mañanas."
+    },
+    {
+      "question": "¿Necesito neopreno en Perú o Ecuador?",
+      "answer": "En Ecuador (Montañita) suele bastar bañador y lycra, o un top de 1,5 mm en julio-septiembre. En Perú, por la corriente fría de Humboldt, necesitarás un 3/2 mm casi todo el año en Chicama o Lima (y un 4/3 mm en Lima entre junio y octubre)."
+    },
+    {
+      "question": "¿Qué parafina llevar a Latinoamérica?",
+      "answer": "Lleva pastillas Tropical (más de 24 °C) para México, Costa Rica, El Salvador, Nicaragua y Ecuador; Cool (13–18 °C) para Lima, Chicama y centro-sur de Chile; y Cold (por debajo de 14 °C) si viajas al sur de Chile o invierno en Mar del Plata."
+    },
+    {
+      "question": "¿Es seguro viajar con tabla propia por Latinoamérica?",
+      "answer": "Sí, pero conviene usar una funda Travel de 10 mm con protecciones en los cantos, quitar siempre las quillas y comprobar las medidas máximas si tomas vuelos internos en avionetas regionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

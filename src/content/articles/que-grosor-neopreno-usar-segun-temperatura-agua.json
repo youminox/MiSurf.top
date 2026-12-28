@@ -1,0 +1,179 @@
+{
+  "id": 58,
+  "slug": "que-grosor-neopreno-usar-segun-temperatura-agua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-neopreno-termicos",
+  "title": "Qué Grosor de Neopreno Usar Según la Temperatura del Agua",
+  "metaDescription": "Tabla exacta por grados Celsius para España y Latinoamérica: cuándo pasar de licra a 2 mm, 3/2 mm, 4/3 mm y 5/4 mm con capucha.",
+  "primaryKeyword": "grosor neopreno temperatura agua surf",
+  "secondaryKeywords": [
+    "grosor neopreno temperatura agua surf amazon",
+    "grosor neopreno temperatura agua surf espana",
+    "grosor neopreno temperatura agua surf latinoamerica",
+    "guia practica grosor neopreno temperatura agua surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"grosor neopreno temperatura agua surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Guía Térmica por Temperatura",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "De 7 °C (invierno extremo) a >24 °C (trópico)",
+    "systemOrMaterial": "Neopreno 2 mm, 3/2 mm, 4/3 mm y 5/4/3 mm"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 996,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El grosor de neopreno adecuado depende de la temperatura del agua: por encima de 22 °C basta con bañador y licra o top de 1–2 mm; entre 18 °C y 21 °C usa un 2 mm corto (shorty) o 3/2 mm fino; entre 14 °C y 18 °C un 3/2 mm sellado; entre 10 °C y 14 °C un 4/3 mm (con escarpines bajo 12 °C); y por debajo de 10 °C un 5/4 mm con capucha, escarpines y guantes.",
+  "comparisonTable": {
+    "caption": "Tabla completa de grosor de neopreno y accesorios según temperatura del agua (°C) en España y Latinoamérica",
+    "headers": [
+      "Temperatura del agua",
+      "Grosor recomendado",
+      "Accesorios térmicos",
+      "Zonas y épocas de referencia"
+    ],
+    "rows": [
+      [
+        "> 23 °C",
+        "Bañador / Licra UV (o Top 1,5 mm)",
+        "Ninguno (protección solar)",
+        "Costa Rica, Nicaragua, Caribe, verano Mediterráneo"
+      ],
+      [
+        "19 °C – 22 °C",
+        "Shorty 2 mm o Traje largo 2 mm / 3/2 mm",
+        "Ninguno",
+        "Canarias todo el año, verano en País Vasco/Cádiz"
+      ],
+      [
+        "15 °C – 18 °C",
+        "Traje largo 3/2 mm",
+        "Opcional escarpines finos si hay viento",
+        "Primavera/otoño norte España, verano Galicia, Perú norte"
+      ],
+      [
+        "11 °C – 14 °C",
+        "Traje largo 4/3 mm GBS",
+        "Escarpines 3 mm (y gorro/guantes <12 °C)",
+        "Invierno Cantábrico, Portugal, Chile central, Mar del Plata"
+      ],
+      [
+        "7 °C – 10 °C",
+        "5/4 mm con capucha integrada",
+        "Escarpines 5 mm + Guantes 3 mm",
+        "Invierno duro Galicia/Asturias, sur de Chile, Atlántico Norte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rip Curl Dawn Patrol 4/3mm Chest Zip",
+      "badge": "Estándar 4/3 mm de Invierno Medio",
+      "bestFor": "Surfistas de España peninsular, Portugal, Chile o Argentina que buscan un único traje fiable para aguas de 11 °C a 16 °C",
+      "category": "Traje Neopreno 4/3 mm",
+      "priceRange": "220–270 € / $",
+      "keySpecs": [
+        "Grosor 4 mm en torso/piernas y 3 mm en brazos/hombros",
+        "Forro interior térmico Flash Lining de secado rápido",
+        "Costuras pegadas y cosidas ciegas (GBS) con sellado interno",
+        "Cremallera frontal Chest Zip anti-filtraciones"
+      ],
+      "pros": [
+        "Cubre el rango más amplio de temperaturas de otoño a primavera",
+        "Equilibrio muy logrado entre calidez del torso y soltura de brazos",
+        "Muy buena relación calidad-durabilidad para baños semanales"
+      ],
+      "cons": [
+        "En aguas por debajo de 10 °C con viento fuerte pide gorro y escarpines gruesos",
+        "Excesivo para pleno agosto en el Cantábrico o el Mediterráneo"
+      ],
+      "analysis": "Si solo puedes comprar un traje largo para surfear de octubre a mayo en la península Ibérica o en gran parte del Cono Sur, el 4/3 mm es el comodín absoluto. El Rip Curl Dawn Patrol 4/3 Chest Zip destaca porque sus costuras GBS y su forro térmico interior retienen el calor cuando el agua ronda los 12 °C, sin sentirse como una armadura rígida cuando sube a 16 °C. Consulta su análisis en <a href=\"/rip-curl-dawn-patrol-4-3/\">Rip Curl Dawn Patrol 4/3</a>.",
+      "queryES": "Rip Curl Dawn Patrol 4 3 neopreno",
+      "queryUS": "Rip Curl Dawn Patrol 4 3 chest zip wetsuit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-los-numeros-del-neopreno",
+      "heading": "Qué significan exactamente los números 3/2, 4/3 y 5/4/3 mm",
+      "level": 2,
+      "paragraphs": [
+        "Los números de un traje de surf indican el espesor de la plancha de neopreno en milímetros repartido por zonas anatómicas para equilibrar aislamiento y movilidad:",
+        "El primer número (3, 4 o 5 mm) corresponde al grosor en el torso (pecho y espalda) y normalmente en los muslos, que es donde están los órganos vitales y donde se pierde más calor estando tumbado o sentado esperando la serie. El segundo número (2, 3 o 4 mm) corresponde a los brazos y hombros, más finos para permitir la rotación continua de la remada sin fatigar los deltoides. Cuando ves tres cifras (como 5/4/3), significa 5 mm en torso, 4 mm en piernas y 3 mm en brazos."
+      ]
+    },
+    {
+      "id": "factor-viento-y-sensacion-termica",
+      "heading": "Por qué 15 °C en un día soleado no son lo mismo que 15 °C con viento norte",
+      "level": 2,
+      "paragraphs": [
+        "Mirar solo la temperatura del agua en la boya lleva a errores frecuentes. Cuando estás sentado en tu tabla esperando la serie con el pecho y los hombros fuera del agua, el viento multiplica el enfriamiento por evaporación (wind chill). Un agua a 15 °C en un día sin viento y con sol de primavera se surfea de maravilla con un 3/2 mm; esa misma agua a 15 °C con viento fuerte de 20 nudos y cielo nublado te hará tiritar a los cuarenta minutos si no llevas un 4/3 mm o paneles cortavientos.",
+        "También influye tu metabolismo personal y tu nivel: los surfistas principiantes pasan más tiempo dentro del agua remando y recibiendo espumas, mientras que los avanzados pasan más rato sentados esperando series largas expuestos al aire frío."
+      ],
+      "callout": {
+        "label": "Importancia de las Costuras (GBS vs Flatlock)",
+        "text": "Un 3/2 mm con costuras pegadas y selladas (GBS) abriga prácticamente lo mismo que un 4/3 mm barato de costuras planas perforadas (Flatlock) por donde se cuela el agua helada en cada pato."
+      }
+    },
+    {
+      "id": "cuando-anadir-escarpines-guantes-y-capucha",
+      "heading": "Cuándo dar el paso a escarpines, guantes y capucha",
+      "level": 2,
+      "paragraphs": [
+        "Las extremidades (cabeza, pies y manos) son los radiadores por los que el cuerpo pierde calor más rápido. De nada sirve llevar un 4/3 mm de gama alta si tienes los pies insensibles a los veinte minutos y no puedes sentir la tabla en el take-off.",
+        "La referencia práctica es clara: por debajo de 13–14 °C empieza a usar escarpines de 3 mm (puedes comparar modelos flexibles en <a href=\"/mejores-escarpines-neopreno-surf/\">mejores escarpines de neopreno</a>). Si el agua cae por debajo de 11–12 °C o hay viento gélido, añade guantes de 2–3 mm y capucha o gorro de neopreno; notarás de inmediato que puedes alargar la sesión una hora más."
+      ],
+      "bullets": [
+        "13–14 °C: Escarpines de 3 mm (suela dividida o redonda fina).",
+        "10–12 °C: Escarpines 3–5 mm + guantes 2 mm + gorro/capucha opcional.",
+        "< 10 °C: Traje 5/4 mm con capucha integrada + escarpines 5 mm + guantes 3 mm."
+      ]
+    },
+    {
+      "id": "combinacion-inteligente-de-quiver-de-trajes",
+      "heading": "Cómo cubrir todo el año comprando solo dos trajes (o uno)",
+      "level": 2,
+      "paragraphs": [
+        "Si surfeas todo el año en costas templadas-frías (Cantábrico, Galicia, Portugal, Chile central, California), la combinación más eficiente y económica es tener un 4/3 mm sellado de calidad para invierno/primavera y un 3/2 mm elástico (o 2 mm manga larga) para verano y principios de otoño. Si vives en Canarias o zonas donde el agua oscila todo el año entre 18 °C y 23 °C, un buen 3/2 mm elástico y un shorty o top de 2 mm te cubren el 100 % del calendario.",
+        "Para comparar modelos actuales según tu presupuesto, revisa nuestra guía de <a href=\"/mejores-trajes-neopreno-surf/\">mejores trajes de neopreno para surf</a> y la ficha del <a href=\"/oneill-hyperfreak-chest-zip/\">O'Neill Hyperfreak Chest Zip</a>."
+      ]
+    },
+    {
+      "id": "cuidado-para-que-no-pierda-grosor",
+      "heading": "Por qué un traje viejo de 4/3 mm ya no abriga como el primer invierno",
+      "level": 2,
+      "paragraphs": [
+        "El neopreno aísla gracias a millones de microburbujas de nitrógeno atrapadas dentro de la goma. Con los años, el sol, la presión y los lavados inadecuados, esas burbujas se aplastan y el neopreno pierde espesor real: un 4/3 mm con tres inviernos intensivos a cuestas acaba aislando como un 3/2 mm fino. Endulzarlo siempre en agua fría y secarlo a la sombra alarga su capacidad térmica dos temporadas extra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un 4/3 mm en verano si soy muy friolero?",
+      "answer": "En playas del Atlántico norte (Galicia, Asturias, Portugal centro-norte) donde el agua en agosto puede rondar los 16–18 °C, un 4/3 mm es perfectamente utilizable si eres friolero. En cambio, con agua a 21 °C o más pasarás demasiado calor y te deshidratarás remando."
+    },
+    {
+      "question": "¿Qué diferencia hay entre neopreno Limestone y Yamamoto frente al estándar?",
+      "answer": "El neopreno Limestone (piedra caliza) y el japonés Yamamoto tienen una estructura de celda más cerrada, ligera y elástica que el neopreno tradicional derivado del petróleo. A igual grosor (por ejemplo, 3/2 mm), retienen más calor, absorben menos agua y pesan menos."
+    },
+    {
+      "question": "¿Es mejor comprar un 4/3 mm barato o un 3/2 mm de gama alta?",
+      "answer": "Para aguas entre 13 °C y 16 °C, un 3/2 mm de gama alta con sellado líquido completo, forro térmico y buen ajuste en cuello suele abrigar más y ofrecer muchísima mejor remada que un 4/3 mm básico de costuras sin sellar que filtra agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-escarpines-neopreno-surf",
+    "mejores-trajes-neopreno-surf",
+    "oneill-hyperfreak-chest-zip",
+    "rip-curl-dawn-patrol-4-3"
+  ]
+}

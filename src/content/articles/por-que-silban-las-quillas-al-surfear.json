@@ -1,0 +1,189 @@
+{
+  "id": 228,
+  "slug": "por-que-silban-las-quillas-al-surfear",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Por Qué Silban las Quillas al Surfear y Cómo Solucionarlo",
+  "metaDescription": "Explicación del fenómeno de cavitación y vibración del borde de salida y el ajuste mínimo con lija al agua que lo elimina.",
+  "primaryKeyword": "por que silban quillas surf",
+  "secondaryKeywords": [
+    "por que silban quillas surf amazon",
+    "por que silban quillas surf espana",
+    "por que silban quillas surf latinoamerica",
+    "guia practica por que silban quillas surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"por que silban quillas surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Hidrodinámica y Ajuste de Quillas",
+    "skillLevel": "Intermedio a Avanzado",
+    "waveOrTempRange": "Olas Rápidas y Giros a Alta Velocidad",
+    "systemOrMaterial": "Borde de Salida (Trailing Edge) + Lija al Agua 400–600"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1166,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El silbido o zumbido agudo que producen algunas quillas al acelerar en una ola se debe a la vibración hidrodinámica del borde de salida (trailing edge) cuando tiene un canto demasiado cuadrado o plano de fábrica, generando pequeños vórtices alternos (cavitación/desprendimiento de vórtices). Para eliminarlo en cinco minutos basta lijar suavemente ese borde trasero con lija al agua fina (grano 400–600) creando un ligero bisel de 45 grados.",
+  "comparisonTable": {
+    "caption": "Causas habituales del silbido o vibración en quillas de surf y solución exacta",
+    "headers": [
+      "Causa técnica",
+      "Síntoma en la ola",
+      "Comprobación rápida",
+      "Solución definitiva"
+    ],
+    "rows": [
+      [
+        "Borde de salida cuadrado o romo",
+        "Silbido agudo limpio al coger velocidad",
+        "Pasar la yema del dedo por el canto trasero",
+        "Lijar ligero bisel 45° con lija al agua 400–600"
+      ],
+      [
+        "Tornillo flojo o quilla con holgura",
+        "Vibración sorda o traqueteo en giros",
+        "Mover la punta de la quilla lateralmente",
+        "Apretar tornillos o añadir lámina fina en la base"
+      ],
+      [
+        "Muesca o golpe en el borde de la quilla",
+        "Silbido intermitente tras tocar roca/fondo",
+        "Inspeccionar el perfil a contraluz",
+        "Suavizar la rebaba con lija fina sin alterar el foil"
+      ],
+      [
+        "Foil asimétrico mal acabado",
+        "Zumbido solo al girar hacia un lado",
+        "Comparar ambos lados del perfil trasero",
+        "Igualar suavemente el borde de salida en ambos lados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Performer PC Thruster",
+      "badge": "Acabado Preciso de Fábrica",
+      "bestFor": "Surfistas que buscan quillas polivalentes con foil bien afinado y mínimo riesgo de vibración",
+      "priceRange": "105–130 € / $",
+      "keySpecs": [
+        "Construcción Performance Core con bordes moldeados con precisión",
+        "Inside Foil Technology (IFT) para flujo de agua limpio",
+        "Sistema click-in FCS II con ajuste firme en cajetín"
+      ],
+      "pros": [
+        "Bordes de salida limpios que rara vez generan silbidos",
+        "Excelente equilibrio entre velocidad, giro y control en todo tipo de olas"
+      ],
+      "cons": [
+        "Precio elevado frente a quillas básicas de nylon o composite",
+        "Requiere cajetines FCS II"
+      ],
+      "analysis": "Las quillas de composite barato moldeadas por inyección suelen tener una línea de junta plana en el borde trasero que dispara los silbidos nada más acelerar. Un juego de calidad como las FCS II Performer PC presenta perfiles afinados de fábrica que cortan el agua en silencio y sin turbulencias parasitarias.",
+      "queryES": "FCS II Performer PC thruster quillas surf",
+      "queryUS": "FCS II Performer PC thruster fins"
+    },
+    {
+      "name": "Kit Llave de Quillas + Tornillos + Lija al Agua",
+      "badge": "Mantenimiento en Funda",
+      "bestFor": "Llevar siempre en el coche lo necesario para apretar cajetines y afinar bordes de quillas",
+      "priceRange": "10–16 € / $",
+      "keySpecs": [
+        "Llave hexagonal estándar compatible con FCS, Futures y tapones de invento",
+        "Tornillos de repuesto en acero inoxidable marino",
+        "Hojas de lija al agua de grano fino 400–600 para retoques"
+      ],
+      "pros": [
+        "Soluciona holguras y silbidos en cualquier viaje de surf",
+        "Ocupa el espacio de una pastilla de parafina"
+      ],
+      "cons": [
+        "Hay que lijar con mucha suavidad para no comerse fibra innecesariamente",
+        "Conviene guardar los tornillos en bolsa cerrada para que no se pierdan"
+      ],
+      "analysis": "Tener a mano una llave de quillas con tornillos de repuesto y un trozo pequeño de lija al agua de grano 400 o 600 resuelve el 99 % de los ruidos y vibraciones de la tabla antes de entrar al agua.",
+      "queryES": "llave quillas surf tornillos acero inoxidable",
+      "queryUS": "surfboard fin key and screws kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-silbido-vortices-y-cavitacion",
+      "heading": "La física detrás del silbido: desprendimiento de vórtices",
+      "level": 2,
+      "paragraphs": [
+        "Ese pitido agudo que escuchas justo cuando bombeas fuerte en una ola rápida (muchas veces más perceptible en tablas con quillas grandes de fibra o single fins) se conoce en hidrodinámica como vortex shedding o desprendimiento de vórtices de Von Kármán.",
+        "Cuando el agua fluye a alta velocidad por ambas caras de la quilla y se encuentra con un borde trasero (trailing edge) demasiado grueso, cuadrado o plano, las dos corrientes chocan formando remolinos alternos que hacen vibrar la punta de la quilla a cientos de hercios. Esa vibración actúa como la lengüeta de un instrumento de viento y se amplifica a través de la tabla de surf."
+      ],
+      "bullets": [
+        "No significa que tu tabla esté rota ni que entre agua en el foam.",
+        "Curiosamente, suele aparecer cuando vas surfeando rápido con buena línea.",
+        "Ocurre con más frecuencia en quillas artesanales de fibra (fiberglass) o composite grueso."
+      ]
+    },
+    {
+      "id": "como-eliminar-el-silbido-con-lija-al-agua",
+      "heading": "Cómo quitar el silbido en 5 minutos con lija al agua",
+      "level": 2,
+      "paragraphs": [
+        "Para romper esa simetría de vórtices no hace falta afilar la quilla como un cuchillo peligroso. Basta con crear un micro-bisel asimétrico en el borde trasero de salida (el canto fino que mira hacia la cola de la tabla):",
+        "1) Coge un trozo de lija al agua de grano 400 o 600 humedecida con agua. 2) Pasa la lija suavemente SOLO por una cara del borde trasero (de arriba abajo) en un ángulo aproximado de 45 grados respecto al canto, dando entre 6 y 10 pasadas ligeras. 3) El objetivo es matar el canto cuadrado de fábrica dejando un filo ligeramente oblicuo que rompa la oscilación alterna del agua."
+      ],
+      "callout": {
+        "label": "Precaución de Seguridad",
+        "text": "No afiles el borde hasta dejarlo cortante como una navaja: te cortarías en una caída. Busca un canto suavemente biselado de medio milímetro, nunca un filo vivo."
+      }
+    },
+    {
+      "id": "revisar-holguras-en-cajetines-fcs-y-futures",
+      "heading": "Otra causa común: quillas flojas en cajetines FCS II o Futures",
+      "level": 2,
+      "paragraphs": [
+        "Antes de lijar ninguna quilla, comprueba que no esté bailando dentro del cajetín. Con el uso, los cajetines <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II o Futures</a> acumulan granos de arena que impiden el asiento total, o los tornillos prisioneros pierden media vuelta de apriete y la base vibra.",
+        "Saca las quillas, limpia la ranura con agua dulce y vuelve a montarlas. En el caso de FCS II sin tornillos, si notas una mínima holgura en cajetines viejos, puedes colocar los tornillos de seguridad laterales o pegar un trocito mínimo de cinta de carrocero en la pestaña para que ajuste sin vibrar. Puedes ver qué modelos ofrecen mejor ajuste en nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas FCS y Futures</a>."
+      ]
+    },
+    {
+      "id": "afecta-al-rendimiento-o-velocidad",
+      "heading": "¿Frena la tabla el silbido de las quillas?",
+      "level": 2,
+      "paragraphs": [
+        "Sí, aunque de forma sutil. Toda vibración sonora consume energía cinética del flujo de agua y genera microturbulencia en la zona trasera de la quilla (arrastre inducido). Al suavizar el borde de salida con lija fina o cambiar a quillas con foil bien acabado como las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a> o las <a href=\"/fcs-ii-accelerator-pc/\">Accelerator PC</a>, la tabla se siente más silenciosa, suelta y rápida en la pared."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para solucionar el silbido hoy mismo",
+    "paragraphs": [
+      "Primero comprueba que los tornillos y cajetines estén limpios y firmes. Si la quilla está bien sujeta pero sigue cantando al acelerar, pasa 8 veces lija al agua de grano 400–600 en ángulo de 45° por un solo lado del borde trasero de salida y vuelve al agua: el silencio será inmediato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo estropear unas quillas caras de fibra si las lijo?",
+      "answer": "Si usas lija muy fina (400 o 600) al agua y solo das unas pasadas suaves en el milímetro del borde trasero de salida, no dañas en absoluto la estructura ni el foil de la quilla."
+    },
+    {
+      "question": "¿Por qué silba una quilla nueva de fábrica?",
+      "answer": "Muchas quillas salen del molde o del lijado industrial con el borde de salida cortado recto a 90 grados para protegerlas en el embalaje; ese ángulo recto es precisamente el que dispara los vórtices al surfear rápido."
+    },
+    {
+      "question": "¿Lijar el borde trasero funciona también en quillas single fin grandes?",
+      "answer": "Sí, de hecho los single fins de 8 a 10 pulgadas son los que más suelen silbar en longboards y mid-lengths, y el micro-bisel de 45° con lija al agua elimina el zumbido al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

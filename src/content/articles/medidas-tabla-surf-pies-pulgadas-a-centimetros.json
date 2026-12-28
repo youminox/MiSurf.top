@@ -1,0 +1,213 @@
+{
+  "id": 192,
+  "slug": "medidas-tabla-surf-pies-pulgadas-a-centimetros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablas-softboards-surfskate",
+  "title": "Tabla de Medidas de Surf: Conversión de Pies y Pulgadas a cm",
+  "metaDescription": "Aprende a leer la firma del shaper en tu tabla (longitud, ancho y grosor en fracciones de pulgada) con tabla rápida de conversión métrica.",
+  "primaryKeyword": "medidas tablas de surf conversion",
+  "secondaryKeywords": [
+    "medidas tablas de surf conversion amazon",
+    "medidas tablas de surf conversion espana",
+    "medidas tablas de surf conversion latinoamerica",
+    "guia practica medidas tablas de surf conversion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"medidas tablas de surf conversion\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Catch Surf Odysea Log 7'0\"",
+    "Catch Surf Odysea Skipper 6'6\""
+  ],
+  "surfSpecBadge": {
+    "category": "Dimensiones y Shapers",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Shortboards, Fish, Evolutivos y Longboards",
+    "systemOrMaterial": "Sistema Imperial (pies y pulgadas) a Métrico (cm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1375,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las medidas de una tabla de surf se expresan en sistema imperial con tres cifras escritas en el alma (stringer): longitud en pies y pulgadas (1 pie = 30,48 cm; 1 pulgada = 2,54 cm), ancho en pulgadas y grosor en pulgadas con fracciones. Por ejemplo, una tabla marcada como 6'2\" x 20 1/2\" x 2 5/8\" mide exactamente 188 cm de largo, 52,1 cm de ancho y 6,7 cm de grosor.",
+  "comparisonTable": {
+    "caption": "Tabla rápida de conversión de medidas habituales de tablas de surf (pies/pulgadas a cm)",
+    "headers": [
+      "Medida Imperial (Largo)",
+      "Equivalencia en cm",
+      "Tipo de Tabla Habitual",
+      "Longitud Mínima de Funda"
+    ],
+    "rows": [
+      [
+        "5'8\"",
+        "172,7 cm",
+        "Fish retro / Groveler corto",
+        "5'10\" o 6'0\""
+      ],
+      [
+        "6'0\"",
+        "182,9 cm",
+        "Shortboard estándar / Híbrido",
+        "6'2\" o 6'3\""
+      ],
+      [
+        "6'6\"",
+        "198,1 cm",
+        "Funboard / Mid-length corto / Fish grande",
+        "6'8\" o 7'0\""
+      ],
+      [
+        "7'0\"",
+        "213,4 cm",
+        "Evolutivo / Mini-malibu / Softboard 7'",
+        "7'2\" o 7'6\""
+      ],
+      [
+        "8'0\"",
+        "243,8 cm",
+        "Malibu / Softboard de iniciación",
+        "8'2\" o 8'6\""
+      ],
+      [
+        "9'0\"",
+        "274,3 cm",
+        "Longboard clásico",
+        "9'2\" o 9'6\""
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Catch Surf Odysea Log 7'0\" (213,4 cm / 72 Litros)",
+      "badge": "Referencia Iniciación",
+      "bestFor": "Principiantes que buscan entender cómo se traducen 7'0\" en estabilidad real",
+      "priceRange": "360–420 € / $",
+      "keySpecs": [
+        "Medidas: 7'0\" (213,4 cm) x 22,0\" (55,9 cm) x 3,125\" (7,9 cm)",
+        "Volumen total: 72 litros",
+        "Triple stringer interno de madera de arce",
+        "Sistema de 3 quillas thruster seguro para principiantes"
+      ],
+      "pros": [
+        "Excelente anchura de 56 cm que perdona errores al ponerte de pie",
+        "Cabe en la mayoría de coches medianos abatiendo un asiento",
+        "Muy resistente a golpes en la orilla"
+      ],
+      "cons": [
+        "Más pesada que un evolutivo de fibra de igual tamaño",
+        "En olas por encima de 1,5 m resulta difícil hacer el pato"
+      ],
+      "analysis": "La <a href=\"/catch-surf-odysea-log/\">Catch Surf Odysea Log</a> en medida 7'0\" es el ejemplo perfecto para visualizar qué significa cada número de la firma del shaper: sus 213 cm de largo y casi 56 cm de ancho ofrecen una plataforma muy estable, mientras que sus 7,9 cm de grosor elevan el volumen hasta los 72 litros. Es una de las opciones más recomendadas dentro de las <a href=\"/mejores-tablas-surf-principiantes/\">mejores tablas de surf para principiantes</a>.",
+      "queryES": "Catch Surf Odysea Log 7 0",
+      "queryUS": "Catch Surf Odysea Log 7 0 surfboard"
+    },
+    {
+      "name": "Catch Surf Odysea Skipper 6'6\" (198,1 cm / 55 Litros)",
+      "badge": "Transición Ágil",
+      "bestFor": "Surfistas en progresión que bajan de un 8'0\" hacia una tabla más manejable",
+      "priceRange": "340–400 € / $",
+      "keySpecs": [
+        "Medidas: 6'6\" (198,1 cm) x 22,0\" (55,9 cm) x 3,125\" (7,9 cm)",
+        "Volumen total: 55 litros",
+        "Cola swallow (fish) para mayor agarre en giros",
+        "Configuración Quad (4 quillas) de alta velocidad"
+      ],
+      "pros": [
+        "Mantiene el mismo ancho de 22 pulgadas que un evolutivo pero en menos de 2 metros",
+        "Gira con mucha más soltura que un softboard de 8 pies",
+        "Ideal para olas de verano y beach breaks rápidos"
+      ],
+      "cons": [
+        "Exige mejor colocación de remada que un 7'0\" u 8'0\"",
+        "No es adecuada para adultos principiantes desde cero por encima de 75 kg"
+      ],
+      "analysis": "Comparar la <a href=\"/catch-surf-odysea-skipper/\">Catch Surf Odysea Skipper 6'6\"</a> con la Log 7'0\" demuestra por qué no basta con mirar la longitud: aunque mide solo 15 cm menos de largo, su volumen baja de 72 a 55 litros al tener menos superficie total y una cola fish recortada. Entender esa relación entre largo, ancho, grosor y litros evita comprar una tabla demasiado pequeña antes de tiempo.",
+      "queryES": "Catch Surf Odysea Skipper 6 6",
+      "queryUS": "Catch Surf Odysea Skipper 6 6 surfboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-firma-del-shaper",
+      "heading": "Cómo leer la firma del shaper en el stringer de tu tabla",
+      "level": 2,
+      "paragraphs": [
+        "Si le das la vuelta a cualquier tabla de surf de fibra o epoxi, verás escritas a mano o impresas cerca del nervio central (stringer) una serie de cifras seguidas de comillas simples (') y dobles (\"). La comilla simple representa pies (feet, 30,48 cm cada uno) y la comilla doble representa pulgadas (inches, 2,54 cm cada una).",
+        "Siempre aparecen en el mismo orden estricto: **Longitud x Anchura x Grosor**, y justo al final suele añadirse la letra **V** o **L** indicando el volumen total en litros (por ejemplo, `6'0\" x 19 3/4\" x 2 1/2\" - 31.5 L`). Recuerda que cada pie se divide en 12 pulgadas, así que después de `5'11\"` viene `6'0\"`, nunca `5'12\"`."
+      ]
+    },
+    {
+      "id": "fracciones-de-pulgada-a-cm",
+      "heading": "Equivalencia de las fracciones de pulgada en ancho y grosor",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la longitud suele indicarse en pies y pulgadas enteras, el ancho (entre 18\" y 23\") y el grosor (entre 2\" y 3 1/2\") utilizan fracciones de pulgada o decimales. Dominar estas fracciones te permite saber al instante si una tabla es fina como una cuchilla o gruesa y flotante:",
+        "En la práctica, 1/8 de pulgada equivale a unos 3 milímetros (0,32 cm), 1/4 de pulgada son 0,64 cm y 1/2 pulgada son 1,27 cm. Así, pasar de un grosor de 2 3/8\" (6,0 cm) a 2 5/8\" (6,7 cm) supone ganar casi un centímetro entero de espuma bajo el pecho, lo que cambia radicalmente la facilidad de remada."
+      ],
+      "bullets": [
+        "1/8\" = 0,125\" = 0,32 cm (ajuste fino de grosor o ancho).",
+        "1/4\" = 0,25\" = 0,64 cm (diferencia apreciable en flotabilidad).",
+        "3/8\" = 0,375\" = 0,95 cm (casi 1 cm completo).",
+        "1/2\" = 0,50\" = 1,27 cm (cambio claro de gama de volumen).",
+        "5/8\" = 0,625\" = 1,59 cm (muy habitual en grosores de shortboard diario: 2 5/8\").",
+        "3/4\" = 0,75\" = 1,91 cm (habitual en anchos híbridos: 19 3/4\" o 20 3/4\")."
+      ]
+    },
+    {
+      "id": "por-que-los-centimetros-no-lo-son-todo",
+      "heading": "Por qué dos tablas con los mismos centímetros flotan distinto",
+      "level": 2,
+      "paragraphs": [
+        "Medir una tabla en centímetros es imprescindible para saber si cabe en el maletero del coche, en el ascensor o dentro de una funda de viaje, pero no basta para saber si te servirá en el agua. Dos tablas de 183 cm (6'0\") de largo, 50 cm de ancho y 6,3 cm de grosor pueden tener 5 litros de diferencia entre sí.",
+        "La clave está en la distribución del volumen: un shortboard afilado con nariz estrecha y cantos finos puede marcar 28 litros, mientras que un fish o híbrido con la misma longitud, nariz ancha y cantos llenos alcanza los 35 litros. Por eso, además de convertir las medidas a centímetros, conviene usar nuestra <a href=\"/calculadora-volumen-tabla/\">calculadora de volumen de tabla</a> para cruzar tu peso y nivel con los litros reales."
+      ],
+      "callout": {
+        "label": "Fórmula Mental Rápida",
+        "text": "Para estimar rápido los centímetros de cualquier tabla en la tienda, multiplica los pies por 30 y suma 2,5 cm por cada pulgada. Ejemplo: 6'4\" -> (6 × 30) + (4 × 2,5) = 180 + 10 = 190 cm (medida exacta: 193 cm). Para comprar funda o medir el coche, usa siempre la conversión exacta de 30,48 cm y 2,54 cm."
+      }
+    },
+    {
+      "id": "como-medir-una-tabla-sin-firma",
+      "heading": "Cómo medir tú mismo una tabla vieja que ha borrado sus números",
+      "level": 2,
+      "paragraphs": [
+        "Si compras una tabla de segunda mano con el stringer repintado o los números borrados, puedes sacar las medidas reales en casa con un metro flexible. Mide primero la longitud siguiendo la curva de la parte inferior (desde la punta hasta el extremo de la cola). Mide después el ancho justo en el punto más ancho de la tabla, perpendicular al canto.",
+        "El grosor es más difícil de medir con precisión sin un calibre de shaper (pinzas grandes), pero puedes apoyar la tabla plana sobre una mesa y medir con una escuadra la altura máxima en el centro de la cubierta, restando la curvatura del cóncavo si es apreciable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo usar medidas métricas y cuándo seguir usando pulgadas",
+    "paragraphs": [
+      "Utiliza los centímetros siempre para la logística: comprobar si la tabla entra en tu coche, elegir la medida exacta de la funda o verificar las dimensiones máximas de facturación en una aerolínea.",
+      "Para hablar con shapers, comparar modelos en tiendas de surf o buscar tu próxima tabla en Amazon, acostúmbrate al sistema de pies, pulgadas y litros, ya que toda la industria internacional fabrica bajo esas referencias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos centímetros mide una tabla de surf de 6'0\"?",
+      "answer": "Una tabla de 6'0\" (6 pies y 0 pulgadas) mide exactamente 182,88 centímetros (aproximadamente 183 cm). Si necesitas una funda para ella, busca una 6'2\" o 6'3\" (188–190 cm) para que cierre holgada."
+    },
+    {
+      "question": "¿Qué significa 2 1/2\" en el grosor de una tabla?",
+      "answer": "Significa 2 pulgadas y media de espesor máximo en el centro de la tabla, lo que equivale a 6,35 centímetros. Es un grosor estándar para shortboards de surfistas de entre 70 y 80 kg."
+    },
+    {
+      "question": "¿Por qué las tablas de surf siguen midiendo en pies y pulgadas en España y Latinoamérica?",
+      "answer": "Porque la industria moderna del surf se estandarizó en California, Hawái y Australia durante el siglo XX, y todos los blanks (bloques de espuma), plantillas de shapers y programas de diseño CAD siguen trabajando en sistema imperial."
+    }
+  ],
+  "relatedSlugs": [
+    "catch-surf-odysea-log",
+    "mejores-surfskates-entrenar-surf",
+    "mejores-tablas-surf-principiantes",
+    "catch-surf-odysea-skipper"
+  ]
+}

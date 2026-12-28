@@ -1,0 +1,277 @@
+{
+  "id": 199,
+  "slug": "quillas-quad-cuatro-quillas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "quillas-sistemas-surf",
+  "title": "Mejores Quillas Quad (4 Quillas) para Olas Rápidas",
+  "metaDescription": "Comparamos sets quad y packs de 5 quillas convertibles para tablas híbridas, fish y tubos donde necesitas aceleración sin freno central.",
+  "primaryKeyword": "quillas quad surf",
+  "secondaryKeywords": [
+    "quillas quad surf amazon",
+    "quillas quad surf espana",
+    "quillas quad surf latinoamerica",
+    "comparativa quillas quad surf"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"quillas quad surf\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "FCS II Performer Quad",
+    "Futures Alpha Controller Quad",
+    "Ho Stevie! Quad Honeycomb",
+    "Dorsal Quad Set"
+  ],
+  "surfSpecBadge": {
+    "category": "Quillas Quad (4 Quillas)",
+    "skillLevel": "Intermedio y Avanzado",
+    "waveOrTempRange": "Olas rápidas, tubos y verano flojo",
+    "systemOrMaterial": "Performance Core / Alpha Carbon / Honeycomb (FCS II y Futures)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1501,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un juego de 4 quillas (quad) elimina el freno hidrodinámico de la quilla central y canaliza el flujo de agua por el centro hacia la cola, generando más velocidad y aceleración en olas rápidas, tubos o secciones planas. Para tablas all-round e híbridas, las FCS II Performer Quad y Futures Alpha Controller Quad ofrecen el mejor equilibrio entre empuje y control; para presupuestos ajustados, los packs Honeycomb de Ho Stevie! cumplen con creces.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores juegos de quillas Quad en FCS II y Futures",
+    "headers": [
+      "Modelo",
+      "Sistema",
+      "Material",
+      "Foil Trasero",
+      "Comportamiento Ideal"
+    ],
+    "rows": [
+      [
+        "FCS II Performer Quad (4 o 5 quillas)",
+        "FCS II",
+        "Performance Core (PC) o PC Carbon",
+        "80/20 (versátil)",
+        "Tablas híbridas y shortboards diarios con respuesta predecible"
+      ],
+      [
+        "Futures Alpha Controller Quad",
+        "Futures",
+        "C6 Carbon + redes recicladas (Alpha)",
+        "V2 (Split Foil)",
+        "Fish anchos y colas anchas de verano buscando máxima aceleración"
+      ],
+      [
+        "Ho Stevie! Quad Honeycomb",
+        "Dual Tab (FCS) / Single Tab (Futures)",
+        "Honeycomb + Fibra de vidrio",
+        "50/50 o 80/20 según talla",
+        "Opción calidad-precio ligera para olas pequeñas y medianas"
+      ],
+      [
+        "Dorsal Quad / 5-Fin Set",
+        "Compatible FCS / Futures",
+        "Nylon reforzado con fibra / Honeycomb",
+        "Simétrico 50/50",
+        "Principiantes/intermedios o softboards rígidos que buscan probar quad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Performer PC Quad Set",
+      "badge": "Más Equilibrado FCS II",
+      "bestFor": "Shortboards convertibles, híbridos y surfistas que pasan de thruster a quad",
+      "priceRange": "125–155 € / $",
+      "keySpecs": [
+        "Construcción Performance Core (PC) con flexión progresiva",
+        "Delanteras Performer equilibradas + Traseras Quad con foil 80/20",
+        "Sistema de anclaje rápido FCS II sin tornillos",
+        "Disponible también en pack de 5 quillas (Tri-Quad) para máxima versatilidad"
+      ],
+      "pros": [
+        "Transición muy natural si vienes de usar thruster Performer",
+        "El foil 80/20 en las traseras aporta fluidez al enlazar giros sin bloquear",
+        "Si compras el pack de 5 quillas cubres todas las condiciones del año"
+      ],
+      "cons": [
+        "Precio elevado en la versión PC Carbon",
+        "En olas muy huecas de más de 2 metros, un thruster puede dar algo más de retención en el labio"
+      ],
+      "analysis": "Las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a> son el estándar todo-terreno en thruster, y su versión Quad mantiene esa misma nobleza de comportamiento añadiendo un extra claro de velocidad en línea recta. Al montar las traseras con un perfil 80/20 (ligeramente abombadas por el interior), la tabla no se siente tan suelta ni nerviosa como con algunos quads puros de foil plano. Si tienes una tabla de 5 cajetines y quieres experimentar con cuatro quillas sin perder seguridad en los bottom turns, es la apuesta más segura.",
+      "queryES": "FCS II Performer Quad quillas",
+      "queryUS": "FCS II Performer PC Quad fins"
+    },
+    {
+      "name": "Futures Alpha Controller Quad",
+      "badge": "Mejor Para Colas Anchas",
+      "bestFor": "Fish híbridos, grovelers de cola ancha y olas pequeñas donde falta empuje",
+      "priceRange": "110–135 € / $",
+      "keySpecs": [
+        "Material Alpha ligero fabricado en EE. UU. con carbono C6 y redes recicladas",
+        "Diseño Split Keel / Controller con gran superficie en delanteras y traseras",
+        "Foil V2 que acelera el flujo de agua en olas con poca fuerza",
+        "Sistema Futures de cajetín único de alta rigidez"
+      ],
+      "pros": [
+        "Transforma tablas anchas lentas en auténticos cohetes desde la primera remada",
+        "Muy ligeras en la cola a pesar de su gran área superficial",
+        "Precio más contenido que las gamas de carbono puro"
+      ],
+      "cons": [
+        "Demasiada superficie para shortboards estrechos de alto rendimiento",
+        "No recomendable para surfistas muy ligeros (< 60 kg) en olas pequeñas"
+      ],
+      "analysis": "Las Futures Controller son legendarias entre quienes surfean tablas anchas tipo fish moderno, mini-simmons o grovelers en olas fofas. Su secreto es repartir una superficie generosa entre las cuatro quillas (casi como dividir una quilla keel en dos), logrando que la tabla planee por encima de secciones planas sin hundir la cola. La construcción Alpha con carbono C6 reduce drásticamente el peso y aporta una respuesta viva y elástica muy divertida.",
+      "queryES": "Futures Alpha Controller Quad",
+      "queryUS": "Futures Alpha Controller Quad fins"
+    },
+    {
+      "name": "Ho Stevie! Quad Honeycomb (4 o 5 Quillas)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes buscan probar el sistema quad en Honeycomb ligero sin gastar 130 €",
+      "priceRange": "55–78 € / $",
+      "keySpecs": [
+        "Núcleo Honeycomb (panal de abeja) laminado en fibra de vidrio",
+        "Disponible para cajetines Twin Tab (FCS/FCS II) y Single Tab (Futures)",
+        "Incluye llave de quillas, tornillos y bolsa de transporte",
+        "Opción de pack de 5 quillas para alternar entre Tri-Fin y Quad"
+      ],
+      "pros": [
+        "Peso ligero y flexión muy equilibrada para olas de hasta 1,8 metros",
+        "Excelente precio en Amazon tanto en versión 4 como 5 quillas",
+        "Incluye todos los tornillos y llave listos para montar"
+      ],
+      "cons": [
+        "En cajetines FCS II requiere apretar tornillos laterales",
+        "El acabado de pintura es algo menos resistente a roces que Futures/FCS originales"
+      ],
+      "analysis": "Muchos surfistas tienen tablas con 5 cajetines y nunca han probado las 4 quillas porque gastar 130 euros en un juego nuevo impone respeto. Los packs Quad y 5-Fin Honeycomb de Ho Stevie! eliminan esa barrera: ofrecen construcción real de panal de abeja y fibra de vidrio con un peso muy bajo y una respuesta limpia en olas de playa. Para un surfing intermedio en días de verano y entretiempo, rinden de forma sorprendente.",
+      "queryES": "Ho Stevie Quad Honeycomb quillas",
+      "queryUS": "Ho Stevie Quad Honeycomb surfboard fins"
+    },
+    {
+      "name": "Dorsal Quad / 5-Fin Set (Glass Filled / Honeycomb)",
+      "badge": "Opción Económica",
+      "bestFor": "Tablas de progresión, softboards con cajetines FCS y presupuesto ajustado",
+      "priceRange": "35–55 € / $",
+      "keySpecs": [
+        "Composite reforzado con fibra de vidrio o núcleo Honeycomb",
+        "Plantilla neutra compatible con cajetines estándar de dos pestañas o Futures",
+        "Pack completo de 4 o 5 quillas en varios colores",
+        "Flexión media-alta tolerante con errores"
+      ],
+      "pros": [
+        "Muy económica para tener un juego de repuesto en el coche o de viaje",
+        "Resistente a golpes leves en orillas de arena",
+        "Fácil disponibilidad en Amazon España y USA"
+      ],
+      "cons": [
+        "Menos rigidez torsional en giros potentes que las quillas Performance Core",
+        "Acabado de bordes menos afilado hidrodinámicamente"
+      ],
+      "analysis": "Dorsal ofrece juegos quad muy asequibles ideales para surfistas en progresión que quieren experimentar cómo acelera su evolutivo o tabla híbrida al quitar la quilla central. Aunque no tienen la precisión quirúrgica de unas <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a> en olas potentes, cumplen perfectamente en baños diarios de medio metro a metro y medio.",
+      "queryES": "Dorsal Quad quillas surf",
+      "queryUS": "Dorsal Quad surfboard fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-un-quad-en-el-agua",
+      "heading": "Por qué un quad acelera más que un thruster en olas rápidas",
+      "level": 2,
+      "paragraphs": [
+        "En una configuración thruster (tres quillas), la quilla central actúa como un timón que estabiliza la cola, pero también genera un freno hidrodinámico directo justo en el eje de avance de la tabla. Al quitar esa quilla central y colocar dos quillas traseras pequeñas cerca de los cantos, el agua fluye libremente por el centro y se acelera entre las quillas delanteras y traseras como a través de una tobera (efecto Venturi).",
+        "El resultado en el agua es inmediato: la tabla sale disparada tras el take-off, cruza secciones rápidas donde un thruster se quedaría atrapado y mantiene mejor la línea en la parte alta de la pared dentro de un tubo. Por el contrario, al no tener punto de pivote central, el quad tiende a dibujar arcos de giro más amplios y requiere apoyar bien el canto."
+      ]
+    },
+    {
+      "id": "cuando-elegir-quad-vs-thruster",
+      "heading": "Cuándo montar 4 quillas y cuándo volver a las 3 quillas",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja de las tablas modernas con cinco cajetines (5-fin setup) es poder cambiar la personalidad de la misma tabla en dos minutos según el parte de olas del día:"
+      ],
+      "bullets": [
+        "Usa Quad en olas rápidas que tienden a cerrar (para pasar secciones a toda velocidad).",
+        "Usa Quad en olas pequeñas y fofas de verano donde necesitas generar inercia propia sin perder flotación.",
+        "Usa Quad en olas tuberas limpias donde quieres clavarte alto en la pared y acelerar por el tubo.",
+        "Vuelve al Thruster en beach breaks picados y desordenados donde necesitas giros cerrados verticales de arriba abajo y máximo control en el labio."
+      ],
+      "callout": {
+        "label": "Ahorro Inteligente: Pack de 5 Quillas",
+        "text": "Si tu tabla tiene cinco cajetines y aún no tienes claro qué configuración te gusta más, busca un pack de 5 quillas (Tri-Quad) en nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf FCS y Futures</a>. Te llevas las 3 de thruster más las 2 traseras de quad en un solo estuche."
+      }
+    },
+    {
+      "id": "foil-trasero-80-20-vs-50-50-vs-flat",
+      "heading": "El secreto oculto de las quillas traseras de quad: el foil (80/20 vs. 50/50)",
+      "level": 2,
+      "paragraphs": [
+        "No todas las quillas traseras de quad se sienten igual. Un juego de quad se compone de dos quillas delanteras grandes (similares a las laterales de un thruster) y dos traseras más pequeñas (quad rears). La forma de la cara interior de esas dos traseras define el carácter del conjunto.",
+        "Un foil **50/50** (simétrico por ambas caras) aporta más estabilidad y agarre en línea recta, ideal para olas grandes o tubos donde no quieres que la cola derrape. Un foil **80/20** o **Flat** (plano o casi plano por dentro) genera más sustentación y libera la cola con mayor facilidad para hacer giros sueltos en olas de playa cotidianas."
+      ],
+      "table": {
+        "caption": "Cómo influye la talla y colocación de las traseras en tu tabla",
+        "headers": [
+          "Tipo de Cola de Tabla",
+          "Tamaño Trasero Ideal",
+          "Sensación Resultante"
+        ],
+        "rows": [
+          [
+            "Cola estrecha (Rounded Pin / Thumb)",
+            "Traseras pequeñas (GX / QD2 3.75\")",
+            "Giro rápido y suelto sin bloquear la cola estrecha"
+          ],
+          [
+            "Cola media (Squash / Swallow estándar)",
+            "Traseras medias (80/20, ~100 mm)",
+            "Equilibrio entre aceleración y giro fluido"
+          ],
+          [
+            "Cola ancha (Fish / Groveler ancho)",
+            "Traseras grandes tipo Split Keel / Controller",
+            "Máximo agarre en canto ancho y proyección brutal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-fcs-ii-vs-futures",
+      "heading": "Verifica tus cajetines antes de pedir un set Quad",
+      "level": 2,
+      "paragraphs": [
+        "En un juego de 4 quillas, equivocarse de sistema es un error caro porque son cuatro piezas distintas. Revisa los cinco cajetines de tu tabla: si tienen ranuras dobles sin tornillo delantero son FCS II (compatibles también con quillas FCS antiguas de dos pestañas usando tornillos), mientras que si son cajas rectangulares largas con un tornillo en la punta son Futures. Puedes repasar las diferencias exactas en <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs. Futures</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu primer juego de quillas Quad",
+    "paragraphs": [
+      "Si surfeas un shortboard híbrido o una tabla all-round de 5 cajetines, un set equilibrado como las FCS II Performer Quad (mejor aún en pack de 5 quillas) o las Ho Stevie! Quad Honeycomb te dará velocidad extra sin obligarte a cambiar tu técnica de giro.",
+      "Si lo que buscas es exprimir un fish moderno o un groveler de cola muy ancha en olas flojas, apuesta por quillas traseras de mayor área como las Futures Alpha Controller Quad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar las dos quillas delanteras de un thruster y comprar solo dos traseras de quad?",
+      "answer": "Sí, es una práctica muy habitual y económica: mantienes tus quillas delanteras favoritas y añades un par de quad rears compatibles (FCS II o Futures) de tamaño acorde a tu peso y cola de tabla."
+    },
+    {
+      "question": "¿Un quad es más difícil de surfear para principiantes que un thruster?",
+      "answer": "En olas pequeñas puede resultar incluso más rápido y divertido para cruzar secciones, pero en giros fuertes puede sentirse algo más suelto y menos predecible que un thruster si aún no dominas el apoyo sobre el canto."
+    },
+    {
+      "question": "¿Cuál es el tamaño correcto de quillas quad según mi peso?",
+      "answer": "Sigue la misma referencia de tallas que en thruster: talla S hasta 65 kg, talla M entre 65 y 80 kg, y talla L por encima de 80 kg, salvo en tablas fish muy anchas donde se suelen usar plantillas específicas grandes."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

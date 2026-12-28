@@ -1,0 +1,191 @@
+{
+  "id": 110,
+  "slug": "como-afectan-mareas-vivas-muertas-al-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Cómo Afectan las Mareas Vivas y Muertas a cada Playa de Surf",
+  "metaDescription": "Por qué un mismo spot funciona perfecto en media marea subiendo y cierra por completo en pleamar o bajamar extrema.",
+  "primaryKeyword": "como afectan mareas al surf",
+  "secondaryKeywords": [
+    "como afectan mareas al surf amazon",
+    "como afectan mareas al surf espana",
+    "como afectan mareas al surf latinoamerica",
+    "guia practica como afectan mareas al surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como afectan mareas al surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Lectura del Mar y Previsión",
+    "skillLevel": "Todos los Niveles",
+    "waveOrTempRange": "Coeficientes 25–115 (Mareas Muertas a Vivas)",
+    "systemOrMaterial": "Batimetría, Fondos de Arena/Roca y Relojes de Mareas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mareas determinan cuánta agua cubre el banco de arena o el arrecife sobre el que rompe la ola. En mareas vivas (luna llena y luna nueva, coeficientes altos) el nivel sube y baja con rapidez y gran amplitud, activando spots que necesitan mucha agua o generando corrientes fuertes. En mareas muertas (cuarto creciente y menguante) el cambio es suave, lo que permite sesiones más largas y estables en beach breaks sensibles.",
+  "comparisonTable": {
+    "caption": "Comportamiento típico del mar según el tipo de marea y el fondo de la playa",
+    "headers": [
+      "Parámetro",
+      "Mareas Vivas (Coef. 80–115)",
+      "Mareas Medias (Coef. 55–79)",
+      "Mareas Muertas (Coef. 25–54)"
+    ],
+    "rows": [
+      [
+        "Rango entre pleamar y bajamar",
+        "Muy amplio (hasta 4–5 m en el Cantábrico)",
+        "Moderado (2,5–3,5 m)",
+        "Reducido (1–2 m según zona)"
+      ],
+      [
+        "Velocidad de cambio del pico",
+        "Rápido: la ola puede cambiar en 45–60 minutos",
+        "Progresivo: ventanas de 2–3 horas estables",
+        "Muy lento: condiciones casi constantes"
+      ],
+      [
+        "Corrientes y resacas",
+        "Más intensas al vaciar y llenar bahías",
+        "Predecibles y manejables",
+        "Suaves, ideales para iniciación"
+      ],
+      [
+        "Tipo de spot beneficiado",
+        "Spots de pleamar protegidos y olas de losa profunda",
+        "La mayoría de beach breaks y point breaks",
+        "Playas expuestas que cierran con poca agua"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio G-Shock G-Lide GBX-100",
+      "badge": "Control de Mareas",
+      "bestFor": "Surfistas que quieren consultar gráfico de mareas, coeficiente y horas de luz directamente en la muñeca",
+      "priceRange": "140–170 € / $",
+      "keySpecs": [
+        "Más de 3.300 spots preprogramados con tabla de mareas y fase lunar",
+        "Pantalla MIP de alto contraste legible bajo sol directo",
+        "Resistencia al agua 200 m y conectividad Bluetooth con app móvil"
+      ],
+      "pros": [
+        "Permite anticipar cuándo va a cambiar la ola sin salir del agua",
+        "Muestra horas exactas de amanecer, atardecer y pleamar/bajamar"
+      ],
+      "cons": [
+        "No incluye GPS para registrar distancia remada o velocidad de ola",
+        "Requiere configurar la ubicación mediante la app la primera vez"
+      ],
+      "analysis": "Tener un reloj con gráfico de mareas como el Casio G-Shock G-Lide GBX-100 transforma la forma en la que planificas tus baños, especialmente en costas atlánticas con coeficientes altos donde el fondo cambia cada hora. Su pantalla MIP muestra de un vistazo en qué punto de la curva estás —si subiendo con fuerza o llegando al repunte de pleamar— y te ayuda a cruzar ese dato con las previsiones que miras antes de salir de casa.",
+      "queryES": "Casio G-Shock GBX-100 surf mareas",
+      "queryUS": "Casio G-Shock GBX-100 tide watch"
+    },
+    {
+      "name": "Rip Curl SearchGPS 2",
+      "badge": "Mareas + Registro GPS",
+      "bestFor": "Quienes desean combinar datos de marea en tiempo real con conteo de olas y velocidad máxima",
+      "priceRange": "240–290 € / $",
+      "keySpecs": [
+        "Sincronización automática de mareas mediante red Surfline para más de 1.400 playas",
+        "GPS integrado para medir olas surfeadas, distancia de remada y velocidad punta",
+        "Sumergible 100 m con correa de silicona ligera"
+      ],
+      "pros": [
+        "Muy ligero en la muñeca y con dígitos grandes de lectura rápida",
+        "Mareas automáticas sin necesidad de calibrar puertos cercanos"
+      ],
+      "cons": [
+        "Batería recargable cada pocos días si usas el GPS a diario",
+        "Precio más elevado que un reloj de mareas sin GPS"
+      ],
+      "analysis": "El Rip Curl SearchGPS 2 va un paso más allá de la simple tabla de mareas: además de indicarte la altura actual y la tendencia de la marea en el pico donde estás, registra cada ola que coges y la velocidad de tu mejor serie. Es especialmente útil para comparar después en casa con qué altura exacta de marea tu playa favorita dio los mejores recorridos.",
+      "queryES": "Rip Curl SearchGPS 2 reloj surf",
+      "queryUS": "Rip Curl SearchGPS 2 surf watch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-mareas-vivas-muertas",
+      "heading": "Por qué se producen las mareas vivas y las mareas muertas",
+      "level": 2,
+      "paragraphs": [
+        "Las mareas nacen de la atracción gravitatoria que ejercen la Luna y el Sol sobre los océanos. Cuando la Tierra, la Luna y el Sol se alinean —durante la luna llena y la luna nueva— sus fuerzas se suman, dando lugar a las mareas vivas. En esos días, las pleamares alcanzan cotas más altas y las bajamares descienden mucho más de lo habitual.",
+        "Por el contrario, durante los cuartos creciente y menguante, el Sol y la Luna forman un ángulo recto respecto a la Tierra. Sus fuerzas se compensan parcialmente y se producen las mareas muertas, donde la diferencia entre la pleamar y la bajamar es mínima. En España (sobre todo en el Cantábrico y Galicia) este fenómeno es muy marcado frente al Mediterráneo, mientras que en el Pacífico latinoamericano (Costa Rica, Perú, Chile o México) las variaciones también condicionan la entrada en arrecifes y desembocaduras."
+      ]
+    },
+    {
+      "id": "como-cambia-ola-segun-profundidad",
+      "heading": "Cómo reacciona la ola según la profundidad del fondo",
+      "level": 2,
+      "paragraphs": [
+        "Una ola empieza a romper cuando la profundidad del agua equivale aproximadamente a 1,3 veces la altura de la propia ola. Si llega un swell de metro y medio, la energía rozará el fondo y levantará el labio cuando queden unos dos metros de columna de agua. Por eso, variar dos metros el nivel de la marea transforma por completo una misma playa.",
+        "Si hay demasiada agua sobre el banco (pleamar viva), la ola no llega a sentir el fondo, pasa de largo como una ondulación fofa y termina muriendo en la orilla en un cerrote de espuma (shorebreak). Si hay demasiado poca agua (bajamar viva), la ola choca de golpe contra un escalón brusco y cierra entera a la vez, haciendo casi imposible recorrer la pared."
+      ],
+      "bullets": [
+        "Beach breaks (fondos de arena): suelen dar su mejor versión en media marea subiendo o bajando, aunque cada banco de arena tiene su punto dulce",
+        "Point breaks y reefs (fondos de roca o coral): son mucho más sensibles; algunos solo son surfeables en pleamar para evitar tocar las piedras",
+        "Desembocaduras de río: en marea bajando viva generan corrientes hacia fuera que facilitan la remada, pero exigen precaución para no derivar demasiado"
+      ]
+    },
+    {
+      "id": "efecto-empuje-marea-subiendo-vs-bajando",
+      "heading": "Marea subiendo vs marea bajando: el mito del «empuje»",
+      "level": 2,
+      "paragraphs": [
+        "Muchos surfistas locales prefieren la marea subiendo (llenante) frente a la marea bajando (vaciante). Aunque la masa de agua que entra ayuda ligeramente a limpiar las secciones y aporta algo más de fuerza a la pared, el motivo real suele ser geométrico: al subir la marea, el agua va cubriendo los bancos más cercanos a la orilla y permite que las olas rompan con más recorrido antes de quedar secas.",
+        "Sin embargo, en días de mareas vivas muy grandes, la bajamar extrema puede dejar al descubierto bancos exteriores que normalmente están demasiado profundos, regalando olas huecas y potentes durante apenas una hora. Aprender a cruzar el horario de mareas con la dirección y periodo del swell es tan importante como saber <a href=\"/como-leer-windguru-partes-olas-surf/\">leer los partes de olas en Windguru</a>."
+      ],
+      "callout": {
+        "label": "Seguridad en el Pico",
+        "text": "Durante mareas vivas, el cambio rápido de volumen de agua intensifica las corrientes laterales y de retorno. Si te ves arrastrado hacia mar abierto, recuerda siempre cómo <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">salir de una corriente de resaca sin agotar fuerzas</a>."
+      }
+    },
+    {
+      "id": "como-planificar-sesion-reloj-mareas",
+      "heading": "Cómo planificar tus baños según el coeficiente de marea",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cargar la tabla en el coche, revisa dos datos en tu aplicación o en uno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a>: la hora exacta de la pleamar/bajamar y el coeficiente (de 20 a 120).",
+        "Si el coeficiente supera 85, la ventana buena de un pico concreto puede durar apenas 60 o 90 minutos: llega puntual porque la ola cambiará rápido ante tus ojos. Si el coeficiente está por debajo de 45, tendrás hasta tres o cuatro horas de condiciones muy parecidas. Además, en días de mareas vivas conviene llevar <a href=\"/tapones-oidos-surf-surfears/\">tapones de oído como los SurfEars</a> si entras en picos ventosos o de agua fría con corrientes fuertes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramienta necesitas para controlar las mareas sin fallar el baño",
+    "paragraphs": [
+      "Llevar un diario mental —o anotar en el móvil— con qué altura exacta de marea (en metros sobre el cero hidrográfico, más preciso que mirar solo «media marea») funcionó bien tu playa habitual te ahorrará decenas de madrugones en vano. Dos días con el mismo parte de olas y viento pueden ser opuestos si uno coincide con marea muerta y el otro con coeficiente 105.",
+      "Si buscas llevar ese control dentro del agua sin depender del teléfono en el coche, un reloj de mareas digital resistente a 200 metros es una inversión duradera que amortizarás en cada viaje y cambio de estación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor surfear con marea alta o marea baja?",
+      "answer": "No existe una regla universal porque depende de la pendiente y el fondo de cada playa. La mayoría de playas de arena funcionan mejor entre media marea y subiendo, mientras que ciertos arrecifes profundos necesitan bajamar para que la ola rompa con fuerza."
+    },
+    {
+      "question": "¿Qué significa exactamente el coeficiente de mareas?",
+      "answer": "Es una escala que va de 20 (marea muerta mínima) a 120 (marea viva máxima). Cuanto más alto es el coeficiente, mayor es la diferencia de metros entre la bajamar y la pleamar y más rápido se mueve el agua."
+    },
+    {
+      "question": "¿Por qué una playa cierra entera en bajamar viva?",
+      "answer": "Porque al bajar tanto el nivel del mar, la ola llega sobre un banco de arena muy somero de golpe, chocando contra el fondo de forma uniforme en toda la línea en lugar de ir pelando progresivamente hacia un lado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

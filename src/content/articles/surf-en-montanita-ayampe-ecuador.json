@@ -1,0 +1,198 @@
+{
+  "id": 298,
+  "slug": "surf-en-montanita-ayampe-ecuador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Montañita y Ayampe (Ecuador): Guía de Temporadas y Olas",
+  "metaDescription": "Diferencias entre la derecha de La Punta en Montañita y los fondos de arena consistentes de Ayampe según marejadas norte y sur.",
+  "primaryKeyword": "surf en montanita ayampe ecuador",
+  "secondaryKeywords": [
+    "surf en montanita ayampe ecuador amazon",
+    "surf en montanita ayampe ecuador espana",
+    "surf en montanita ayampe ecuador latinoamerica",
+    "guia practica surf en montanita ayampe ecuador"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en montanita ayampe ecuador\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "O'Neill Basic Skins Lycra UV50+",
+    "O'Neill Reactor-2 2mm Shorty"
+  ],
+  "surfSpecBadge": {
+    "category": "Destino de Surf",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Agua de 21 °C (jul–nov) a 27 °C (dic–may)",
+    "systemOrMaterial": "Bañador/Lycra en verano o Shorty 2/2 mm en invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Montañita y Ayampe, separados por apenas 25 minutos en la costa de Ecuador, ofrecen un contraste ideal: La Punta de Montañita es una derecha larga y potente sobre roca que brilla con swells del norte entre diciembre y abril, mientras que Ayampe es un beachbreak de arena muy consistente todo el año que recibe de lleno los swells del sur entre mayo y noviembre. El agua varía de 27 °C en verano a 21 °C en invierno austral.",
+  "comparisonTable": {
+    "caption": "Comparativa estacional y técnica entre Montañita y Ayampe (Ecuador)",
+    "headers": [
+      "Spot (Ecuador)",
+      "Tipo de Ola y Fondo",
+      "Mejor Temporada de Swell",
+      "Temperatura y Traje"
+    ],
+    "rows": [
+      [
+        "La Punta (Montañita)",
+        "Derecha larga y tubular sobre roca",
+        "Dic–Abr (swells del Norte/Noroeste)",
+        "25–27 °C (Bañador + Lycra)"
+      ],
+      [
+        "Playa de Montañita (Centro)",
+        "Beachbreak variable de arena",
+        "Todo el año",
+        "21–27 °C (Shorty 2 mm jul–oct)"
+      ],
+      [
+        "Ayampe (Manabí)",
+        "Beachbreak consistente (izquierdas y derechas)",
+        "May–Nov (swells del Sur) y todo el año",
+        "21–26 °C (Shorty 2 mm o top 1,5 mm)"
+      ],
+      [
+        "Las Tunas / La Entrada",
+        "Beachbreaks tranquilos con menos gente",
+        "May–Nov",
+        "21–26 °C (Top neopreno o lycra)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Basic Skins Camiseta de Surf UV50+ Manga Larga",
+      "badge": "Esencial de Diciembre a Mayo",
+      "bestFor": "Protección solar en La Punta y sesiones tropicales",
+      "priceRange": "32–44 €/$",
+      "keySpecs": [
+        "Protección solar UPF 50+",
+        "Tejido elástico de secado rápido",
+        "Costuras planas cómodas",
+        "Ajuste ceñido para remadas largas"
+      ],
+      "pros": [
+        "Evita quemaduras en sesiones largas en línea ecuatorial",
+        "Protege el pecho contra la parafina tropical",
+        "Muy fresca en días húmedos de 27 °C"
+      ],
+      "cons": [
+        "Insuficiente si viajas en agosto con viento fresco",
+        "No protege de cortes contra rocas en marea baja"
+      ],
+      "analysis": "Al estar prácticamente sobre la línea ecuatorial, el índice UV en la costa de Santa Elena y Manabí es altísimo incluso en días nublados. Una lycra UV50+ de manga larga te permite surfear La Punta durante horas sin quemarte los hombros.",
+      "queryES": "camiseta surf oneill basic skins uv50",
+      "queryUS": "oneill basic skins upf 50 long sleeve rash guard"
+    },
+    {
+      "name": "O'Neill Reactor-2 2 mm Shorty Spring",
+      "badge": "Comodidad de Julio a Noviembre",
+      "bestFor": "Días nublados y frescos de garúa en Ayampe (21–22 °C)",
+      "priceRange": "85–115 €/$",
+      "keySpecs": [
+        "Neopreno UltraFlex de 2 mm en torso y mangas cortas",
+        "Panel Smoothskin cortaviento en pecho",
+        "Cremallera trasera práctica",
+        "Costuras planas cómodas"
+      ],
+      "pros": [
+        "Mantiene el torso caliente cuando sube la corriente fría del sur",
+        "Libertad total en brazos y piernas",
+        "Muy ligero para viajar en maleta de mano"
+      ],
+      "cons": [
+        "Sobra por completo entre enero y abril",
+        "No cubre piernas si hay medusas ocasionales"
+      ],
+      "analysis": "Muchos viajeros llegan a Ayampe en agosto esperando agua de 28 °C y se encuentran con cielos cubiertos y agua a 21 °C por influencia de la corriente de Humboldt. Un shorty de 2 mm o un top de neopreno te permite alargar los baños sin tiritar.",
+      "queryES": "neopreno corto oneill reactor 2 2mm",
+      "queryUS": "oneill reactor 2 2mm spring wetsuit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "montanita-la-punta-y-su-ambiente",
+      "heading": "Montañita: La Derecha de La Punta y el Surf de Verano",
+      "level": 2,
+      "paragraphs": [
+        "Montañita es el icono histórico del surf ecuatoriano. Al extremo norte de su amplia bahía se levanta La Punta, una formación rocosa que recibe los swells del norte-noroeste entre diciembre y abril generando una derecha larga, rápida y con secciones tuberas muy divertidas.",
+        "Mientras el centro de la playa ofrece olas de arena ideales para principiantes y escuelas, La Punta exige respeto en marea baja por las rocas de la entrada y por el nivel de los surfistas locales. Para planificar el baño en la ventana óptima de marea, conviene consultar un buen parte siguiendo nuestra guía de <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a> y llevar uno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a>."
+      ],
+      "bullets": [
+        "La Punta: funciona mejor en marea media subiendo o bajando.",
+        "Ambiente: pueblo animado con mucha vida nocturna y servicios de alquiler.",
+        "Alternativa tranquila: remando hacia el centro de la bahía baja la intensidad."
+      ]
+    },
+    {
+      "id": "ayampe-consistencia-y-tranquilidad",
+      "heading": "Ayampe: Fondos de Arena Consistentes y Ambiente Relajado",
+      "level": 2,
+      "paragraphs": [
+        "A solo veinticinco kilómetros al norte, en la provincia de Manabí, Ayampe representa la cara opuesta de Montañita: un pueblo tranquilo rodeado de bosque húmedo costero con una playa abierta que capta prácticamente cualquier marejada del Pacífico Sur entre mayo y noviembre.",
+        "Sus bancos de arena producen picos repartidos de izquierdas y derechas para todos los niveles. Eso sí, en días de swell grande los canales de retorno entre bancos tiran con fuerza, por lo que conviene tener presente <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a> antes de remar hacia el pico."
+      ],
+      "callout": {
+        "label": "Cambio Estacional de Agua",
+        "text": "De diciembre a mayo el agua es cálida (25–27 °C) y brilla el sol; de julio a noviembre el clima se vuelve fresco y nublado (garúa) con agua a 21–22 °C, donde un top de neopreno de 1,5–2 mm marca la diferencia."
+      }
+    },
+    {
+      "id": "equipo-y-salud-en-la-costa-ecuatoriana",
+      "heading": "Qué Neopreno, Parafina y Protección Llevar",
+      "level": 2,
+      "paragraphs": [
+        "El equipamiento cambia según el semestre del viaje. En temporada de swells del norte (dic–abr), lleva bañador, lycra UV50+ y parafina Tropical. En temporada de swells del sur (jun–nov), añade un top de neopreno de 1,5 mm o un shorty 2/2 mm y parafina Warm (templada).",
+        "Asimismo, en épocas de viento fresco por la tarde o tras sesiones repetidas en Ayampe, proteger los oídos con <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a> evita molestias e infecciones que pueden arruinar el viaje."
+      ]
+    },
+    {
+      "id": "tablas-ideales-para-ecuador",
+      "heading": "Tablas Recomendadas para Montañita y Ayampe",
+      "level": 2,
+      "paragraphs": [
+        "Un shortboard o fish versátil (entre 28 y 34 litros según tu peso) es el arma perfecta para recorrer ambos spots. En Ayampe las olas suelen tener una pared amable y algo de empuje constante, mientras que en La Punta de Montañita agradecerás un buen agarre en la cola para acelerar en las secciones rápidas.",
+        "Si estás empezando, ambos pueblos cuentan con alquiler amplio de softboards y mid-lengths para progresar en los fondos de arena sin cargar tabla en el avión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de Viaje para Montañita y Ayampe",
+    "paragraphs": [
+      "Mete en la mochila protector solar mineral resistente al agua, una lycra UV50+ de manga larga y, si viajas entre julio y noviembre, un chaleco o shorty de 2 mm para las tardes frescas.",
+      "Añade un invento fiable de 6'0\" o 6'5\" mm y parafina adecuada a la estación (Tropical en verano, Warm en invierno austral) para no depender de tiendas locales en días de buenas olas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para principiantes: Montañita o Ayampe?",
+      "answer": "Ayampe ofrece un ambiente mucho más tranquilo y picos de arena amplios todo el año, mientras que Montañita tiene excelentes escuelas en el centro de la playa si no te importa el ambiente más animado del pueblo."
+    },
+    {
+      "question": "¿Necesito traje de neopreno en Ecuador?",
+      "answer": "De diciembre a mayo no hace falta (agua a 25–27 °C). De julio a noviembre el agua baja a 21–22 °C y suele haber brisa fresca, por lo que un top de 1,5 mm o un shorty 2 mm resulta muy recomendable."
+    },
+    {
+      "question": "¿Hay olas en Ayampe si viajo en febrero o marzo?",
+      "answer": "Sí, aunque el foco principal en esos meses son los swells del norte en La Punta de Montañita, Ayampe suele mantener olas pequeñas-medianas muy divertidas todo el año."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

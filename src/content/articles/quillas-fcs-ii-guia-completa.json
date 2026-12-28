@@ -1,0 +1,287 @@
+{
+  "id": 245,
+  "slug": "quillas-fcs-ii-guia-completa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "quillas-sistemas-surf",
+  "title": "Quillas FCS II: Guía de Familias (Performer, Accelerator, Carver)",
+  "metaDescription": "Entiende el código de familias y materiales de FCS II (Glass Flex, Neo Glass, Performance Core y PC Carbon) para acertar talla S, M o L.",
+  "primaryKeyword": "quillas fcs ii modelos",
+  "secondaryKeywords": [
+    "quillas fcs ii modelos amazon",
+    "quillas fcs ii modelos espana",
+    "quillas fcs ii modelos latinoamerica",
+    "comparativa quillas fcs ii modelos"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en \"quillas fcs ii modelos\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "FCS II Performer",
+    "FCS II Accelerator",
+    "FCS II Carver",
+    "FCS II Reactor"
+  ],
+  "surfSpecBadge": {
+    "category": "Catálogo de Quillas FCS II",
+    "skillLevel": "Iniciación a Experto",
+    "waveOrTempRange": "Olas de 0,5 m a 3,0 m según familia y material",
+    "systemOrMaterial": "Sistema clic FCS II · Glass Flex, Neo Glass, PC y PC Carbon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1822,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "FCS II divide sus plantillas en cuatro familias según el tipo de giro: Performer es la opción equilibrada todo uso para olas cotidianas; Accelerator ofrece mayor control y agarre en olas potentes y rápidas; Carver aporta arco largo (sweep) para giros amplios en olas limpias de cara abierta; y Reactor tiene la base más vertical para giros cerrados en el pocket. En materiales, Performance Core (PC) es el punto dulce entre peso, respuesta y precio.",
+  "comparisonTable": {
+    "caption": "Comparativa oficial de las 4 familias principales de quillas FCS II en Amazon",
+    "headers": [
+      "Familia FCS II",
+      "Ángulo (Sweep) y Diseño",
+      "Sensación en la Ola",
+      "Tipo de Ola Ideal",
+      "Nivel Recomendado"
+    ],
+    "rows": [
+      [
+        "Performer (Azul)",
+        "Equilibrado · Foil Inside (IFT)",
+        "Fluidez, velocidad fácil y transición noble",
+        "Olas cotidianas de 0,5 a 1,8 m (todo uso)",
+        "Iniciación avanzada a experto"
+      ],
+      [
+        "Accelerator (Rojo)",
+        "Punta ancha + sweep medio",
+        "Control sólido, agarre extra y velocidad",
+        "Olas rápidas, huecas y beach breaks con fuerza",
+        "Intermedio a avanzado"
+      ],
+      [
+        "Carver (Amarillo/Naranja)",
+        "Sweep alto (muy tumbadas hacia atrás)",
+        "Giros largos dibujados y sujeción en el canto",
+        "Point breaks, reef breaks y olas limpias de pared",
+        "Intermedio a experto (pie trasero potente)"
+      ],
+      [
+        "Reactor (Carbón/Gris)",
+        "Base vertical (poco sweep)",
+        "Giro instantáneo en el sitio, muy suelta",
+        "Olas orilleras rápidas y giros verticales en el labio",
+        "Avanzado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Performer Performance Core (PC) Thruster",
+      "badge": "Más Polivalente",
+      "bestFor": "Surfistas que quieren un único juego fiable para el 80 % de sus baños en todo tipo de condiciones",
+      "priceRange": "95–125 € / $",
+      "keySpecs": [
+        "Plantilla neutra equilibrada en velocidad, flujo y respuesta",
+        "Foil interno (Inside Foil Technology) que acelera el paso de agua",
+        "Construcción Performance Core (núcleo Honeycomb ligero)",
+        "Disponible en tallas XS, S, M, L y XL"
+      ],
+      "pros": [
+        "Funciona bien tanto en tablas híbridas/evolutivas como en shortboards diarios",
+        "Transición de canto a canto muy predecible sin bloqueos",
+        "Disponible en todos los materiales (Neo Glass Eco, PC y PC Carbon)"
+      ],
+      "cons": [
+        "En olas muy grandes y huecas (> 2,2 m) puede sentirse algo justa de retención frente a la Carver",
+        "No es tan explosiva en giros cerrados en el labio como la Reactor"
+      ],
+      "analysis": "La familia Performer es la columna vertebral de FCS II y la elección más segura si no quieres complicarte con varios juegos de quillas. Su combinación de ángulo medio y tecnología Inside Foil (un ligero cóncavo en la cara interna de las quillas laterales) genera sustentación y velocidad desde el primer bombeo en olas de playa. En material Performance Core ofrece un flex progresivo muy agradable que perdona errores de colocación del pie trasero. Si estás dando el salto desde las quillas negras de plástico de serie, notarás inmediatamente que la tabla corre más y patina menos al subir hacia la cresta.",
+      "queryES": "fcs ii performer pc thruster quillas",
+      "queryUS": "fcs ii performer pc thruster fins"
+    },
+    {
+      "name": "FCS II Accelerator Performance Core (PC) Thruster",
+      "badge": "Mejor Control en Olas Rápidas",
+      "bestFor": "Beach breaks potentes, días con fuerza y surfistas que buscan mordida segura sin perder velocidad",
+      "priceRange": "100–135 € / $",
+      "keySpecs": [
+        "Punta de quilla más ancha y superficie ligeramente mayor",
+        "Ángulo medio con respuesta firme al apoyar el pie trasero",
+        "Construcción PC o PC Carbon para mayor rigidez torsional",
+        "Tallas S, M y L (muy usada también en versión PC Carbon)"
+      ],
+      "pros": [
+        "Extra de agarre al bajar olas verticales y rápidas sin que la cola derrape",
+        "Mantiene muy bien la línea en giros potentes a alta velocidad",
+        "Gran equilibrio entre el empuje de la Performer y la retención de la Carver"
+      ],
+      "cons": [
+        "En olas diminutas y fofas puede sentirse algo más trabada que una Performer",
+        "Exige algo más de piernas para liberar la cola en giros cerrados"
+      ],
+      "analysis": "La FCS II Accelerator es la evolución natural cuando tu surf se vuelve más vertical o surfeas playas con picos rápidos y huecos (como Zurriola, Salinas o Puerto Escondido en días medianos). Gracias a una punta ligeramente más llena y mayor área efectiva, muerde la pared con seguridad cuando bajas tarde y te da confianza para apretar el bottom turn al máximo. Frente a la Performer, se siente más sólida y con un punto más de control bajo presión; frente a la Carver, sigue permitiendo girar en radios razonablemente cortos en olas de playa.",
+      "queryES": "fcs ii accelerator pc thruster quillas",
+      "queryUS": "fcs ii accelerator pc thruster fins"
+    },
+    {
+      "name": "FCS II Carver Performance Core (PC) / Neo Glass",
+      "badge": "Mejor para Giros Amplios",
+      "bestFor": "Olas limpias de pared larga (point breaks, reefs) y surfistas con giro potente sobre el canto",
+      "priceRange": "95–135 € / $",
+      "keySpecs": [
+        "Mayor ángulo de inclinación hacia atrás (sweep alto de 37°)",
+        "Base alargada que maximiza la proyección en el bottom turn",
+        "Disponible en Neo Glass Eco, PC y PC Carbon",
+        "Ideal para tablas con rocker pronunciado o colas estrechas (round/pin)"
+      ],
+      "pros": [
+        "Sujeción sobresaliente en paredes largas y rápidas sin miedo a perder el canto",
+        "Permite dibujar arcos largos y potentes (rail-to-rail)",
+        "Excelente opción para surfistas pesados que saturan quillas más verticales"
+      ],
+      "cons": [
+        "Aumenta el radio de giro: se nota lenta o pesada en olas cortas de medio metro",
+        "Menos ágil para cambios bruscos de dirección en secciones cerronas"
+      ],
+      "analysis": "La familia Carver está diseñada para surfistas que disfrutan apoyando todo el canto de la tabla en giros largos y potentes. Al estar inclinada hacia atrás con mucho sweep, la quilla tarda un poco más en completar el giro pero acumula una enorme cantidad de energía y agarre en olas de calidad. Si surfeas olas limpias con recorrido o pesas más de 80–85 kg y sientes que tu tabla derrapa cuando aprietas, pasar a una Carver te dará una estabilidad espectacular.",
+      "queryES": "fcs ii carver pc thruster quillas",
+      "queryUS": "fcs ii carver pc thruster fins"
+    },
+    {
+      "name": "FCS II Reactor Performance Core (PC) / Carbon",
+      "badge": "Giro Más Cerrado",
+      "bestFor": "Olas orilleras rápidas, pocket estrecho y surfistas avanzados que buscan soltura extrema",
+      "priceRange": "105–145 € / $",
+      "keySpecs": [
+        "Plantilla vertical con sweep reducido (~31,9°)",
+        "Quilla central ligeramente más pequeña en algunas versiones para liberar la cola",
+        "Construcción PC o PC Carbon de respuesta instantánea",
+        "Pensada para tablas de alto rendimiento y rocker bajo/medio"
+      ],
+      "pros": [
+        "Gira en el sitio con una respuesta eléctrica en el pocket",
+        "Facilita sacar las quillas en el labio (fin release) y giros muy cerrados",
+        "Muy ligera y viva bajo el pie trasero"
+      ],
+      "cons": [
+        "Requiere buen nivel técnico: puede sentirse nerviosa o suelta en manos de principiantes",
+        "Menos recomendable en olas grandes y rápidas donde falta sujeción"
+      ],
+      "analysis": "En el extremo opuesto a la Carver se sitúa la FCS II Reactor. Su ángulo casi vertical permite pivotar la tabla en un espacio mínimo cuando la ola cierra rápido delante de ti y necesitas subir y bajar al labio de inmediato. Es una quilla muy divertida para surfistas de nivel intermedio-alto o avanzado en beach breaks rápidos de verano, aunque menos estable que la Performer o Accelerator en bajadas exigentes.",
+      "queryES": "fcs ii reactor pc thruster quillas",
+      "queryUS": "fcs ii reactor pc thruster fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-fcs-ii-explicados",
+      "heading": "Materiales FCS II: Glass Flex vs Neo Glass vs PC vs PC Carbon",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la plantilla correcta es solo la mitad de la ecuación; el material determina el peso, la rigidez y el precio. FCS clasifica sus construcciones de menor a mayor respuesta:",
+        "En nuestra selección de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf FCS y Futures</a> recomendamos evitar el Glass Flex si ya pasas paredes limpias, y empezar como mínimo por Neo Glass Eco o saltar directamente a Performance Core (PC)."
+      ],
+      "bullets": [
+        "Glass Flex (GF): nylon moldeado básico. Pesado y blando; solo válido para escuelas o primeros meses.",
+        "Neo Glass / Neo Glass Eco: 50 % fibra de vidrio + bio-resina. Ligero, flex amigable y gran relación calidad-precio (~70 €).",
+        "Performance Core (PC): núcleo de espuma Honeycomb con fibra de vidrio. El estándar de referencia (~105 €).",
+        "Performance Core Carbon (PC Carbon): añade capas de carbono en la base y el borde. Máxima rigidez y retorno explosivo (~135 €)."
+      ]
+    },
+    {
+      "id": "guia-de-tallas-por-peso",
+      "heading": "Cómo acertar tu talla FCS II (XS, S, M, L, XL) según tu peso",
+      "level": 2,
+      "paragraphs": [
+        "Más gente falla comprando la talla equivocada que eligiendo la familia incorrecta. Una quilla demasiado grande para tu peso frena la tabla y hace que sea imposible girarla; una demasiado pequeña hace que la cola patine en cada bottom turn.",
+        "Usa la tabla oficial de pesos de FCS como punto de partida (y si estás justo en la frontera entre dos tallas, sube una talla si surfeas olas grandes o prefieres control, o baja una talla si surfeas olas pequeñas y quieres soltura):"
+      ],
+      "table": {
+        "caption": "Tabla oficial de tallas FCS II según peso corporal del surfista",
+        "headers": [
+          "Talla FCS II",
+          "Peso del Surfista",
+          "Perfil Habitual"
+        ],
+        "rows": [
+          [
+            "XS (Extra Small)",
+            "Menos de 55 kg",
+            "Niños y surfistas muy ligeros"
+          ],
+          [
+            "S (Small)",
+            "55 kg – 70 kg",
+            "Juniors, mujeres y hombres ligeros"
+          ],
+          [
+            "M (Medium)",
+            "65 kg – 80 kg",
+            "Talla estándar más vendida"
+          ],
+          [
+            "L (Large)",
+            "75 kg – 90 kg",
+            "Surfistas altos/pesados o búsqueda de máximo agarre"
+          ],
+          [
+            "XL (Extra Large)",
+            "Más de 85 kg",
+            "Surfistas corpulentos o tablas de gran volumen"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sistema-clic-y-compatibilidad",
+      "heading": "Ventajas del clic sin tornillos y compatibilidad con FCS I",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento de FCS II es poder montar y quitar el juego completo de tres quillas en diez segundos en el parking sin buscar la llave ni perder tornillos en la arena. Eso sí, si viajas a olas grandes, siempre puedes apretar el tornillo prisionero trasero opcional para mayor tranquilidad (revisa nuestra comparativa <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a> para conocer todos los detalles mecánicos).",
+        "Si tu tabla nueva trae cajas FCS II pero conservas juegos antiguos de dos pestañas, recuerda que puedes adaptarlos con el kit de silicona que analizamos en el artículo sobre el <a href=\"/adaptador-quillas-fcs-a-fcs-ii/\">kit adaptador FCS II Compatibility</a>."
+      ],
+      "callout": {
+        "label": "Cómo Quitar una Quilla FCS II Sin Lastimarte",
+        "text": "Nunca tires de la punta hacia arriba en seco golpeando la mano contra el canto. Sujeta la quilla por la parte trasera cerca de la base, apoya la otra mano en el deck y haz un movimiento firme hacia arriba y adelante (como abriendo un abridor) hasta que suelte el clip trasero."
+      }
+    },
+    {
+      "id": "performer-vs-accelerator-en-la-practica",
+      "heading": "Duda clásica: ¿FCS II Performer o FCS II Accelerator?",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de surfistas acaba dudando entre la <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a> y la <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a>. Si tu ola habitual es un beach break variable de verano-otoño con secciones algo fofas y buscas fluidez sin esfuerzo, quédate con la Performer. Si surfeas playas con fuerza, olas rápidas que exigen bajar con confianza y apoyar fuerte en el giro, la Accelerator te dará ese extra de mordida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué juego de quillas FCS II comprar primero",
+    "paragraphs": [
+      "Si solo vas a tener un juego en la mochila, la apuesta ganadora es una FCS II Performer Performance Core en tu talla exacta según peso. Si ya tienes un juego neutro y buscas un segundo set para días con más tamaño y fuerza, añade unas Accelerator PC o PC Carbon."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las quillas FCS II sirven en tablas con tapones FCS I antiguos?",
+      "answer": "No. La pestaña delantera de las quillas FCS II es continua y más larga, por lo que no entra en los dos tapones redondos separados de FCS I. Solo funciona al revés (quillas FCS I en cajas FCS II usando el kit adaptador Infill)."
+    },
+    {
+      "question": "¿Se pueden perder las quillas FCS II en el agua si no llevan tornillos?",
+      "answer": "Es muy raro en condiciones normales si las encajas hasta oír el clic completo, pero puede ocurrir tras un golpe seco contra el fondo o en olas muy potentes. Para viajes u olas grandes, muchos surfistas ponen un tornillo en cada caja por seguridad."
+    },
+    {
+      "question": "¿Qué diferencia hay entre FCS II Performer y Carver?",
+      "answer": "La Performer es una plantilla equilibrada todo uso para girar con fluidez en cualquier ola; la Carver tiene un ángulo mucho más tumbado hacia atrás (sweep) para hacer giros largos y potentes en olas limpias de pared."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

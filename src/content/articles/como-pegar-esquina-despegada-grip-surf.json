@@ -1,0 +1,199 @@
+{
+  "id": 198,
+  "slug": "como-pegar-esquina-despegada-grip-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "inventos-leashes-grips",
+  "title": "Cómo Reparar una Esquina Despegada del Grip sin Cambiarlo Todo",
+  "metaDescription": "Qué adhesivos resisten el agua salada y la flexión de la espuma EVA y pasos de secado bajo peso para rescatar tu pad.",
+  "primaryKeyword": "como pegar grip surf despegado",
+  "secondaryKeywords": [
+    "como pegar grip surf despegado amazon",
+    "como pegar grip surf despegado espana",
+    "como pegar grip surf despegado latinoamerica",
+    "guia practica como pegar grip surf despegado"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como pegar grip surf despegado\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Cola de Contacto Neopreno / Barge Cement / Pattex Resistente al Agua",
+    "Dakine Bruce Irons Pro Pad (Reemplazo)"
+  ],
+  "surfSpecBadge": {
+    "category": "Reparación de Grip / EVA",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Pads de 3 o 5 piezas en fibra y epoxi",
+    "systemOrMaterial": "Cola de contacto flexible / Adhesivo polímero MS + Alcohol"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1339,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para volver a pegar una esquina despegada del grip sin dañar la tabla, limpia primero los restos de sal, arena y cera vieja con alcohol isopropílico, deja secar por completo y aplica cola de contacto flexible resistente al agua (como Barge Cement o adhesivo de poliuretano/neopreno) en ambas caras. Deja orear 5 minutos, presiona con fuerza y coloca un peso encima (libros o garrafa de agua) durante 24 horas antes de volver al mar.",
+  "comparisonTable": {
+    "caption": "Comparativa de adhesivos para reparar un grip de espuma EVA despegado",
+    "headers": [
+      "Tipo de Adhesivo",
+      "Resistencia al Agua Salada",
+      "Flexibilidad en EVA",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Cola de contacto flexible / Barge Cement",
+        "Muy alta",
+        "Excelente (acompaña la flexión de la cola)",
+        "Opción recomendada nº 1"
+      ],
+      [
+        "Pegamento de poliuretano / Neopreno (Aquasure)",
+        "Máxima (100% impermeable)",
+        "Muy buena, aunque tarda 12–24 h en curar",
+        "Ideal para esquinas sometidas a mucha presión"
+      ],
+      [
+        "Cianocrilato (Loctite / Super Glue)",
+        "Media-baja en inmersión continua",
+        "Nula (cristaliza rígido y parte la espuma)",
+        "Evitar salvo emergencia de 1 día"
+      ],
+      [
+        "Resina solar UV / Epoxi rígida",
+        "Alta",
+        "Rígida: puede despegarse de la espuma blanda",
+        "No recomendada para pegar EVA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Adhesivo de Contacto Flexible / Barge Cement / Aquasure FD",
+      "badge": "Fijación Marina",
+      "bestFor": "Pegar esquinas levantadas de pads EVA, suelas de escarpines o parches de neopreno",
+      "priceRange": "10–18 € / $",
+      "keySpecs": [
+        "Fórmula elastomérica flexible resistente al agua salada y al sol",
+        "Adhiere espuma EVA sobre fibra de vidrio, epoxi y carbono sin disolverla",
+        "No cristaliza ni vuelve quebradiza la esquina del pad",
+        "Tubo compacto reutilizable para llevar en el kit de taller"
+      ],
+      "pros": [
+        "Soporta perfectamente la presión lateral del pie trasero en giros fuertes",
+        "Fácil de aplicar con un palillo o espátula pequeña bajo la solapa levantada",
+        "Sirve también para reparar pequeños cortes en escarpines o fundas"
+      ],
+      "cons": [
+        "Requiere respetar el tiempo de oreado (si es cola de contacto) y 24 h bajo peso",
+        "Si la zona sigue húmeda o con arena, no agarrará"
+      ],
+      "analysis": "El error más habitual al intentar salvar una esquina del grip es echar unas gotas de pegamento rápido tipo Super Glue (cianocrilato). Aunque pega al instante en seco, el cianocrilato cristaliza duro como el plástico y, en cuanto pisas la cola de la tabla o la espuma EVA flexa, el pegamento se quiebra y arranca un trozo de espuma. Usar un adhesivo flexible de contacto o poliuretano marino (como Barge Cement o Aquasure) garantiza una unión elástica e impermeable que aguanta decenas de baños.",
+      "queryES": "Aquasure FD pegamento neopreno surf",
+      "queryUS": "Barge All Purpose Cement waterproof"
+    },
+    {
+      "name": "Dakine Bruce Irons Pro Pad (Reemplazo Completo)",
+      "badge": "Si Toca Renovar",
+      "bestFor": "Cuando más del 40% del grip viejo está suelto, reseco o deshaciéndose",
+      "priceRange": "40–52 € / $",
+      "keySpecs": [
+        "Adhesivo original 3M de grado marino en toda la superficie",
+        "Diseño de 5 piezas adaptable a cualquier ancho de cola",
+        "Arco central de 7 mm y kick tail de 25 mm",
+        "Espuma EVA de célula cerrada de alta durabilidad"
+      ],
+      "pros": [
+        "Adhesión uniforme de fábrica mucho más duradera que parches repetidos",
+        "Renueva por completo el agarre si la espuma antigua ya estaba aplastada",
+        "Fácil de instalar tras limpiar la cola con alcohol"
+      ],
+      "cons": [
+        "Hay que retirar primero todo el pegamento 3M viejo de la tabla",
+        "Inversión mayor que un tubo de pegamento"
+      ],
+      "analysis": "Reparar una esquina levantada merece totalmente la pena si el resto del pad está firme y la espuma conserva buen relieve. Pero si ya has pegado tres esquinas distintas y el centro empieza a ahuecarse por la sal, lo más sensato es despegarlo entero y montar un grip nuevo de nuestra selección de <a href=\"/mejores-grips-traccion-tabla-surf/\">mejores grips de tracción para tabla de surf</a>, como el fiable <a href=\"/dakine-bruce-irons-pro-pad/\">Dakine Bruce Irons Pro Pad</a>.",
+      "queryES": "Dakine Bruce Irons Pro Pad",
+      "queryUS": "Dakine Bruce Irons Pro traction pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-despegan-las-esquinas",
+      "heading": "Por qué se levanta siempre la misma esquina del grip",
+      "level": 2,
+      "paragraphs": [
+        "El adhesivo 3M que traen los grips de fábrica es extremadamente potente cuando se instala sobre fibra limpia, pero tiene dos enemigos naturales: la parafina residual y la arena atrapada bajo el borde. Si al pegar el grip nuevo quedó un milímetro de cera o humedad en la cola, el agua salada empieza a filtrarse poco a poco por esa esquina.",
+        "También ocurre con frecuencia al meter y sacar la tabla de una funda ajustada: el borde de la cremallera o el roce contra el asiento del coche enganchan la esquina trasera del pad y la levantan milímetro a milímetro hasta que entra arena y ya no vuelve a pegar sola."
+      ]
+    },
+    {
+      "id": "protocolo-reparacion-paso-a-paso",
+      "heading": "Paso a paso para pegar la esquina y que no vuelva a levantarse",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas echar pegamento directamente sobre la esquina sucia y apretar con el dedo durante diez segundos, al primer baño volverá a estar suelta. Sigue este orden limpio para que la reparación sea definitiva:"
+      ],
+      "bullets": [
+        "Paso 1 (Limpieza profunda): levanta con suavidad la esquina despegada (sin tirar para no abrir más zona), cepilla los granos de arena y limpia tanto la tabla como la cara inferior de la espuma con un bastoncillo empapado en alcohol isopropílico.",
+        "Paso 2 (Secado total): deja ventilar la zona al menos 15 minutos hasta que no quede rastro de humedad ni alcohol.",
+        "Paso 3 (Aplicación fina): extiende una capa fina y uniforme de cola de contacto flexible o Aquasure en ambas caras usando un palillo de madera.",
+        "Paso 4 (Oreado y presión): si usas cola de contacto, espera 5 minutos a que deje de estar pegajosa al tacto antes de unir; si usas poliuretano tipo Aquasure, une directamente.",
+        "Paso 5 (Peso 24 horas): coloca un trozo de papel de horno o plástico sobre el borde (por si rebosa una gota) y pon encima una garrafa de 5 litros o varios libros pesados durante 24 horas completas."
+      ],
+      "callout": {
+        "label": "Truco con el Borde Biselado",
+        "text": "Si la esquina levantada se engancha constantemente con el invento o la funda, aprovecha que está pegada de nuevo para comprobar que el cordino del <a href=\"/mejores-inventos-leashes-surf/\">invento de surf</a> no pasa rozando justo por encima de esa esquina en reposo."
+      }
+    },
+    {
+      "id": "como-quitar-un-grip-entero-si-no-tiene-remedio",
+      "heading": "Si ya está muy dañado: cómo quitar el grip viejo sin rayar la resina",
+      "level": 2,
+      "paragraphs": [
+        "Si decides que ha llegado el momento de cambiar el pad completo, no uses cuchillas ni espátulas metálicas directamente sobre la fibra porque puedes mellar el laminado. Calienta suavemente una esquina con un secador de pelo doméstico (sin quemar la resina) mientras tiras despacio del pad en ángulo raso.",
+        "Para los restos de pegamento 3M que quedan pegados a la tabla, empápalos con alcohol isopropílico, acetona muy suave (solo en tablas de poliéster, evita acetona fuerte en acabados epoxi pintados) o aceite cítrico quitapegamentos, y frota con un trapo limpio hasta que la cubierta brille."
+      ]
+    },
+    {
+      "id": "como-evitar-que-se-despegue-en-el-futuro",
+      "heading": "Hábitos sencillos para que tu grip dure años intacto",
+      "level": 2,
+      "paragraphs": [
+        "La prevención empieza el día que instalas el pad: respeta siempre las 24 horas de curado en seco antes de entrar al mar y nunca dejes la tabla dentro del coche a pleno sol en verano, ya que el calor extremo reblandece temporalmente el adhesivo 3M y facilita que cualquier roce desplace las piezas.",
+        "Cuando metas la tabla en la funda, asegúrate de que el invento quede suelto y no tirante sobre el kick tail ni doblado bajo las esquinas del pad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar y cuándo estrenar grip",
+    "paragraphs": [
+      "Si solo se ha levantado una esquina de 2 o 3 centímetros y la espuma EVA sigue con buen relieve, un tubo de 12 euros de Aquasure o cola de contacto flexible deja el pad como nuevo en 24 horas.",
+      "Si la espuma ya está lisa, agrietada por el sol o despegada por varios lados a la vez, invierte directamente en un grip nuevo de calidad con adhesivo 3M de serie."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar silicona normal de baño para pegar el grip?",
+      "answer": "No funciona bien: la silicona acética estándar no tiene fuerza estructural frente al cizallamiento de los pies al girar y acaba despegándose en tiras con la sal y la flexión."
+    },
+    {
+      "question": "¿Cuánto tiempo tengo que esperar para surfear después de pegar la esquina?",
+      "answer": "Espera un mínimo de 24 horas en lugar seco y templado bajo peso. Entrar al agua a las dos horas hace que la humedad salina contamine el adhesivo antes de curar por completo."
+    },
+    {
+      "question": "¿Se puede pegar un trozo de grip sobre una tabla softboard de espuma?",
+      "answer": "En softboards de cubierta IXPE/EVA porosa, el adhesivo 3M estándar suele despegarse rápido. En esos casos funciona mejor aplicar cola de contacto específica para EVA/neopreno o usar parafina directamente."
+    }
+  ],
+  "relatedSlugs": [
+    "dakine-kainui-team-leash",
+    "mejores-grips-traccion-tabla-surf",
+    "mejores-inventos-leashes-surf",
+    "dakine-bruce-irons-pro-pad"
+  ]
+}

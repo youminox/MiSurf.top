@@ -1,0 +1,190 @@
+{
+  "id": 270,
+  "slug": "surf-en-el-mediterraneo-espanol-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en el Mediterráneo (Barcelona, Valencia y Alicante): Cómo Cazarlo",
+  "metaDescription": "Cuándo se forman temporales surfeables de levante y garbí, tablas de mayor volumen para olas de periodo corto y lectura de boyas.",
+  "primaryKeyword": "surf en el mediterraneo espana",
+  "secondaryKeywords": [
+    "surf en el mediterraneo espana amazon",
+    "surf en el mediterraneo espana espana",
+    "surf en el mediterraneo espana latinoamerica",
+    "guia practica surf en el mediterraneo espana"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en el mediterraneo espana\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Casio G-Lide GBX-100",
+    "SurfEars 4.0"
+  ],
+  "surfSpecBadge": {
+    "category": "Guía de Destinos y Previsión",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Periodos cortos (6–9 s) / Agua 13–27 °C",
+    "systemOrMaterial": "Tablas de alto volumen, lectura de boyas y previsión de viento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1160,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Surfear en el Mediterráneo español exige cazar ventanas cortas de viento de levante (este/nordeste) o garbí (suroeste) principalmente entre octubre y abril. Al ser un mar cerrado sin marejadas oceánicas de largo periodo, las olas tienen entre 6 y 9 segundos, rompen cerca de la orilla con poca fuerza y requieren tablas con 4 a 8 litros más de volumen que en el Atlántico, además de vigilar boyas en tiempo real.",
+  "comparisonTable": {
+    "caption": "Zonas clave del Mediterráneo español: vientos, spots y mejores condiciones",
+    "headers": [
+      "Zona / Provincia",
+      "Spots representativos",
+      "Viento / Swell generador",
+      "Temporada más activa"
+    ],
+    "rows": [
+      [
+        "Barcelona y Maresme",
+        "Barceloneta, Montgat, Masnou, Sitges",
+        "Levante (ENE) o Garbí tras paso de frente",
+        "Octubre a Abril (madrugadas limpias)"
+      ],
+      [
+        "Valencia y Castellón",
+        "Patacona, El Saler, El Perellonet, Benicàssim",
+        "Gregal (NE) y Levante (E)",
+        "Noviembre a Marzo"
+      ],
+      [
+        "Alicante y Murcia",
+        "San Juan, Playa Lisa, Mil Palmeras, La Manga",
+        "Levante y Xaloc (SE)",
+        "Otoño e Invierno (agua algo más templada)"
+      ],
+      [
+        "Málaga / Costa del Sol",
+        "Playamar, El Chanquete, Cabopino",
+        "Levante fuerte o Poniente en ciertos ángulos",
+        "Noviembre a Abril"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio G-Lide GBX-100",
+      "badge": "Control de Ventanas Cortas",
+      "bestFor": "Seguir horas de salida del sol y controlar sesiones rápidas antes del trabajo",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Pantalla MIP de alta visibilidad al amanecer",
+        "Horas exactas de amanecer y atardecer preprogramadas",
+        "Cronómetro, intervalos y alertas de notificación móvil",
+        "Sumergible 200 m sin necesidad de recarga diaria"
+      ],
+      "pros": [
+        "Perfecto para los baños al alba tras un temporal nocturno de levante",
+        "Ligero y resistente en el día a día urbano"
+      ],
+      "cons": [
+        "En el Mediterráneo la marea es mínima (apenas 20-30 cm), así que usarás más el cronómetro y la hora solar",
+        "No tiene GPS integrado"
+      ],
+      "analysis": "En Barcelona, Valencia o Alicante los mejores baños suelen durar apenas dos o tres horas al amanecer, justo cuando el viento local cae después de soplar toda la noche en mar abierto. Un Casio G-Lide GBX-100 te permite controlar el horario exacto del alba y gestionar sesiones cortas antes de entrar a trabajar sin llevar el móvil a la arena.",
+      "queryES": "casio g lide gbx 100 reloj surf",
+      "queryUS": "casio g-shock gbx100 watch"
+    },
+    {
+      "name": "SurfEars 4.0",
+      "badge": "Protección Contra Levante Frío",
+      "bestFor": "Evitar enfriamiento del oído en sesiones invernales con viento húmedo",
+      "priceRange": "55–65 €/$",
+      "keySpecs": [
+        "Malla acústica hidrofóbica que conserva el oído abierto al sonido",
+        "Cordón y alas anatómicas anticaída",
+        "4 tallas de silicona en la misma caja"
+      ],
+      "pros": [
+        "Protege frente al viento frío de levante o tramontana sin perder orientación",
+        "Muy útil en invierno cuando el agua baja a 13–14 °C"
+      ],
+      "cons": [
+        "Precio superior a tapones genéricos",
+        "Conviene aclararlos tras baños en aguas urbanas tras lluvia"
+      ],
+      "analysis": "Muchos surfistas mediterráneos subestiman el riesgo de otitis y exostosis porque en verano el agua está a 26 °C. Sin embargo, el 80% de los baños buenos del Mediterráneo ocurren entre noviembre y marzo con agua a 13–15 °C y viento húmedo, condiciones perfectas para sufrir infecciones si entras sin protección como unos SurfEars 4.0.",
+      "queryES": "surfears 4.0 tapones oidos surf",
+      "queryUS": "surfears 4.0 surf ear plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-forman-las-olas-en-el-mediterraneo",
+      "heading": "Por qué el surf mediterráneo es tan rápido de predecir (y tan efímero)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del Atlántico, donde una borrasca a 2,000 kilómetros envía olas ordenadas durante cuatro días seguidos, el Mediterráneo depende de vientos locales que soplan sobre distancias cortas (fetch reducido). Cuando entra un temporal de levante o gregal durante 12–24 horas, levanta mar de viento; en cuanto el viento amaina o rola a terral, las olas se ordenan durante unas horas y luego desaparecen por completo.",
+        "Por eso, quien surfea en Barcelona, Valencia o Alicante vive pendiente de los partes horarios y de las boyas de Puertos del Estado. Aprende a leer los picos de viento y periodo en nuestra guía sobre <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>."
+      ]
+    },
+    {
+      "id": "periodo-corto-y-tablas-con-volumen",
+      "heading": "Olas de periodo corto (6–9 s): por qué necesitas más volumen",
+      "level": 2,
+      "paragraphs": [
+        "Un swell de 1.2 metros y 7 segundos de periodo en el Mediterráneo tiene mucha menos energía y empuje que una ola de 1.2 metros y 14 segundos en el Cantábrico. Las olas rompen rápido, con poco espacio entre series, y exigen remada constante.",
+        "Intentar surfear estas condiciones con un shortboard muy fino de 26 litros suele traducirse en frustración. Aquí brillan los longboards, mid-lengths (7'0\" a 7'6\"), fishes anchos y grovelers con cola ancha y rocker plano que planean al instante con tres brazadas."
+      ],
+      "callout": {
+        "label": "Regla del Mediterráneo",
+        "text": "Cuando la boya marque más de 1.0 metro con periodo igual o superior a 7 segundos y el viento caiga por debajo de 8 nudos, deja todo lo que estés haciendo y ve a la playa: la ventana limpia puede durar solo 3 horas."
+      }
+    },
+    {
+      "id": "temperatura-del-agua-y-neopreno-mediterraneo",
+      "heading": "De 27 °C en agosto a 13 °C en febrero: qué neopreno usar",
+      "level": 2,
+      "paragraphs": [
+        "El contraste térmico del Mediterráneo sorprende a muchos visitantes: aunque en verano se surfea en bañador y licra a 26–27 °C (cuando entra algún temporal raro estival), la temporada real de olas es el invierno. Entre enero y marzo el agua ronda los 13–14 °C en Cataluña y Valencia (14–15 °C en Alicante/Murcia), exigiendo un traje 4/3 mm sellado y a menudo escarpines finos.",
+        "En días de temporal tras lluvias intensas en zonas urbanas como la Barceloneta o la Patacona, es recomendable usar unos <a href=\"/tapones-oidos-surf-surfears/\">tapones de oídos SurfEars</a> para evitar otitis, y vigilar las corrientes pegadas a espigones siguiendo los consejos de <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>."
+      ]
+    },
+    {
+      "id": "lectura-de-boyas-y-espigones",
+      "heading": "Boyas en tiempo real y el papel clave de los espigones",
+      "level": 2,
+      "paragraphs": [
+        "En playas muy llanas de arena fina como las valencianas o el Maresme, los temporales fuertes de levante suelen cerrar toda la costa en barras desordenadas. El truco de los surfistas locales es buscar el abrigo parcial de puertos deportivos, espigones de piedra o cabos orientados (como Sitges o zonas protegidas de la Costa Brava), donde la ola entra más limpia aunque pierda algo de tamaño.",
+        "Consulta las boyas costeras de Barcelona, Valencia o Cabo de Palos justo antes de salir de casa para confirmar que la altura significante (Hm0) y el periodo (Tp) están subiendo de verdad y no se han quedado en una previsión fallida. Para organizar tus salidas, apóyate en los dispositivos de nuestra guía de <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes para surf</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo ganador para cazar olas en el Mediterráneo",
+    "paragraphs": [
+      "Prioriza una tabla con flotabilidad generosa (fish ancho, mid-length o longboard) frente a un shortboard estrecho; cogerás el triple de olas en días de periodo corto.",
+      "Ten siempre listo el traje 4/3 mm limpio y a mano en el maletero entre noviembre y abril: en el Mediterráneo el que tarda dos horas en decidirse suele llegar cuando el viento ya ha estropeado el baño."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor época para surfear en Barcelona, Valencia o Alicante?",
+      "answer": "Entre octubre y abril, coincidiendo con el paso de borrascas y temporales de levante, gregal o garbí. En verano (junio-agosto) los días surfeables son muy escasos."
+    },
+    {
+      "question": "¿Qué grosor de neopreno necesito en invierno en el Mediterráneo?",
+      "answer": "Un traje 4/3 mm con costuras selladas GBS es lo más recomendable entre enero y marzo (agua a 13–14 °C). En otoño y primavera basta con un 3/2 mm."
+    },
+    {
+      "question": "¿Qué altura y periodo mínimo necesito en Windguru para que haya olas en el Mediterráneo?",
+      "answer": "Como referencia general en playas abiertas, busca al menos 0.8–1.0 metros de altura de mar combinado con un periodo de 6.5 a 8 segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

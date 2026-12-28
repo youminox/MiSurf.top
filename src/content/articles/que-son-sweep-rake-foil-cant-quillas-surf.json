@@ -1,0 +1,202 @@
+{
+  "id": 84,
+  "slug": "que-son-sweep-rake-foil-cant-quillas-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Sweep, Rake, Foil y Cant: Diccionario Técnico de Quillas",
+  "metaDescription": "Entiende cómo la inclinación hacia atrás, el perfil hidrodinámico y el ángulo lateral determinan el radio de giro y la proyección de tu tabla.",
+  "primaryKeyword": "rake foil cant quillas surf",
+  "secondaryKeywords": [
+    "rake foil cant quillas surf amazon",
+    "rake foil cant quillas surf espana",
+    "rake foil cant quillas surf latinoamerica",
+    "guia practica rake foil cant quillas surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"rake foil cant quillas surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Hidrodinámica y Geometría de Quillas",
+    "skillLevel": "Intermedio y Avanzado",
+    "waveOrTempRange": "Optimización de Thruster, Twin y Quad",
+    "systemOrMaterial": "Sweep/Rake · Foil · Cant · Toe-in · Base/Depth"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Sweep (o Rake) mide cuánto se inclina la punta de la quilla hacia atrás respecto a la base y controla el radio de giro; el Foil es el perfil aerodinámico transversal de la quilla que regula cómo fluye el agua y la velocidad; y el Cant es el ángulo de inclinación lateral hacia fuera respecto al bottom de la tabla, que define la facilidad para pasar de un canto a otro.",
+  "comparisonTable": {
+    "caption": "Diccionario rápido de los 5 parámetros geométricos de una quilla de surf",
+    "headers": [
+      "Parámetro",
+      "Qué mide exactamente",
+      "Si es ALTO / PRONUNCIADO",
+      "Si es BAJO / RECTO"
+    ],
+    "rows": [
+      [
+        "Sweep / Rake",
+        "Inclinación hacia atrás de la punta (en grados o mm)",
+        "Giros largos, potentes y con mucho agarre (Carver)",
+        "Giros cerrados y rápidos en poco espacio (Reactor)"
+      ],
+      [
+        "Foil",
+        "Perfil de grosor y curvatura en caras interna y externa",
+        "Foil cóncavo/80-20: más sustentación y velocidad",
+        "Foil plano (Flat): control directo y respuesta predecible"
+      ],
+      [
+        "Cant",
+        "Ángulo lateral hacia fuera respecto al casco (ej. 4° a 7°)",
+        "Mayor respuesta al tumbar el canto y giros sueltos",
+        "Mayor agarre recto y proyección vertical (0° en central)"
+      ],
+      [
+        "Base",
+        "Longitud de la quilla pegada al casco de la tabla",
+        "Más empuje (drive) y aceleración en bottom turn",
+        "Menos resistencia al agua y giro más libre"
+      ],
+      [
+        "Depth (Altura)",
+        "Profundidad máxima de la quilla dentro del agua",
+        "Más agarre en olas grandes y sin derrape",
+        "Cola más suelta para derrapes y olas pequeñas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Performer PC Tri Set",
+      "badge": "Equilibrio Neutro (Referencia)",
+      "bestFor": "Surfistas que buscan una geometría neutra (Sweep 33,7° y Foil plano/IFT) para todo tipo de olas",
+      "category": "Quillas Thruster Equilibradas",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Sweep medio de 33,7° para combinar giro cerrado y proyección",
+        "Inside Foil Technology (IFT) para flujo limpio de agua",
+        "Cant estándar de 6,5° en laterales",
+        "Construcción Performance Core ligera"
+      ],
+      "pros": [
+        "Punto de partida perfecto para entender cómo se siente un equilibrio neutro",
+        "Funciona bien tanto en beach breaks como en point breaks medianos",
+        "Disponible en todas las tallas según peso"
+      ],
+      "cons": [
+        "En olas muy grandes no agarra tanto como una quilla con más Sweep",
+        "En olas muy pequeñas no pivota tan rápido como una quilla más vertical"
+      ],
+      "analysis": "Las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a> son la plantilla ideal para poner en práctica este diccionario: su sweep de 33,7° y su equilibrio entre base y altura las convierten en la referencia neutra frente a la que comparar cualquier otro juego.",
+      "queryES": "FCS II Performer quillas",
+      "queryUS": "FCS II Performer PC Tri Fin"
+    },
+    {
+      "name": "FCS II Accelerator PC Tri Set",
+      "badge": "Mayor Empuje y Control",
+      "bestFor": "Olas rápidas y críticas donde necesitas superficie extra en la punta y buen control",
+      "category": "Quillas Thruster All-Round Potentes",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Sweep medio de 33,7° con punta más ancha (mayor área)",
+        "Foil plano en laterales para respuesta directa a alta velocidad",
+        "Construcción Performance Core con flex controlado",
+        "Sistema click-in FCS II"
+      ],
+      "pros": [
+        "Más superficie en la punta para morder paredes rápidas sin derrapar",
+        "Excelente aceleración al bombear en secciones críticas",
+        "Gran control en olas de hasta 2 metros"
+      ],
+      "cons": [
+        "Requieren algo más de fuerza en las piernas para surfistas muy ligeros",
+        "Menos sueltas en la parte alta que unas Reactor"
+      ],
+      "analysis": "Las <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a> mantienen un sweep intermedio pero añaden más área en la parte alta de la quilla, demostrando cómo el área y el foil cambian el empuje incluso manteniendo un ángulo similar.",
+      "queryES": "FCS II Accelerator PC quillas",
+      "queryUS": "FCS II Accelerator PC Tri Fin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sweep-o-rake",
+      "heading": "1. Sweep (o Rake): el ángulo que decide el radio de tus giros",
+      "level": 2,
+      "paragraphs": [
+        "El Sweep (llamado Rake en Futures y en shapers clásicos) mide cuántos grados o centímetros se inclina hacia atrás el borde de la quilla desde su base hasta la punta. Es el parámetro visual más fácil de distinguir cuando pones dos quillas sobre la mesa.",
+        "Una quilla con Sweep bajo (30°–32°, más vertical) permite girar en un espacio muy reducido y hacer snaps rápidos arriba en el labio, ideal para beach breaks cortos. Una quilla con Sweep alto (36°–38°, más tumbada hacia atrás) alarga el arco del giro, aporta mucha estabilidad a alta velocidad y evita que la cola derrape en paredes abiertas."
+      ]
+    },
+    {
+      "id": "foil-hidrodinamica",
+      "heading": "2. Foil: cómo el perfil de la quilla genera velocidad o control",
+      "level": 2,
+      "paragraphs": [
+        "Si cortaras una quilla horizontalmente por la mitad y la miraras desde arriba, verías su Foil (perfil hidrodinámico, igual que el ala de un avión). La quilla central siempre lleva un foil simétrico 50/50 para comportarse igual girando a derechas o a izquierdas.",
+        "En las quillas laterales hay tres perfiles clave: Foil plano (Flat) en la cara interna, que da un equilibrio muy predecible entre velocidad y control; Foil cóncavo o Inside Foil (IFT), que acelera el flujo de agua generando sustentación extra en olas pequeñas; y Foil 80/20 o 70/30 en quillas traseras de Quad, que suaviza la transición entre cantos."
+      ]
+    },
+    {
+      "id": "cant-y-toe-in",
+      "heading": "3. Cant y Toe-in: los ángulos instalados en tu tabla",
+      "level": 2,
+      "paragraphs": [
+        "El Cant es el ángulo de inclinación lateral de las quillas laterales hacia fuera (alejándose del stringer central), normalmente entre 4° y 7°. La quilla central va siempre a 0° (totalmente perpendicular al fondo). Cuanto mayor es el Cant, más rápido responde la tabla al pasar de un canto a otro, mientras que un Cant menor aporta más proyección en línea recta.",
+        "El Toe-in es el ángulo con el que las quillas laterales apuntan ligeramente hacia el nose (hacia el centro delantero de la tabla), normalmente alrededor de 1/8\" o 3–4°. Sirve para dirigir el agua hacia la cola y hacer que la tabla gire con soltura en lugar de ir frenada en línea recta. Tanto el Cant como el Toe-in suelen venir fijados por el shaper al colocar los cajetines, aunque algunas quillas FCS/Futures incorporan Cant en su propia base."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si notas que tu tabla va demasiado rígida y le cuesta girar, busca quillas con menor Sweep (más verticales) o menor área; si sientes que derrapa al apretar atrás, sube de talla o busca más Sweep y Base."
+      }
+    },
+    {
+      "id": "base-depth-y-area",
+      "heading": "4. Base, Depth (altura) y Área total: el tamaño importa",
+      "level": 2,
+      "paragraphs": [
+        "La Base es la longitud donde la quilla se une al casco: más base equivale a mayor impulso (drive) al salir del bottom turn. El Depth es la profundidad que penetra la quilla en el agua: más profundidad equivale a más agarre cuando la pared es vertical.",
+        "La combinación de Base, Depth y anchura de punta da el Área total de la quilla, razón por la que los fabricantes dividen los juegos en tallas S, M y L según el peso del surfista. Para ver ejemplos reales aplicados a ambos sistemas de cajetines, consulta nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf</a> y nuestra comparativa técnica de <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo usar estos términos la próxima vez que compres quillas",
+    "paragraphs": [
+      "No te obsesiones con memorizar milímetros exactos: quédate con que un Sweep bajo gira más cerrado en olas de playa, un Sweep alto alarga y estabiliza el giro en olas limpias, un Foil cóncavo/IFT ayuda a generar velocidad en olas flojas y un Foil plano controla mejor olas rápidas.",
+      "Elige siempre tu talla (S, M o L) según tu peso corporal real y ajusta el modelo según el tipo de ola que más surfeas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Sweep y Rake en una ficha de quillas?",
+      "answer": "Son dos nombres para el mismo concepto: cuánto se inclina la quilla hacia atrás. FCS suele expresarlo en grados con el término 'Sweep' (ej. 33,7°), mientras que Futures y los shapers clásicos suelen llamarlo 'Rake'."
+    },
+    {
+      "question": "¿Qué cambia si pongo una quilla central más pequeña en mi thruster?",
+      "answer": "Al reducir el área y la profundidad de la quilla central trasera, la cola se vuelve mucho más suelta y rápida en el giro superior (top turn), a costa de perder algo de agarre recto en olas grandes."
+    },
+    {
+      "question": "¿Por qué las quillas laterales tienen una cara plana y otra curva?",
+      "answer": "Esa asimetría crea el efecto Foil (como el ala de un avión): el agua recorre más distancia por la cara curva externa generando presión hacia el interior que estabiliza y propulsa la tabla al inclinarla sobre el canto."
+    },
+    {
+      "question": "¿Qué material de quilla flexa más: Glass Flex, Performance Core o Carbono?",
+      "answer": "De más blando a más rígido: Glass Flex / Nylon (más blando y tolerante), Neo Glass, Performance Core / Honeycomb (equilibrio medio) y PC Carbon / Fibra sólida (más rígidas y reactivas para surfistas potentes)."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": 144,
+  "slug": "tipos-de-cola-tabla-surf-squash-swallow-pin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablas-softboards-surfskate",
+  "title": "Tipos de Cola de Tabla de Surf: Squash, Swallow, Round y Pin",
+  "metaDescription": "Guía hidrodinámica de cada diseño de tail: agarre en paredes verticales, liberación en olas fofas y cuál conviene según tu nivel.",
+  "primaryKeyword": "tipos de cola tabla de surf",
+  "secondaryKeywords": [
+    "tipos de cola tabla de surf amazon",
+    "tipos de cola tabla de surf espana",
+    "tipos de cola tabla de surf latinoamerica",
+    "guia practica tipos de cola tabla de surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"tipos de cola tabla de surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Diseño Hidrodinámico y Shape de Tablas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Desde olas fofas de 0,5 m hasta tubos potentes",
+    "systemOrMaterial": "Squash, Swallow (Fish), Round, Pintail y Square"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El diseño de la cola (tail) determina cómo gira tu tabla y cuánto agarre tiene en la pared de la ola. La cola Squash es la más polivalente para todo tipo de olas; la Swallow (cola de golondrina) aporta flotabilidad extra y giros vivos en olas pequeñas y fofas; la Round suaviza las transiciones de canto a canto; y la Pintail ofrece el máximo agarre en olas grandes y huecas.",
+  "comparisonTable": {
+    "caption": "Comparativa hidrodinámica de los principales tipos de cola en tablas de surf",
+    "headers": [
+      "Tipo de Cola (Tail)",
+      "Superficie y Flotación",
+      "Comportamiento en Giro",
+      "Olas Ideales"
+    ],
+    "rows": [
+      [
+        "Squash Tail",
+        "Media-ancha con esquinas redondeadas",
+        "Respuesta rápida, viva y predecible",
+        "Todo terreno (0,5 m a 2 m)"
+      ],
+      [
+        "Swallow / Fish Tail",
+        "Ancha, dividida en dos puntas",
+        "Mantiene velocidad en zonas planas + doble punto de pivote",
+        "Olas pequeñas, fofas o con poca fuerza"
+      ],
+      [
+        "Round Tail",
+        "Estrecha-media y curva continua",
+        "Giros largos, fluidos y sin enganches",
+        "Olas medianas a grandes con pared limpia"
+      ],
+      [
+        "Pintail (Punta)",
+        "Muy estrecha acabada en punta",
+        "Máximo agarre en paredes verticales y tubos",
+        "Olas grandes, rápidas y huecas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Catch Surf Odysea Skipper 6'0\" / 6'6\" (Swallow Tail)",
+      "badge": "Ejemplo Swallow Tail",
+      "bestFor": "Surfistas que buscan comprobar cómo planea una cola swallow ancha en olas pequeñas",
+      "priceRange": "340–410 € / $",
+      "keySpecs": [
+        "Diseño fish/quad con cola swallow (cola de golondrina) amplia",
+        "Configuración de 4 quillas (quad) para máxima velocidad en línea",
+        "Núcleo rígido con triple stringer de madera",
+        "Volumen generoso (48 L en 6'0\") para pasar secciones planas"
+      ],
+      "pros": [
+        "Demuestra de inmediato la capacidad de planeo del swallow tail en olas flojas",
+        "Muy divertida para surfistas intermedios en verano",
+        "Construcción resistente para beach breaks con orillera"
+      ],
+      "cons": [
+        "Demasiado ancha de cola para olas muy huecas y rápidas"
+      ],
+      "analysis": "Para entender en el agua qué aporta una cola swallow ancha frente a un evolutivo tradicional, la <a href=\"/catch-surf-odysea-skipper/\">Catch Surf Odysea Skipper</a> es un ejemplo perfecto: su tail dividido mantiene la anchura suficiente para acelerar en olas sin fuerza, mientras que las dos puntas permiten clavar el canto al girar sin que la tabla se sienta como un tablón pesado.",
+      "queryES": "Catch Surf Odysea Skipper",
+      "queryUS": "Catch Surf Odysea Skipper surfboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "squash-tail-la-reina-polivalente",
+      "heading": "Squash Tail: por qué es la cola más usada del mundo",
+      "level": 2,
+      "paragraphs": [
+        "La cola Squash es una evolución suavizada de la antigua cola cuadrada (Square Tail). Al redondear ligeramente las dos esquinas traseras, conserva una superficie amplia bajo el pie trasero que ayuda a generar velocidad y sustentación, pero elimina la sensación de enganche brusco al cambiar de canto.",
+        "Es la elección estándar en el 70 % de los shortboards y evolutivos polivalentes porque funciona igual de bien en olas de playa de un metro que en derechas ordenadas de dos metros. Si estás eligiendo tu primera tabla evolutiva o revisando <a href=\"/mejores-tablas-surf-principiantes/\">mejores tablas de surf para principiantes</a>, una squash o rounded square te dará la mayor facilidad de progresión."
+      ]
+    },
+    {
+      "id": "swallow-tail-velocidad-y-doble-pivote",
+      "heading": "Swallow Tail (cola de golondrina): el secreto de los fish en olas pequeñas",
+      "level": 2,
+      "paragraphs": [
+        "La cola Swallow toma una cola muy ancha —necesaria para flotar y mantener velocidad en olas lentas o con poca pendiente— y le recorta una V en el centro. Ese recorte hace dos cosas simultáneamente: reduce el área justo detrás de la quilla central para que la cola se hunda más fácil al girar, y crea dos mini-pintails laterales que muerden la pared cuando inclinas la tabla sobre el canto.",
+        "El resultado es una tabla que planea con facilidad sobre secciones muertas, pero que sigue girando con soltura cuando pisas atrás. Funciona especialmente bien combinada con configuraciones de dos quillas (twin fin) o cuatro quillas (quad)."
+      ],
+      "bullets": [
+        "Ideal si surfeas olas de verano o beach breaks con poca fuerza.",
+        "Permite bajar un par de pulgadas el largo total de la tabla sin perder remada.",
+        "En olas muy grandes o rápidas, su anchura trasera puede resultar excesiva y hacer que la tabla se descontrole."
+      ]
+    },
+    {
+      "id": "round-tail-y-pintail-control-en-paredes-verticales",
+      "heading": "Round Tail y Pintail: fluidez y agarre cuando el mar sube",
+      "level": 2,
+      "paragraphs": [
+        "Cuando las olas ganan tamaño y velocidad, ya no necesitas que la cola te ayude a generar empuje: la propia ola te sobra de energía y lo que buscas es control. La cola Round reduce progresivamente la anchura hasta formar un arco continuo sin esquinas. Al no haber vértices que rompan el flujo del agua, los giros se sienten extremadamente suaves, continuos y conectados, perfectos para carving amplio y tubos medianos.",
+        "Llevando ese concepto al extremo aparece la Pintail (cola acabada en punta estrecha). Al tener mínima superficie detrás del pie trasero, la cola se hunde en la pared vertical de la ola, evitando que la tabla derrape o salga despedida en bajadas críticas (late drops). Es el estándar en tablas step-up y guns para olas grandes."
+      ],
+      "callout": {
+        "label": "Consejo de Shaper",
+        "text": "Si dudas entre Squash y Round para un shortboard único de todo el año: elige Squash si tus olas habituales son flojas o irregulares, y Round si sueles surfear olas con buena fuerza y pared."
+      }
+    },
+    {
+      "id": "square-tail-y-longboards",
+      "heading": "Square Tail en longboards clásicos y cómo influye en tu postura",
+      "level": 2,
+      "paragraphs": [
+        "Aunque en shortboards casi ha sido reemplazada por la Squash, la cola cuadrada pura (Square Tail) sigue muy viva en longboards clásicos como la <a href=\"/catch-surf-odysea-log/\">Catch Surf Odysea Log</a> y tablones de noseriding. Su borde recto trasero crea mucha resistencia controlada y sujeta la cola dentro de la espuma cuando caminas hacia la punta para hacer un hang five.",
+        "Además, si entrenas giros y compresión fuera del agua con alguno de los <a href=\"/mejores-surfskates-entrenar-surf/\">mejores surfskates para entrenar surf</a>, notarás cómo transferir peso al canto trasero reproduce exactamente la presión que necesitas para hacer morder una cola squash o round en la pared."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Influye el tipo de cola si soy principiante?",
+      "answer": "Sí, aunque el volumen total y el ancho importan más. Para empezar, una cola ancha tipo squash o square ofrece mucha más estabilidad en el take off que una cola estrecha tipo round o pintail."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre Round Tail y Round Pin?",
+      "answer": "El Round Tail tiene un arco más ancho y redondeado (ideal para olas medianas y giros fluidos), mientras que el Round Pin es más estrecho y alargado hacia la punta, pensado para olas más potentes y huecas sin llegar a ser un pintail afilado."
+    },
+    {
+      "question": "¿Puedo usar un traction pad normal en una cola Swallow?",
+      "answer": "Sí, casi todos los pads de 3 piezas se adaptan sin problema separando ligeramente las piezas laterales o recortando unos milímetros los bordes inferiores si la V central es muy profunda."
+    }
+  ],
+  "relatedSlugs": [
+    "catch-surf-odysea-log",
+    "mejores-surfskates-entrenar-surf",
+    "mejores-tablas-surf-principiantes",
+    "catch-surf-odysea-skipper"
+  ]
+}

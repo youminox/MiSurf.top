@@ -1,0 +1,159 @@
+{
+  "id": 136,
+  "slug": "se-pone-parafina-en-tabla-softboard-espuma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "¿Hay que Poner Parafina en una Tabla Softboard (Corchopán)?",
+  "metaDescription": "Cuándo sí conviene aplicar una capa ligera de cera sobre espuma EVA, cómo evitar arrancar la superficie y cómo limpiarla después.",
+  "primaryKeyword": "poner parafina en tabla softboard",
+  "secondaryKeywords": [
+    "poner parafina en tabla softboard amazon",
+    "poner parafina en tabla softboard espana",
+    "poner parafina en tabla softboard latinoamerica",
+    "guia practica poner parafina en tabla softboard"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"poner parafina en tabla softboard\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Mantenimiento y Agarre en Softboards / Corchopanes",
+    "skillLevel": "Principiantes e Intermedios",
+    "waveOrTempRange": "Todas las temperaturas de agua",
+    "systemOrMaterial": "Cubierta EVA Texturizada vs PE Liso + Cera Templada/Fría"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, en la mayoría de tablas softboard (corchopanes) conviene aplicar una capa ligera de parafina sobre la zona donde apoyas los pies y el pecho, especialmente si la cubierta es de polietileno (PE) liso o se vuelve resbaladiza al mojarse. Solo en modelos con cubierta de goma EVA muy rugosa o acolchada de serie puede bastar sin cera durante los primeros baños, aunque un toque suave mejora el agarre.",
+  "comparisonTable": {
+    "caption": "Necesidad de parafina según el tipo de cubierta de tu tabla softboard",
+    "headers": [
+      "Tipo de Cubierta (Deck)",
+      "Ejemplos Habituales",
+      "¿Necesita Parafina?",
+      "Cómo Aplicarla"
+    ],
+    "rows": [
+      [
+        "PE (Polietileno) liso o semiliso",
+        "Catch Surf Odysea, Softech, muchas tablas de escuela",
+        "Sí, obligatorio para no resbalar al ponerte de pie",
+        "Capa fina en círculos suaves sin presionar fuerte"
+      ],
+      [
+        "EVA rugosa con textura diamante o cocodrilo",
+        "Decathlon Olaian 500, algunas Mick Fanning Softboards",
+        "Opcional; útil si usas escarpines o el agua está fría",
+        "Solo un repaso muy ligero donde pisas, sin basecoat duro"
+      ],
+      [
+        "Deck híbrido con pad trasero integrado",
+        "Softboards performance o twin fins de espuma",
+        "Solo en la zona delantera donde va el pie de apoyo",
+        "Nunca sobre el pad de EVA trasero; sí delante del pad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mr. Zog's Sex Wax Quick Humps (Pack 3 pastillas)",
+      "badge": "Cera Recomendada",
+      "bestFor": "Softboards de PE y espuma que necesitan agarre rápido sin frotar con fuerza",
+      "priceRange": "12–16 € / $",
+      "keySpecs": [
+        "Fórmula blanda/media de rápida aplicación sin necesidad de apretar la pastilla",
+        "Disponible por rangos térmicos (Cold, Cool, Warm y Tropical)",
+        "Aroma clásico a coco y buen agarre sobre cubiertas de polietileno",
+        "Pastillas de 85 g fáciles de repartir en tablas largas"
+      ],
+      "pros": [
+        "Se adhiere muy bien a la espuma PE con pasadas suaves",
+        "No requiere basecoat duro en corchopanes, evitando rayar el deck",
+        "Precio económico y amplia disponibilidad en Amazon"
+      ],
+      "cons": [
+        "Si dejas la tabla al sol en verano se derrite y mancha la espuma",
+        "Al acumular arena se oscurece más rápido que en una tabla de fibra blanca"
+      ],
+      "analysis": "En un softboard no conviene frotar con fuerza una cera base muy dura porque puedes desgastar o marcar la lámina de espuma superior. Una pastilla blanda de fórmula Cool o Warm como la <a href=\"/mr-zogs-sex-wax-quick-humps/\">Mr. Zog's Sex Wax Quick Humps</a> deposita pequeños bultos de agarre con pasadas muy suaves, evitando dañar el deck mientras te da la tracción necesaria para clavar los pies en el take off.",
+      "queryES": "Mr Zog Sex Wax parafina surf",
+      "queryUS": "Mr Zogs Sex Wax surf wax"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-resbalan-las-tablas-de-espuma",
+      "heading": "Por qué muchas tablas softboard resbalan aunque parezcan rugosas",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito muy extendido de que las tablas de espuma no necesitan cera. Ese error provoca más caídas tontas en los primeros baños que la falta de equilibrio: en seco, la superficie de polietileno (PE) de un corchopán parece tener algo de tacto, pero en cuanto entra en contacto con el agua salada y la parafina residual del neopreno, se convierte en una pista de patinaje.",
+        "Incluso las tablas con espuma EVA texturizada pierden agarre cuando entras al agua con escarpines de goma, crema solar en los pies o en olas donde necesitas remar rápido y levantarte con decisión. Aplicar una capa fina de cera marca la diferencia entre apoyar el pie trasero con seguridad o que resbale hacia el canto."
+      ]
+    },
+    {
+      "id": "como-aplicar-parafina-sin-danar-el-softboard",
+      "heading": "Cómo aplicar parafina en un corchopán sin dañar la espuma",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una tabla rígida de poliéster o epoxy, en un softboard no debes presionar la pastilla con fuerza ni hacer una capa gruesa de basecoat duro. La espuma cede bajo presión y una cera muy dura puede arañar la lámina exterior o despegar la textura.",
+        "El método correcto consiste en elegir directamente la cera adecuada a la temperatura del agua de tu playa (consulta nuestra guía de <a href=\"/mejores-ceras-parafinas-surf/\">mejores ceras y parafinas de surf</a>) y realizar trazos circulares suaves desde el tercio trasero hasta la altura del pecho. No hace falta cubrir los cantos ni llegar hasta la punta extrema, salvo que vayas a caminar en un softboard longboard."
+      ],
+      "bullets": [
+        "Limpia primero la arena y el polvo con agua dulce y deja que el deck se seque a la sombra.",
+        "Usa una cera blanda acorde a la temperatura del agua (Cool o Warm en la mayoría de España y Latam).",
+        "Da pasadas ligeras en círculos: busca una capa fina y uniforme, no montañas gruesas de parafina.",
+        "Si la tabla tiene logos impresos grandes en el centro, evita frotar con agresividad sobre la tinta."
+      ]
+    },
+    {
+      "id": "como-limpiar-la-cera-sin-arrancar-el-deck",
+      "heading": "Cómo limpiar la cera vieja de un softboard sin rascar con espátula",
+      "level": 2,
+      "paragraphs": [
+        "Este es el paso donde más tablas blandas acaban estropeadas. En una tabla rígida de fibra puedes usar un peine de cera de plástico duro o una rasqueta para quitar la parafina vieja, pero si pasas el borde dentado de un peine por una cubierta de espuma PE o EVA, rajarás la superficie o levantarás escamas del recubrimiento.",
+        "Para limpiar un softboard, deja la tabla al sol suave durante 5 o 10 minutos (vigilándola constantemente para que no se formen burbujas por calor excesivo) hasta que la cera se ablande, y retírala arrastrando un trapo viejo de algodón o papel absorbente. Nunca uses disolventes químicos agresivos ni acetona, ya que derriten el polietileno y despegan los adhesivos internos del núcleo."
+      ],
+      "callout": {
+        "label": "Precaución Importante",
+        "text": "Jamás dejes un softboard al sol directo dentro del coche o en la arena más de unos minutos: el calor excesivo delamina la cubierta y crea burbujas irreparables en la espuma."
+      }
+    },
+    {
+      "id": "cuidado-de-la-espuma-y-reparaciones",
+      "heading": "Qué hacer si la cubierta de espuma sufre un corte o desgarro",
+      "level": 2,
+      "paragraphs": [
+        "Si al limpiar la cera o tras un golpe con las quillas de otro surfista se abre un corte en el deck de espuma, no apliques resina de poliéster convencional, porque corroe el núcleo interior de poliestireno (EPS) de casi todos los softboards. Para sellar cortes superficiales en espuma, utiliza silicona neutra resistente al agua, cola de contacto específica para neopreno o resinas compatibles con EPS.",
+        "Si quieres conocer las diferencias químicas entre materiales de reparación para no derretir tu tabla, revisa nuestro artículo sobre <a href=\"/solarez-epoxy-vs-polyester/\">Solarez Epoxy vs Polyester</a> y la guía de <a href=\"/kits-reparacion-tablas-surf-solarez/\">kits de reparación para tablas de surf</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar peine de cera en una tabla softboard?",
+      "answer": "Solo con mucho cuidado usando el lado liso o sobre capas gruesas sin llegar a tocar la espuma. El lado dentado puede rayar o desgarrar el recubrimiento de PE o EVA."
+    },
+    {
+      "question": "¿Qué temperatura de cera compro para un corchopán en verano?",
+      "answer": "En verano en España (18 °C – 24 °C) o aguas templadas de Latinoamérica, utiliza cera Warm (cálida) o Cool según la zona. Si el agua está por debajo de 16 °C, usa Cold."
+    },
+    {
+      "question": "¿Es malo dejar la cera puesta todo el año en el softboard?",
+      "answer": "No es malo para el material, pero con los meses la cera vieja acumula arena, se vuelve resbaladiza y mancha el neopreno. Conviene retirarla con un trapo tras ablandarla suavemente una o dos veces por temporada."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-epoxy-vs-polyester"
+  ]
+}

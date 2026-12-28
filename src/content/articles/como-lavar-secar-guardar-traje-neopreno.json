@@ -1,0 +1,210 @@
+{
+  "id": 66,
+  "slug": "como-lavar-secar-guardar-traje-neopreno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-neopreno-termicos",
+  "title": "Cómo Lavar, Desinfectar y Secar tu Traje de Neopreno",
+  "metaDescription": "Rutina después de cada baño: agua dulce fría, secado a la sombra doblado por la cintura y por qué el sol directo destruye el elástico.",
+  "primaryKeyword": "como lavar y secar neopreno surf",
+  "secondaryKeywords": [
+    "como lavar y secar neopreno surf amazon",
+    "como lavar y secar neopreno surf espana",
+    "como lavar y secar neopreno surf latinoamerica",
+    "guia practica como lavar y secar neopreno surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como lavar y secar neopreno surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Mantenimiento de Neoprenos",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Agua dulce fría (bajo 25 °C) · Secado a la sombra",
+    "systemOrMaterial": "Limpiador enzimático + Percha de barra ancha"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lavar, desinfectar y secar tu traje de neopreno sin acortar su vida útil debes aclararlo con agua dulce fría (menos de 25 °C) tras cada baño, desinfectarlo cada 10–15 sesiones con un limpiador enzimático específico, y secarlo siempre a la sombra doblado por la cintura sobre una barra ancha, nunca colgado de los hombros al sol ni en secadora.",
+  "comparisonTable": {
+    "caption": "Guía de mantenimiento del traje de neopreno según frecuencia y errores críticos a evitar",
+    "headers": [
+      "Acción",
+      "Método correcto",
+      "Error frecuente",
+      "Consecuencia del error"
+    ],
+    "rows": [
+      [
+        "Aclarado diario",
+        "Agua dulce fría o templada (por debajo de 25 °C) por dentro y fuera",
+        "Usar agua caliente de la ducha",
+        "Reblandece el pegamento GBS y cristaliza el elástico"
+      ],
+      [
+        "Desinfección",
+        "Champú enzimático para neopreno cada 10–15 baños",
+        "Lavadora, suavizante o lejía",
+        "Rompe las costuras selladas y quema la espuma"
+      ],
+      [
+        "Secado",
+        "A la sombra, con brisa, doblado por la cintura",
+        "Sol directo de verano o secadora",
+        "La radiación UV cuartea el neopreno y apaga el stretch"
+      ],
+      [
+        "Colgado",
+        "Percha ancha de surf o barra acolchada por la cintura",
+        "Percha fina de alambre por los hombros",
+        "Deforma el neopreno de los hombros y abre las costuras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gear Aid Revivex Wetsuit & Drysuit Shampoo",
+      "badge": "Desinfectante Enzimático",
+      "bestFor": "Eliminar olor a humedad, orina, salitre incrustado y bacterias sin dañar el pegamento",
+      "category": "Limpiador de Neopreno",
+      "priceRange": "14–20 € / $",
+      "keySpecs": [
+        "Fórmula enzimática biodegradable sin detergentes agresivos",
+        "Elimina bacterias causantes de mal olor en forros térmicos",
+        "Acondiciona el neopreno manteniendo su elasticidad original",
+        "Botella de 250 ml válida para unos 15–20 lavados completos"
+      ],
+      "pros": [
+        "Respeta el adhesivo de las costuras GBS y las cintas de sellado líquido",
+        "Quita el olor persistente de trajes con forro polar tipo Flash Lining",
+        "No deja residuos irritantes para la piel"
+      ],
+      "cons": [
+        "Más caro por mililitro que un jabón neutro doméstico",
+        "Necesita 15 minutos de remojo en cubo para actuar a fondo"
+      ],
+      "analysis": "Un traje de gama media o alta como un 4/3 mm sellado acumula bacterias en el forro térmico interno aunque lo aclares con agua dulce tras cada baño. El limpiador enzimático Gear Aid Revivex descompone los restos orgánicos y la sal cristalizada sin resecar el caucho ni atacar las colas de las costuras. Usarlo una vez al mes mantiene el interior suave e higiénico durante varias temporadas.",
+      "queryES": "Gear Aid Revivex Wetsuit Shampoo",
+      "queryUS": "Gear Aid Revivex Wetsuit Shampoo"
+    },
+    {
+      "name": "C-Monsta Wetsuit Hanger",
+      "badge": "Percha Específica de Surf",
+      "bestFor": "Colgar traje, escarpines y guantes en un solo punto sin deformar los hombros",
+      "category": "Percha Reforzada para Neopreno",
+      "priceRange": "32–42 € / $",
+      "keySpecs": [
+        "Barra principal ultraancha que reparte el peso del traje mojado",
+        "Ganchos laterales dedicados para escarpines y guantes",
+        "Soporta hasta 15 kg de carga húmeda",
+        "Plástico reciclado resistente a la intemperie y al salitre"
+      ],
+      "pros": [
+        "Evita los bultos y grietas en los hombros provocados por perchas finas",
+        "Seca el traje doblado por la cintura o con soporte amplio",
+        "Mantiene todo el equipo de invierno ordenado en la ducha o terraza"
+      ],
+      "cons": [
+        "Ocupa más espacio en el armario que una percha convencional",
+        "Precio superior al de una percha plegable simple"
+      ],
+      "analysis": "Un traje 5/4 mm empapado pesa varios kilos; si lo cuelgas por los hombros de una percha fina de ropa, la gravedad estira el neopreno justo en la zona que más movilidad exige al remar. La C-Monsta resuelve este problema con una barra gruesa diseñada para soportar el peso repartido e incluye espacio para escurrir escarpines y guantes boca abajo.",
+      "queryES": "C-Monsta percha neopreno",
+      "queryUS": "C-Monsta Wetsuit Hanger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aclarado-inmediato-salitre",
+      "heading": "Paso 1: El aclarado inmediato con agua dulce fría",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el agua salada se evapora dentro de los poros del neopreno, deja microcristales de sal que actúan como cuchillas microscópicas cada vez que doblas o estiras el traje. Por eso el aclarado tras cada baño es el gesto que más años añade a tu equipo.",
+        "Llena un cubo o usa la manguera con agua fría o ligeramente templada (siempre por debajo de 25 °C). El agua caliente de la ducha doméstica puede sentar bien si te quitas el traje dentro del baño, pero a medio plazo ablanda los adhesivos de las costuras selladas y acelera las filtraciones por las axilas y la entrepierna."
+      ],
+      "bullets": [
+        "Aclara primero el interior del traje, donde se acumula sudor, restos de piel y sal.",
+        "Presta atención a los dientes de la cremallera frontal o trasera para eliminar arena fina.",
+        "No retuerzas el traje como una bayeta para escurrirlo: presiona con las palmas abiertas contra el suelo o deja que escurra por gravedad."
+      ]
+    },
+    {
+      "id": "desinfeccion-limpiadores-enzimaticos",
+      "heading": "Paso 2: Cómo desinfectar el neopreno sin dañar las costuras",
+      "level": 2,
+      "paragraphs": [
+        "Aclarar con agua sola no elimina las bacterias ni el olor que aparece con las semanas, especialmente en modelos cálidos con felpa interior como el <a href=\"/oneill-hyperfreak-chest-zip/\">O'Neill Hyperfreak</a> o el <a href=\"/rip-curl-dawn-patrol-4-3/\">Rip Curl Dawn Patrol 4/3</a>. Cada 10 o 15 baños conviene hacer una limpieza profunda.",
+        "Llena un barreño con agua fría, añade un tapón de limpiador enzimático específico para neopreno, sumerge el traje dado la vuelta y muévelo suavemente durante dos minutos. Déjalo en remojo unos 15 minutos, vuelve a aclararlo con abundante agua limpia hasta que no salga espuma y nunca utilices lavadora, suavizante ni lejía."
+      ],
+      "callout": {
+        "label": "Advertencia de Fabricante",
+        "text": "Todas las marcas principales (Rip Curl, O'Neill, Billabong, Xcel) anulan la garantía de las costuras si el traje ha pasado por lavadora o secadora, aunque sea en programa delicado y agua fría."
+      }
+    },
+    {
+      "id": "secado-correcto-sombra",
+      "heading": "Paso 3: Secado correcto a la sombra y orden de volteo",
+      "level": 2,
+      "paragraphs": [
+        "La radiación ultravioleta directa del sol degrada los polímeros del neopreno y vuelve rígida la goma en pocas semanas. Busca siempre un balcón a la sombra, un garaje ventilado o la barra de la ducha con la ventana abierta.",
+        "El orden más eficiente es colgar el traje primero del revés (con el forro interior hacia fuera) doblado por la cintura sobre una barra ancha. Cuando el interior esté seco al tacto, dale la vuelta para que termine de secar la cara exterior y puedas ponértelo seco por dentro en la siguiente sesión. Nunca lo cuelgues por los hombros cuando esté empapado."
+      ]
+    },
+    {
+      "id": "almacenamiento-entre-temporadas",
+      "heading": "Paso 4: Cómo guardar el traje de invierno durante el verano",
+      "level": 2,
+      "paragraphs": [
+        "Si guardas tu 4/3 mm o 5/4 mm de mayo a septiembre, asegúrate de que está 100 % seco y desinfectado antes de meterlo en el armario; la más mínima humedad en una bolsa cerrada genera moho irreversible.",
+        "Guárdalo colgado en una percha de barra ancha por la cintura o extendido plano en una caja amplia. Evita doblarlo en cuatro y aplastarlo bajo otras maletas: los pliegues comprimidos durante meses marcan líneas permanentes en la espuma de neopreno que pierden aislamiento térmico."
+      ]
+    },
+    {
+      "id": "escarpines-guantes-capucha",
+      "heading": "Cuidado rápido de escarpines, guantes y accesorios",
+      "level": 2,
+      "paragraphs": [
+        "Los <a href=\"/mejores-escarpines-neopreno-surf/\">escarpines de neopreno</a> acumulan más olor que el propio traje porque encierran el sudor del pie en una cavidad cerrada. Sumérgelos en el mismo baño enzimático que el traje y sécalos boca abajo sobre un soporte con flujo de aire, nunca sobre un radiador.",
+        "Si buscas elegir tu próximo traje o comparar calidades de neopreno antes de comprar, revisa nuestra guía principal de <a href=\"/mejores-trajes-neopreno-surf/\">mejores trajes de neopreno para surf</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de rutina en 3 minutos tras cada baño",
+    "paragraphs": [
+      "En el parking, evita pisar asfalto o grava con el traje puesto utilizando una esterilla cambiadora. Al llegar a casa, aclara con agua dulce fría por dentro y fuera, escurre suavemente sin retorcer y cuélgalo a la sombra doblado por la cintura.",
+      "Con un lavado enzimático mensual y cero exposición prolongada al sol directo, un buen neopreno mantiene su elasticidad y estanqueidad térmica el doble de tiempo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter el traje de neopreno en la lavadora en programa de ropa delicada?",
+      "answer": "No es recomendable. Incluso en agua fría y sin centrifugado, el roce mecánico contra el tambor estira las costuras selladas, desgasta el forro exterior y puede dañar las cintas internas de sellado líquido."
+    },
+    {
+      "question": "¿Qué pasa si seco mi neopreno al sol para que esté listo antes?",
+      "answer": "Hacerlo una vez puntual en un día nublado no lo destruirá, pero convertirlo en rutina endurece el neopreno, decolora los paneles, cuartea las costuras de goma y hace que el traje pierda elasticidad en una sola temporada."
+    },
+    {
+      "question": "¿Cómo quitar el olor a orina o humedad incrustada del neopreno?",
+      "answer": "Remoja el traje del revés durante 15–20 minutos en agua fría con un limpiador enzimático específico (como Gear Aid Revivex o Rip Curl Piss Off). Si no tienes a mano, el bicarbonato sódico disuelto en agua fría ayuda de forma puntual, pero el limpiador enzimático es mucho más eficaz."
+    },
+    {
+      "question": "¿Es malo dejar el traje húmedo en el maletero de un día para otro?",
+      "answer": "Sí, especialmente en días templados o calurosos. En menos de 12 horas dentro de una bolsa cerrada o un maletero, las bacterias se multiplican y el adhesivo de las costuras sufre por el calor acumulado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-escarpines-neopreno-surf",
+    "mejores-trajes-neopreno-surf",
+    "oneill-hyperfreak-chest-zip",
+    "rip-curl-dawn-patrol-4-3"
+  ]
+}

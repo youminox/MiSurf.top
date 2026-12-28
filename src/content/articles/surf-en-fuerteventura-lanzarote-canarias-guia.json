@@ -1,0 +1,191 @@
+{
+  "id": 258,
+  "slug": "surf-en-fuerteventura-lanzarote-canarias-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Fuerteventura y Lanzarote: Guía de Volcán, Arena y Swell",
+  "metaDescription": "Mejores meses de invierno y verano, elección entre beach breaks como Famara o El Cotillo y los reefs de la North Shore.",
+  "primaryKeyword": "surf en fuerteventura lanzarote canarias",
+  "secondaryKeywords": [
+    "surf en fuerteventura lanzarote canarias amazon",
+    "surf en fuerteventura lanzarote canarias espana",
+    "surf en fuerteventura lanzarote canarias latinoamerica",
+    "guia practica surf en fuerteventura lanzarote canarias"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en fuerteventura lanzarote canarias\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Rip Curl SearchGPS 2",
+    "SurfEars 4.0"
+  ],
+  "surfSpecBadge": {
+    "category": "Guía de Destinos de Surf",
+    "skillLevel": "Principiante (arena) a Experto (reef)",
+    "waveOrTempRange": "Agua 18–23 °C / Swell NW y N",
+    "systemOrMaterial": "Neopreno 3/2 mm, escarpines de reef y reloj de mareas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Fuerteventura y Lanzarote ofrecen surf todo el año gracias a su exposición directa a los swells del Atlántico Norte y aguas templadas entre 18 °C y 23 °C. De octubre a abril llegan las marejadas más potentes ideales para reefs volcánicos como El Quemao o la North Shore, mientras que de mayo a septiembre predominan olas suaves y vientos alisios en beach breaks como Famara o El Cotillo.",
+  "comparisonTable": {
+    "caption": "Spots principales de Lanzarote y Fuerteventura por fondo, marea y nivel",
+    "headers": [
+      "Isla y Spot",
+      "Tipo de fondo",
+      "Nivel recomendado",
+      "Mejor época / Marea"
+    ],
+    "rows": [
+      [
+        "Lanzarote – Playa de Famara",
+        "Arena (beach break extenso)",
+        "Principiante a Intermedio",
+        "Todo el año / Media marea subiendo"
+      ],
+      [
+        "Lanzarote – La Santa (El Quemao / Derecha)",
+        "Arrecife volcánico afilado",
+        "Avanzado / Experto",
+        "Octubre a Marzo / Swell NW > 13 s"
+      ],
+      [
+        "Fuerteventura – El Cotillo / Playa Blanca",
+        "Arena con corrientes",
+        "Principiante a Intermedio",
+        "Todo el año (cuidado con marea baja y viento)"
+      ],
+      [
+        "Fuerteventura – North Shore (Majanicho, Hierro, Lobos)",
+        "Roca y arrecife volcánico",
+        "Intermedio alto a Experto",
+        "Otoño e Invierno / Media marea a llena"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rip Curl SearchGPS 2",
+      "badge": "Control de Mareas en Reef",
+      "bestFor": "Controlar el punto exacto de marea en arrecifes volcánicos y medir sesiones",
+      "priceRange": "240–290 €/$",
+      "keySpecs": [
+        "Tablas de mareas preprogramadas para miles de spots globales",
+        "GPS integrado para registrar distancia remada y velocidad máxima",
+        "Resistencia al agua 100 m y carcasa sellada",
+        "Batería recargable de larga duración"
+      ],
+      "pros": [
+        "Indispensable en la North Shore para no quedarte sin agua sobre el reef al bajar la marea",
+        "Pantalla de alto contraste legible bajo el sol fuerte de Canarias"
+      ],
+      "cons": [
+        "Precio superior a un reloj digital básico de mareas",
+        "Requiere sincronización previa con la app para actualizar previsiones"
+      ],
+      "analysis": "En Fuerteventura y Lanzarote la marea cambia por completo la profundidad sobre las lajas de volcán en menos de una hora. Llevar un Rip Curl SearchGPS 2 en la muñeca te permite comprobar de un vistazo cuánto falta para la bajamar y evitar salir justo cuando las rocas de entrada y salida quedan expuestas con erizos. Además, al registrar velocidad y número de olas, resulta muy motivador en sesiones largas en Famara o Majanicho.",
+      "queryES": "rip curl search gps 2 reloj surf",
+      "queryUS": "rip curl search gps 2 surf watch"
+    },
+    {
+      "name": "SurfEars 4.0",
+      "badge": "Protección Contra Alisios",
+      "bestFor": "Evitar el oído de surfista frente al viento constante de las islas",
+      "priceRange": "55–65 €/$",
+      "keySpecs": [
+        "Malla acústica hidrofóbica que mantiene la audición",
+        "Cordón de seguridad y alas de fijación",
+        "Almohadillas en varios tamaños incluidas",
+        "Estuche rígido ventilado"
+      ],
+      "pros": [
+        "Protege el canal auditivo del viento alisio de 15-20 nudos",
+        "No te aísla del sonido en picos concurridos de arrecife"
+      ],
+      "cons": [
+        "Coste más alto que unos tapones de silicona estándar",
+        "Conviene endulzarlos tras cada baño por el polvo volcánico y salitre"
+      ],
+      "analysis": "Aunque el agua en Canarias rara vez baja de 18 °C, la combinación de humedad y vientos alisios constantes en playas abiertas como Famara o El Cotillo enfría el oído externo con rapidez. Los tapones SurfEars 4.0 bloquean ese viento cortante sin impedir que escuches las indicaciones o el rugido del labio en un reef rápido.",
+      "queryES": "surfears 4.0 tapones surf",
+      "queryUS": "surfears 4.0 surf ear plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-viajar-invierno-vs-verano",
+      "heading": "Cuándo ir: marejadas de invierno vs vientos alisios de verano",
+      "level": 2,
+      "paragraphs": [
+        "Las Islas Orientales reciben energía casi ininterrumpida del Atlántico Norte, pero el carácter de las olas cambia radicalmente según la estación. Entre octubre y abril las borrascas profundas envían swells de oeste y noroeste con periodos de 13 a 18 segundos, encendiendo los arrecifes volcánicos de clase mundial tanto en la zona de La Santa (Lanzarote) como en toda la pista norte de Fuerteventura.",
+        "De mayo a septiembre el Atlántico se calma y cobran protagonismo los vientos alisios del nordeste, que suelen arreciar a partir de media mañana. En esos meses el surf se concentra en sesiones tempranas de 1 a 1.5 metros en playas de arena abiertas y en olas más resguardadas del viento, con ambiente perfecto para progresar."
+      ]
+    },
+    {
+      "id": "fuerteventura-vs-lanzarote-que-elegir",
+      "heading": "Fuerteventura vs Lanzarote: qué isla encaja mejor con tu nivel",
+      "level": 2,
+      "paragraphs": [
+        "Lanzarote destaca por su concentración de derechas e izquierdas potentes sobre roca volcánica en un radio de pocos kilómetros alrededor de La Santa y Caleta de Caballo, complementadas por la enorme bahía de arena de Famara para aprender con seguridad. Es un destino muy compacto donde en veinte minutos de coche cambias de orientación de viento.",
+        "Fuerteventura ofrece más kilómetros de pistas de tierra en su North Shore (entre Corralejo y El Cotillo), picos repartidos para escapar de la masificación y opciones icónicas como la derecha larga de Isla de Lobos cuando entra swell grande del norte. Para elegir el mejor horario según el parte, repasa nuestra guía de <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>."
+      ]
+    },
+    {
+      "id": "seguridad-en-arrecife-volcanico-y-corrientes",
+      "heading": "Seguridad en fondos volcánicos, erizos y corrientes de retorno",
+      "level": 2,
+      "paragraphs": [
+        "La principal diferencia respecto a las playas peninsulares es el fondo. En los reefs canarios, la roca basáltica es afilada y alberga erizos de mar en las grietas de la zona intermareal. Nunca entres ni salgas a ciegas en un spot de roca: observa primero durante diez minutos dónde entran y salen los surfistas locales y en qué punto de marea se cubre el escalón de piedra.",
+        "En playas de arena como El Cotillo o Famara las corrientes laterales y de resaca pueden sorprenderte en días de serie grande. Si te atrapa una corriente hacia mar abierto, mantén la calma y sigue los pasos de nuestra guía sobre <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Canarias",
+        "text": "Lleva siempre escarpines de suela gruesa en el maletero aunque el agua esté a 21 °C: te salvarán los pies al caminar sobre la lava seca hasta el canal de entrada."
+      }
+    },
+    {
+      "id": "equipaje-neopreno-y-tablas-recomendadas",
+      "heading": "Qué neopreno, tablas y accesorios llevar en la maleta",
+      "level": 2,
+      "paragraphs": [
+        "Con temperaturas de agua entre 18 °C en febrero y 23 °C en septiembre, un traje largo 3/2 mm cubre prácticamente todo el año en ambas islas. En verano mucha gente surfea con shorty o licra UPF 50+ al mediodía, aunque en días de alisio fresco se agradece el 3/2 mm completo.",
+        "Si vas a explorar varios spots en un mismo día, un reloj de nuestra selección de <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> y unos <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a> para cortar el viento constante marcan la diferencia en comodidad. En cuanto a tablas, lleva algo más de volumen si vas a surfear playas de arena en verano, y un shortboard o step-up con buen agarre si buscas los reefs de invierno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de equipo mínimo para un surf trip canario",
+    "paragraphs": [
+      "Prepara un traje 3/2 mm bien elástico, un par de escarpines resistentes a roca volcánica, protección solar alta resistente al agua (el sol canario quema incluso con nubes) y un kit de reparación rápida epoxi o poliéster por si rozas una piedra en la salida.",
+      "Si alquilas coche para recorrer la North Shore de Fuerteventura, recuerda que las pistas de tierra hacia Majanicho o El Hierro tienen baches y piedras sueltas: conduce despacio y lleva cinchas acolchadas para el techo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué grosor de neopreno se necesita en Fuerteventura y Lanzarote?",
+      "answer": "Un traje 3/2 mm sirve casi todo el año. Entre diciembre y marzo, si eres friolero o surfeas al amanecer con viento, puedes agradecer un 3/2 sellado o un 4/3 fino; en agosto y septiembre basta con 2 mm o bañador y licra."
+    },
+    {
+      "question": "¿Es peligroso surfear en Canarias si soy principiante?",
+      "answer": "No si eliges los spots adecuados. Playas de arena como Famara en Lanzarote o Playa Blanca y El Cotillo (en condiciones pequeñas) en Fuerteventura son seguras para aprender; evita los reefs volcánicos hasta tener nivel intermedio-alto."
+    },
+    {
+      "question": "¿Hace falta coche de alquiler para moverse por los spots?",
+      "answer": "Sí, es prácticamente imprescindible para aprovechar los cambios de marea y buscar playas protegidas del viento alisio según la hora del día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": 124,
+  "slug": "como-lavar-poncho-surf-para-que-no-pierda-suavidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ponchos-cambiadores-secado",
+  "title": "Cómo Lavar tu Poncho de Surf sin que Pierda Capacidad Absorbente",
+  "metaDescription": "Errores al lavar ponchos de algodón y microfibra en lavadora, por qué nunca debes usar suavizante y trucos para recuperar la absorción y suavidad.",
+  "primaryKeyword": "como lavar poncho surf",
+  "secondaryKeywords": [
+    "como lavar poncho surf amazon",
+    "como lavar poncho surf espana",
+    "como lavar poncho surf latinoamerica",
+    "guia practica como lavar poncho surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como lavar poncho surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Cuidado de Ponchos y Textil Surf",
+    "skillLevel": "Todos los Niveles",
+    "waveOrTempRange": "Algodón Rizo (300–450 GSM) y Microfibra",
+    "systemOrMaterial": "Lavado en Frío + Detergente Neutro (Cero Suavizante)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lavar tu poncho de surf sin que pierda absorción ni suavidad debes sacudir bien la arena antes de meterlo al tambor, lavarlo con agua fría o a máximo 30 °C usando muy poco detergente líquido neutro y prohibir por completo el suavizante. En su lugar, añade medio vaso de vinagre blanco de limpieza en el cajetín del suavizante para eliminar restos de sal y devolver esponjosidad a las fibras.",
+  "comparisonTable": {
+    "caption": "Reglas de lavado según el material de tu poncho cambiador de surf",
+    "headers": [
+      "Parámetro",
+      "Poncho de Algodón (Rizo / Terciopelo)",
+      "Poncho de Microfibra (Quick-Dry)"
+    ],
+    "rows": [
+      [
+        "Temperatura del agua",
+        "Máximo 30 °C (fría o templada)",
+        "Fría (máximo 30 °C)"
+      ],
+      [
+        "Suavizante comercial",
+        "NO (recubre las fibras y repele el agua)",
+        "NO (tapona los microporos sintéticos)"
+      ],
+      [
+        "Truco de suavidad",
+        "100 ml de vinagre blanco en el aclarado",
+        "Lavado corto sin sobrecargar el tambor"
+      ],
+      [
+        "Secado recomendado",
+        "Al aire a la sombra o secadora suave 10 min",
+        "Al aire libre (seca en menos de 1 hora)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Slowtide All-Season Cotton Changing Poncho",
+      "badge": "Algodón Duradero",
+      "bestFor": "Quienes buscan un poncho de algodón de alto gramaje que aguante decenas de lavados sin apelmazarse",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "100% algodón peinado certificado OEKO-TEX de ~380 GSM",
+        "Costuras reforzadas en sisas y capucha de doble capa",
+        "Tejido absorbente que gana suavidad tras los primeros lavados sin suavizante"
+      ],
+      "pros": [
+        "Mantiene muy bien el rizo interno si se lava a 30 °C con vinagre",
+        "Colores reactivos resistentes al sol y al lavado frecuente"
+      ],
+      "cons": [
+        "Tarda más en secar al aire en días húmedos que la microfibra",
+        "Pesa más al mojarse por completo"
+      ],
+      "analysis": "Un buen poncho de algodón como el Slowtide All-Season mejora incluso con los primeros lavados si lo cuidas bien desde el principio: el algodón nuevo suele traer un ligero apresto de fábrica que se elimina en el primer lavado en frío, abriendo la fibra para absorber más agua tras cada baño.",
+      "queryES": "Slowtide All Season poncho algodon",
+      "queryUS": "Slowtide All Season cotton poncho"
+    },
+    {
+      "name": "Ho Stevie! Changing Towel Poncho (Microfibra)",
+      "badge": "Secado Ultrarrápido",
+      "bestFor": "Surfistas que necesitan lavar y secar el poncho en tiempo récord entre sesiones seguidas",
+      "priceRange": "30–40 € / $",
+      "keySpecs": [
+        "Microfibra ligera de poliéster y poliamida",
+        "Ocupa mínimo espacio en la mochila",
+        "Secado rápido sin necesidad de secadora"
+      ],
+      "pros": [
+        "No acumula humedad ni olor a cerrado si lo tiendes tras llegar a casa",
+        "Muy fácil de sacudir para quitar toda la arena antes de lavar"
+      ],
+      "cons": [
+        "Muy sensible al calor de la secadora: puede deformar las fibras sintéticas",
+        "Si se lava junto a prendas con velcros puede engancharse"
+      ],
+      "analysis": "Los ponchos de microfibra como el de Ho Stevie! son comodísimos para viajar, pero exigen dos precauciones en la colada: lavar sin suavizante y evitar temperaturas altas o el roce con velcros de bañadores que puedan sacar hilos.",
+      "queryES": "Ho Stevie poncho surf microfibra",
+      "queryUS": "Ho Stevie surf poncho changing towel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-suavizante-arruina-tu-poncho",
+      "heading": "El enemigo número uno de tu poncho: el suavizante de lavadora",
+      "level": 2,
+      "paragraphs": [
+        "Muchos surfistas meten el poncho a la lavadora con su dosis habitual de suavizante pensando que así saldrá más mullido. Efectivamente saldrá perfumado y suave al tacto, pero en la playa notarás que ya no te seca: simplemente esparce las gotas por la piel como si fuera un chubasquero.",
+        "El motivo es químico: los suavizantes depositan una película hidrofóbica de ceras y siliconas sobre las fibras textiles para reducir la estática. En un poncho de algodón impermeabiliza el rizo, y en uno de microfibra sella los canales capilares que absorben el agua. Si quieres conocer más sobre modelos y tejidos, consulta nuestra guía de <a href=\"/mejores-ponchos-cambiadores-surf/\">mejores ponchos cambiadores de surf</a>."
+      ]
+    },
+    {
+      "id": "paso-a-paso-lavado-y-truco-vinagre",
+      "heading": "Paso a paso para lavarlo y eliminar el salitre y el olor a humedad",
+      "level": 2,
+      "paragraphs": [
+        "El agua salada cristaliza dentro del tejido y vuelve áspero cualquier poncho si lo dejas secar días seguidos sin aclarar. Seguir esta rutina cada cuatro o cinco baños mantiene el tejido higiénico y esponjoso."
+      ],
+      "bullets": [
+        "1. Sacude la arena en seco: antes de meterlo al tambor, dale unas sacudidas enérgicas en el exterior para no atascar el filtro de la lavadora.",
+        "2. Cierra velcros y cremalleras: si lo lavas junto a bañadores o toallas, asegúrate de que ningún velcro pueda enganchar el rizo del poncho.",
+        "3. Usa poco detergente y agua fría (máx. 30 °C): el exceso de jabón deja residuos rígidos en las fibras; con la mitad de la dosis habitual basta.",
+        "4. Sustituye el suavizante por vinagre blanco: echa 100 ml (medio vaso) de vinagre blanco de limpieza en el compartimento del suavizante. Neutraliza el olor a neopreno húmedo, disuelve la cal y deja la fibra suave sin restarle absorción (el olor a vinagre desaparece por completo al secar)."
+      ],
+      "callout": {
+        "label": "Cómo Recuperar un Poncho ya Impermeabilizado",
+        "text": "Si tu poncho viejo ya no seca por culpa del suavizante acumulado, haz un lavado largo a 40 °C (solo algodón) con una taza de vinagre blanco y sin detergente, seguido de otro aclarado con dos cucharadas de bicarbonato sódico."
+      }
+    },
+    {
+      "id": "secado-correcto-y-cuidado-entre-sesiones",
+      "heading": "Cómo secarlo entre sesiones sin que huela a cerrado",
+      "level": 2,
+      "paragraphs": [
+        "El peor error tras un baño invernal es llegar a casa y dejar el poncho hecho una bola húmeda en el maletero junto al traje mojado. En menos de doce horas proliferan bacterias que dejan un olor persistente muy difícil de quitar.",
+        "Al volver de la playa, cuelga el poncho extendido en un lugar ventilado (mejor a la sombra para que el sol directo no decolore ni endurezca el algodón). Si además buscas optimizar tu rutina después del agua, repasa nuestros consejos sobre <a href=\"/como-cambiarse-neopreno-parking-playa-sin-frio/\">cómo cambiarse en el parking sin pasar frío</a>, <a href=\"/como-secar-neopreno-rapido-entre-dos-banos/\">cómo secar el neopreno rápido</a> y el uso de perchas como la <a href=\"/surflogic-wetsuit-pro-dryer-percha/\">Surflogic Wetsuit Pro Dryer</a>."
+      ]
+    },
+    {
+      "id": "manchas-de-parafina-en-el-poncho",
+      "heading": "Qué hacer si se pega parafina o resina al poncho",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común rozar la tabla encerada con el bajo del poncho al apoyarla en el coche. Nunca metas una prenda con pegotes de cera directamente en agua caliente o secadora, porque la parafina se derretirá y se extenderá por todo el tambor.",
+        "Mete la zona manchada en el congelador media hora para endurecer la cera y ráspala con el borde de un cuchillo romo o tarjeta. Después coloca papel absorbente encima y aplica calor suave con plancha a baja temperatura para que el papel absorba el resto antes de lavarlo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Mantenimiento mínimo para alargar años la vida de tu poncho",
+    "paragraphs": [
+      "No hace falta lavar el poncho después de cada baño si no ha tocado barro ni sudor excesivo: basta con sacudirlo bien al aire y tenderlo extendido al llegar a casa, reservando la lavadora para cada 4–6 sesiones.",
+      "Respetando agua fría, poco jabón y cero suavizante, un poncho de calidad conservará su tacto y absorción originales durante muchas temporadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter el poncho de surf en la secadora?",
+      "answer": "En los de algodón puedes usar programa suave o tibio durante 10–15 minutos para ahuecar el rizo, aunque secar al aire dura más años. En los de microfibra evita la secadora porque el calor alto daña las fibras sintéticas."
+    },
+    {
+      "question": "¿Huele a vinagre el poncho si lo uso en lugar de suavizante?",
+      "answer": "No. Durante el centrifugado y el secado al aire el aroma ácido se evapora por completo, dejando el tejido neutro y libre de olores a humedad."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene lavar el poncho de surf?",
+      "answer": "Si lo tiendes bien seco tras cada uso, lavarlo cada 4 a 6 baños es suficiente para eliminar la acumulación de salitre y mantenerlo limpio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ponchos-cambiadores-surf",
+    "surflogic-wetsuit-pro-dryer-percha",
+    "como-cambiarse-neopreno-parking-playa-sin-frio",
+    "como-secar-neopreno-rapido-entre-dos-banos"
+  ]
+}

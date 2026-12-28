@@ -1,0 +1,266 @@
+{
+  "id": 61,
+  "slug": "fcs-day-all-purpose-cover",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "fundas-transporte-seguridad",
+  "title": "FCS Day All Purpose / Funboard Cover: Análisis y Opiniones",
+  "metaDescription": "Evaluamos la funda acolchada FCS Day con espuma de 5 mm, Fuel Core ligero, cremallera marina y ajuste en nariz y cola para evolutivas y shortboards.",
+  "primaryKeyword": "fcs day all purpose funda surf",
+  "secondaryKeywords": [
+    "fcs day all purpose funda surf amazon",
+    "fcs day all purpose funda surf espana",
+    "fcs day all purpose funda surf latinoamerica",
+    "comparativa fcs day all purpose funda surf"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"fcs day all purpose funda surf\" con análisis real de modelos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "FCS Day All Purpose",
+    "FCS Day Funboard",
+    "Dakine Daylight"
+  ],
+  "surfSpecBadge": {
+    "category": "Funda de Uso Diario (Day Bag)",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Espuma 5 mm · Protección UV y trayectos diarios",
+    "systemOrMaterial": "Poliéster 600D + Fuel Core + Cremallera PK marina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La FCS Day All Purpose Cover (y su versión Day Funboard para tablas más anchas) es una de las fundas diarias más equilibradas del mercado gracias a su espuma de celda cerrada de 5 mm, su tejido exterior resistente al agua y la cremallera PK anticorrosión. Protege contra golpes de puertas, sol y presión de cinchas en la baca, aunque no sustituye a una funda Travel de 10 mm para bodegas de avión.",
+  "comparisonTable": {
+    "caption": "Comparativa de la FCS Day All Purpose / Funboard frente a sus rivales directos de uso diario",
+    "headers": [
+      "Modelo",
+      "Acolchado",
+      "Tejido y cremallera",
+      "Peso aprox.",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "FCS Day All Purpose",
+        "5 mm celda cerrada",
+        "Poliéster 600D + Fuel Core / PK marina",
+        "1,35 kg (6'0\")",
+        "Shortboards e híbridas de uso diario en coche"
+      ],
+      [
+        "FCS Day Funboard",
+        "5 mm celda cerrada",
+        "Poliéster 600D + Fuel Core / PK marina",
+        "1,65 kg (7'6\")",
+        "Evolutivas, mid-lengths y fish anchos (hasta 22,5\")"
+      ],
+      [
+        "Dakine Daylight Surfboard Bag",
+        "6,5 mm espuma térmica",
+        "Tarpaulin reflectante / YKK plástico",
+        "1,50 kg (6'0\")",
+        "Zonas de mucho calor y sol directo en el techo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS Day All Purpose Surfboard Cover",
+      "badge": "Análisis Principal",
+      "bestFor": "Surfistas con shortboard o híbrida que cargan la tabla a diario en coche o baca",
+      "category": "Funda de Tabla de Surf 5 mm",
+      "priceRange": "75–98 € / $",
+      "keySpecs": [
+        "Espuma de alta densidad de 5 mm con estructura Fuel Core",
+        "Tejido interior/exterior resistente a la abrasión y al agua",
+        "Cremallera PK de resina marina resistente al salitre",
+        "Correa de hombro ergonómica acolchada y bolsillo interno para quillas"
+      ],
+      "pros": [
+        "Corte anatómico 3D que evita bolsas de tela que flamean con el viento en la baca",
+        "Cremallera PK que no se bloquea ni sulfata tras meses de uso en playa",
+        "Ligereza notable frente a fundas de tarpaulin más rígidas"
+      ],
+      "cons": [
+        "El grosor de 5 mm es insuficiente para facturar en avión sin refuerzos extra",
+        "En tablas muy anchas de nose redondo (mini simmons o evolutivas) conviene saltar a la versión Funboard"
+      ],
+      "analysis": "La FCS Day All Purpose Cover está diseñada específicamente para el castigo real del día a día: meter la tabla en el maletero, apoyarla en el asfalto del parking o sujetarla con cinchas en la baca del coche. Su punto fuerte es el equilibrio entre ligereza y absorción de impactos gracias al núcleo de espuma de 5 mm de celda cerrada, que no absorbe agua si guardas la tabla húmeda tras el baño. El patrón 3D Fit de FCS añade un fuelle elástico en la zona de los cantos y una puntera reforzada que absorbe el roce vertical cuando apoyas el nose en el suelo. Además, la cremallera PK de dientes gruesos recorre gran parte del contorno para deslizar la tabla sin rozar los cantos con parafina fresca. Frente a fundas más baratas de lona fina o calcetines de tela, la diferencia se nota al apretar las cinchas de la baca: la espuma reparte la presión y evita que la cinta marque el laminado de poliéster o EPS.",
+      "queryES": "FCS Day All Purpose funda surf",
+      "queryUS": "FCS Day All Purpose surfboard cover"
+    },
+    {
+      "name": "FCS Day Funboard Cover",
+      "badge": "Para Evolutivas y Mid-Length",
+      "bestFor": "Tablas evolutivas, funboards, fish anchos y mini-malibús entre 6'3\" y 8'0\"",
+      "category": "Funda Funboard 5 mm",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Plantilla más ancha en nose y midsection (hasta 22,5\"–23\")",
+        "Mismo acolchado de 5 mm y refuerzo en cola para quillas puestas",
+        "Abertura con fuelle expandible en la zona de las quillas",
+        "Ventilación discreta para evacuar humedad residual"
+      ],
+      "pros": [
+        "Permite guardar la tabla con las quillas montadas gracias al fuelle trasero",
+        "Ajuste limpio en tablas con mucho volumen y cantos gruesos",
+        "Asa lateral y correa acolchada bien balanceadas para caminar con tablas pesadas"
+      ],
+      "cons": [
+        "Un poco más voluminosa para guardar enrollada en pisos pequeños",
+        "Precio ligeramente superior al de la versión estándar de shortboard"
+      ],
+      "analysis": "Muchos surfistas cometen el error de comprar una funda All Purpose estándar para una evolutiva de 7'0\" o un fish ancho de 6'2\", y al cerrar la cremallera fuerzan las costuras en los primeros 30 centímetros del nose. La versión FCS Day Funboard resuelve exactamente ese problema manteniendo la misma construcción de 5 mm, cremallera PK marina y refuerzo 3D, pero con un outline mucho más generoso en la punta y el centro. Además, incorpora un fuelle extensible en la zona del tail que permite dejar montado el juego de quillas thruster o twin sin tensar la cremallera ni doblar los tapones FCS II o Futures.",
+      "queryES": "FCS Day Funboard funda surf",
+      "queryUS": "FCS Day Funboard surfboard bag"
+    },
+    {
+      "name": "Dakine Daylight Surfboard Bag Thruster",
+      "badge": "Alternativa Térmica",
+      "bestFor": "Quienes aparcan horas al sol en verano o buscan un extra de 1,5 mm de espuma",
+      "category": "Funda Reflectante 6,5 mm",
+      "priceRange": "80–105 € / $",
+      "keySpecs": [
+        "Espuma de celda cerrada de 6,5 mm (1/4 de pulgada)",
+        "Exterior completo en tarpaulin blanco reflectante al calor",
+        "Cremallera YKK de alta resistencia con protector interior de cera",
+        "Bolsillo exterior con cremallera para parafina y llaves de quillas"
+      ],
+      "pros": [
+        "Aislamiento térmico superior cuando la tabla queda sobre el coche al sol",
+        "1,5 mm adicionales de acolchado frente a la FCS Day estándar",
+        "Bolsillo externo práctico para no mezclar la cera con el interior"
+      ],
+      "cons": [
+        "El tarpaulin exterior es más rígido y hace algo más de ruido al doblarlo",
+        "Con el paso de los años el revestimiento blanco puede marcarse con rozaduras oscuras"
+      ],
+      "analysis": "La Dakine Daylight es la rival histórica directa de la FCS Day. A cambio de un tacto algo más rígido y un peso ligeramente superior, ofrece 6,5 mm de espuma y un acabado exterior en tarpaulin reflectante que reduce de forma palpable el calentamiento interior si dejas la tabla en la baca durante un día de verano en Cádiz, Levante o Centroamérica. Mientras la FCS Day destaca por su ergonomía de transporte y su cremallera PK más suave, la Dakine Daylight gana en escudo térmico puro y en ese milímetro y medio extra de espuma.",
+      "queryES": "Dakine Daylight funda tabla surf",
+      "queryUS": "Dakine Daylight Surfboard Bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-materiales",
+      "heading": "Construcción, espuma de 5 mm y sistema 3D Fit de FCS",
+      "level": 2,
+      "paragraphs": [
+        "El corazón de la FCS Day All Purpose Cover es una lámina de espuma de celda cerrada de 5 mm combinada con un tejido exterior de poliéster 600D de trama apretada. A diferencia de los calcetines de tela elástica que solo evitan manchar la tapicería del coche con parafina, esta densidad de espuma absorbe golpes secos contra marcos de puertas, esquinas de escaleras o el borde del maletero.",
+        "El diseño 3D Rail Protection elimina la costura recta tradicional justo en el canto de la tabla y la sustituye por una banda perimetral elástica de alta densidad. Esto permite que la funda abrace el canto de la tabla sin dejar bolsas de aire vacías y, al mismo tiempo, evita que una cremallera mal cerrada arañe el glassing al meter o sacar la tabla."
+      ],
+      "bullets": [
+        "Espuma de celda cerrada: no empapa agua salada ni coge mal olor aunque guardes la tabla recién salida del agua.",
+        "Cremallera PK de resina marina: dientes anchos anticorrosión que resisten arena fina y salitre sin griparse.",
+        "Forro interior liso: evita que la parafina se pegue a la tela incluso en días templados."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Nunca dejes una tabla de epoxy (EPS) dentro de una funda oscura cerrada al sol dentro del coche en verano: aunque la funda tenga espuma reflectante en una cara, el efecto invernadero del habitáculo supera los 55 °C y puede delaminar el laminado."
+      }
+    },
+    {
+      "id": "all-purpose-vs-funboard",
+      "heading": "Diferencias entre FCS Day All Purpose y FCS Day Funboard",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el patrón correcto dentro de la gama FCS Day es tan importante como acertar la longitud en pies. La versión All Purpose está pensada para shortboards de rendimiento, tablas híbridas y step-downs con punta afilada o ligeramente redondeada (anchura máxima habitual de 19\" a 21\").",
+        "Por el contrario, la FCS Day Funboard amplía notablemente la plantilla en el tercio delantero y en la cola para dar cabida a evolutivas, mid-lengths, eggs y fish clásicos. Si tienes dudas entre ambas porque tu tabla mide 6'4\" pero tiene 21,5\" de ancho y mucho volumen en el nose, elige siempre la Funboard para no forzar la cremallera ni aplastar los cantos."
+      ],
+      "table": {
+        "caption": "Guía rápida para elegir talla y patrón en la gama FCS Day",
+        "headers": [
+          "Tipo de tabla",
+          "Versión recomendada",
+          "Anchura máxima cómoda",
+          "Talla de funda respecto a tu tabla"
+        ],
+        "rows": [
+          [
+            "Shortboard estándar",
+            "FCS Day All Purpose",
+            "Hasta 20,5\"",
+            "Misma medida o +2 pulgadas (ej. tabla 6'0\" -> funda 6'0\" o 6'3\")"
+          ],
+          [
+            "Híbrida / Groveler ancha",
+            "FCS Day All Purpose o Funboard",
+            "20,5\" a 21,5\"",
+            "+2 a +3 pulgadas si tienes tail ancho"
+          ],
+          [
+            "Evolutiva / Mid-Length / Mini Malibú",
+            "FCS Day Funboard",
+            "Hasta 23\"",
+            "Misma medida exacta (ej. 7'2\" -> funda 7'0\" o 7'6\" según fabricante)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cremallera-quillas-transporte",
+      "heading": "Cremallera marina, transporte con quillas y uso en baca",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los detalles más prácticos de la FCS Day es el fuelle trasero expandible con velcro o cremallera auxiliar que permite dejar las quillas puestas en trayectos cortos. Si surfeas todos los días antes o después del trabajo, no tener que desmontar el juego de quillas ahorra tiempo y reduce el desgaste de los tornillos.",
+        "Cuando vayas a transportar la tabla en el techo con <a href=\"/mejores-bacas-blandas-coche-surf/\">bacas blandas para coche</a>, una funda de 5 mm como esta es prácticamente obligatoria. Si atas las cinchas directamente sobre el casco desnudo o sobre un calcetín fino, la vibración a 110 km/h y la tensión de la hebilla acaban marcando el canto. Asegúrate de revisar nuestra guía sobre <a href=\"/como-atar-tablas-surf-techo-coche-sin-ruido/\">cómo atar tablas al techo sin ruido</a> para colocar la tabla siempre con las quillas arriba y mirando hacia delante."
+      ]
+    },
+    {
+      "id": "comparativa-mercado",
+      "heading": "FCS Day frente a Dakine Daylight y fundas de viaje (Travel)",
+      "level": 2,
+      "paragraphs": [
+        "Comparada con la <a href=\"/dakine-daylight-surfboard-bag/\">Dakine Daylight</a>, la FCS Day resulta más manejable a la hora de guardarla en casa o enrollarla en el maletero cuando llegas a la playa, y su correa acolchada es algo más ergonómica si caminas 15 minutos hasta el pico. En cambio, si vives en una zona de calor extremo y la tabla pasa horas sobre la baca al sol, el exterior blanco reflectante de Dakine disipa mejor la radiación.",
+        "Por último, conviene trazar una línea clara frente a las fundas de viaje: si vas a facturar en avión, necesitas 10 mm de acolchado, refuerzos rígidos en nose y tail y separadores internos, tal como detallamos en el ranking de <a href=\"/mejores-fundas-tablas-surf/\">mejores fundas para tablas de surf</a>. La FCS Day es una reina del día a día, no un ataúd aéreo."
+      ]
+    },
+    {
+      "id": "mantenimiento-durabilidad",
+      "heading": "Mantenimiento para que la cremallera dure años",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la cremallera PK sea de resina marina y no se oxide como las antiguas cremalleras metálicas, el salitre seco y la arena fina de playa terminan actuando como lija sobre los dientes y el carro deslizador.",
+        "Cada tres o cuatro semanas, pasa la manguera de agua dulce por todo el carril de la cremallera con la funda abierta y aplica una pizca de parafina fría o spray de silicona seca sobre los dientes. Con este gesto de dos minutos evitarás el típico tirón que rompe el carro tras la primera temporada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu FCS Day All Purpose o Funboard",
+    "paragraphs": [
+      "Mide la longitud exacta y la anchura máxima de tu tabla antes de pedir la funda. Si tu tabla mide 6'1\" de largo y 19,5\" de ancho, una FCS Day All Purpose 6'3\" te dará el margen justo para entrar y salir con comodidad sin sobrar demasiada tela en la punta. Si llevas una tabla con nose ancho o un fish de 5'10\" x 21,5\", la versión Funboard te evitará tensiones en las costuras.",
+      "Valora también cómo la vas a transportar: si la metes dentro del coche o la llevas en baca en trayectos diarios de carretera, los 5 mm de la FCS Day son la combinación más práctica entre protección real, peso contenido y durabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la FCS Day All Purpose para viajar en avión?",
+      "answer": "No es recomendable por sí sola. Sus 5 mm de espuma protegen frente a golpes cotidianos, pero los operarios de equipaje en aeropuertos someten las fundas a impactos fuertes y apilamiento de maletas pesadas. Si la usas para volar, deberás envolver la tabla previamente en aislante de tuberías para los cantos y plástico de burbujas, o comprar directamente una funda Travel de 10 mm."
+    },
+    {
+      "question": "¿Puedo meter la tabla con las quillas puestas en la FCS Day?",
+      "answer": "Sí, tanto la versión All Purpose como la Funboard permiten dejar el juego de quillas montado gracias al fuelle expansible en la zona de la cola, aunque para tablas con quilla central larga de longboard o mid-length 2+1 siempre es más seguro desmontar la quilla central."
+    },
+    {
+      "question": "¿Qué talla elijo si mi tabla mide exactamente 6'0\"?",
+      "answer": "En la gama FCS Day, la medida nominal (por ejemplo 6'0\") ya incluye un margen de tolerancia de entre 1 y 2 pulgadas. Si tu tabla es una shortboard fina de 6'0\", la talla 6'0\" ajusta como un guante; si tiene un tail muy ancho tipo fish o squash grueso, subir a la talla 6'3\" facilita mucho el cierre de la cremallera."
+    },
+    {
+      "question": "¿Se puede lavar la funda FCS Day si se mancha de parafina por dentro?",
+      "answer": "Sí. Puedes limpiarla con agua fría o tibia (nunca caliente, para no derretir ni incrustar más la cera), un cepillo suave y jabón neutro. Para restos pegados de parafina, déjala al sol 5 minutos abierta y retira la cera reblandecida con un papel absorbente o una rasqueta de plástico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bacas-blandas-coche-surf",
+    "mejores-fundas-tablas-surf",
+    "dakine-daylight-surfboard-bag",
+    "como-atar-tablas-surf-techo-coche-sin-ruido"
+  ]
+}

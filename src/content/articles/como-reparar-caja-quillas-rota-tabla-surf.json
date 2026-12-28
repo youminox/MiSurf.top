@@ -1,0 +1,161 @@
+{
+  "id": 152,
+  "slug": "como-reparar-caja-quillas-rota-tabla-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "Caja de Quillas Rota o Floja: Cuándo Reparar en Casa o Ir al Shaper",
+  "metaDescription": "Cómo evaluar si el daño afecta solo a la fibra superficial o requiere fresado y reemplazo completo de la caja FCS/Futures.",
+  "primaryKeyword": "reparar caja quillas rota surf",
+  "secondaryKeywords": [
+    "reparar caja quillas rota surf amazon",
+    "reparar caja quillas rota surf espana",
+    "reparar caja quillas rota surf latinoamerica",
+    "guia practica reparar caja quillas rota surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"reparar caja quillas rota surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Diagnóstico y Reparación Estructural de Quillas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Cajas FCS I, FCS II y Futures (PU y Epoxy)",
+    "systemOrMaterial": "Resina Solar vs Laminado de Fibra / Reemplazo por Shaper"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si el daño en la caja de quillas es solo una grieta fina superficial en el borde de la resina (sin que la caja se mueva al hacer palanca con la quilla puesta), puedes sellarlo en casa con lija fina y resina solar compatible (PU o Epoxy). En cambio, si la caja baila, se ha hundido en la espuma o se ha partido el plástico donde apoya la quilla, debes llevar la tabla a un shaper para fresar y laminar una caja nueva.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: ¿puedes reparar la caja en casa o debes ir al taller del shaper?",
+    "headers": [
+      "Síntoma / Daño Observado",
+      "¿Entra Agua al Núcleo?",
+      "¿Reparable en Casa?",
+      "Solución Correcta"
+    ],
+    "rows": [
+      [
+        "Fisura fina en la resina alrededor del borde, caja firme",
+        "Posiblemente sí si la uña engancha",
+        "Sí (sellado estético y estanco)",
+        "Secar, lijar suave y sellar con resina solar compatible"
+      ],
+      [
+        "La caja se mueve o cruje al mover la quilla con la mano",
+        "Sí, alto riesgo",
+        "No (fallo estructural)",
+        "Taller de shaper: extracción, relleno con resina/microesferas y caja nueva"
+      ],
+      [
+        "Tapón FCS I arrancado o pared de caja Futures rajada",
+        "Sí",
+        "No",
+        "Fresado profesional con plantilla (jig) para mantener el ángulo exacto"
+      ],
+      [
+        "Rosca del tornillo pasada (la quilla queda suelta)",
+        "No necesariamente",
+        "Depende (temporalmente sí)",
+        "Cambiar tornillo o llevar al taller para rehacer rosca / cambiar caja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Solarez UV Cure Epoxy / Polyester Kit",
+      "badge": "Sellado de Emergencia",
+      "bestFor": "Sellar grietas superficiales alrededor de cajas de quillas cuando la estructura sigue firme",
+      "priceRange": "15–22 € / $",
+      "keySpecs": [
+        "Resina UV con fibra picada de curado en 3 minutos al sol",
+        "Versión Epoxy (verde) segura para tablas EPS y PU",
+        "Incluye esponja lijadora para preparar el borde de la grieta",
+        "Sellado estanco inmediato para evitar que entre agua salada al foam"
+      ],
+      "pros": [
+        "Frena la entrada de agua al instante tras un toque leve en la orilla",
+        "Fácil de aplicar sin tapar la ranura de la quilla si pones cinta de carrocero",
+        "Compacto para llevar en viajes"
+      ],
+      "cons": [
+        "No sirve para pegar de nuevo una caja arrancada o hundida"
+      ],
+      "analysis": "Cuando una quilla toca la arena o una roca sin llegar a arrancar la caja, es muy común que aparezca una grieta en forma de media luna en la resina justo detrás de la caja. Si tras comprobar que la caja no se mueve necesitas sellar esa fisura para no perder el baño del fin de semana, un kit como los analizados en <a href=\"/kits-reparacion-tablas-surf-solarez/\">kits de reparación Solarez</a> (asegurándote de elegir la fórmula correcta según explicamos en <a href=\"/solarez-epoxy-vs-polyester/\">Solarez Epoxy vs Polyester</a>) sella la entrada de agua en cinco minutos.",
+      "queryES": "Solarez Epoxy reparacion surf",
+      "queryUS": "Solarez UV cure surfboard repair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-de-palanca-para-diagnosticar-el-dano",
+      "heading": "La prueba de los 10 segundos para saber la gravedad real del golpe",
+      "level": 2,
+      "paragraphs": [
+        "Tras golpear el fondo con las quillas, sal del agua de inmediato. Seguir surfeando con una caja agrietada bombea agua salada directamente al interior del foam en cada giro, añadiendo peso muerto y pudriendo la tabla desde dentro.",
+        "Ya en seco, coloca la quilla en la caja dañada y muévela suavemente de lado a lado con la mano mientras observas el borde donde la caja se une a la fibra de la tabla. Si la caja permanece totalmente rígida y solo ves una línea blanca o una pequeña grieta superficial donde la uña se engancha, el daño es menor. Si ves que la caja bascula, se hunde un milímetro o salen burbujas de agua por el borde al presionar, hay rotura estructural interna."
+      ],
+      "bullets": [
+        "Nunca tapes una caja rota con masilla sin haber secado completamente el foam interior.",
+        "Si la tabla es de EPS (Epoxy), absorbe agua mucho más rápido que el poliuretano tradicional y requiere secado vertical en habitación cálida."
+      ]
+    },
+    {
+      "id": "como-sellar-una-grieta-superficial-en-casa",
+      "heading": "Cómo sellar en casa una grieta superficial alrededor de la caja",
+      "level": 2,
+      "paragraphs": [
+        "Si la caja está firme y solo quieres sellar la fisura perimetral, sigue este proceso limpio para no bloquear la ranura donde entra la quilla:",
+        "Primero, deja secar la tabla 24 horas en un lugar seco (nunca al sol directo si hay humedad dentro). Segundo, tapa por completo las ranuras de la caja con cinta de carrocero para que no entre ni una gota de resina dentro de los huecos de las pestañas ni en la rosca del tornillo. Tercero, lija suavemente la grieta para abrirla un poco y que la resina muerda, aplica resina solar compatible con el núcleo de tu tabla, cura al sol 3–5 minutos y lija al ras con grano fino."
+      ],
+      "callout": {
+        "label": "Error Fatal",
+        "text": "Jamás dejes que la resina líquida caiga dentro de la ranura de la quilla o del agujero del tornillo: una vez endurecida, será casi imposible sacar o meter la quilla sin fresar."
+      }
+    },
+    {
+      "id": "por-que-un-shaper-debe-reemplazar-una-caja-arrancada",
+      "heading": "Por qué no debes pegar una caja arrancada con masilla casera",
+      "level": 2,
+      "paragraphs": [
+        "Una quilla lateral soporta decenas de kilos de presión lateral cada vez que haces un bottom turn. Si intentas pegar una caja que se ha despegado del núcleo usando solo resina solar o pegamento epoxy de ferretería, volverá a arrancarse en la segunda ola —y esta vez podrías perder también unas quillas caras en el fondo del mar.",
+        "Además, las cajas laterales no van rectas: tienen un ángulo preciso hacia dentro (toe-in) y una inclinación lateral (cant) de varios grados. Un shaper utiliza una fresadora con plantilla específica (router jig) para limpiar la espuma dañada, rellenar con espuma de alta densidad o resina con microesferas, instalar la caja nueva exactamente en el ángulo original y laminar encima varias capas de tela de fibra de vidrio."
+      ]
+    },
+    {
+      "id": "consejos-para-evitar-romper-cajas-en-el-futuro",
+      "heading": "Cómo prevenir roturas de cajas y qué revisar tras cada golpe",
+      "level": 2,
+      "paragraphs": [
+        "Muchos daños ocurren en la orilla al salir por encima de la espuma en marea baja o al apoyar la tabla en el suelo con las quillas puestas. Acostúmbrate a salir del agua caminando hacia atrás o levantando la cola antes de llegar al rebalaje, y revisa tus tornillos y quillas de vez en cuando. Si necesitas reponer cera o revisar el mantenimiento general de tu tabla tras la reparación, consulta nuestra guía de <a href=\"/mejores-ceras-parafinas-surf/\">mejores ceras y parafinas de surf</a> y el análisis de la <a href=\"/mr-zogs-sex-wax-quick-humps/\">Mr. Zog's Sex Wax</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta reparar o cambiar una caja de quillas en un taller de shaper?",
+      "answer": "En España suele costar entre 45 € y 80 € por caja dependiendo de si es FCS I, FCS II o Futures, y de si requiere reconstruir mucha fibra y espuma alrededor (en epoxy suele ser ligeramente más caro que en poliéster)."
+    },
+    {
+      "question": "¿Puedo seguir surfeando un día más si la grieta es muy pequeña?",
+      "answer": "No es recomendable. Aunque parezca mínima, la presión de la quilla al girar abre la grieta bajo el agua y permite que entre agua salada al foam. Si estás en mitad de un surf trip sin resina, sécala y tápala temporalmente con cinta de aluminio impermeable hasta poder repararla."
+    },
+    {
+      "question": "¿Qué hago si la tabla ha tragado agua por la caja rota?",
+      "answer": "Deja la tabla en una habitación seca y ventilada (nunca al sol) con la zona dañada mirando hacia abajo sobre papel absorbente durante varios días hasta que deje de sudar humedad antes de sellarla."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-epoxy-vs-polyester"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 116,
+  "slug": "configuracion-2-mas-1-mid-length-longboard",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Configuración de Quillas 2+1: Cómo Posicionar la Quilla Central",
+  "metaDescription": "Cómo funciona el sistema 2+1 en mid-lengths y longboards, qué tamaño de quilla central elegir y cómo moverla en la caja US Box para cambiar el giro.",
+  "primaryKeyword": "quillas 2+1 surf",
+  "secondaryKeywords": [
+    "quillas 2+1 surf amazon",
+    "quillas 2+1 surf espana",
+    "quillas 2+1 surf latinoamerica",
+    "guia practica quillas 2+1 surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"quillas 2+1 surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Configuración de Quillas 2+1",
+    "skillLevel": "Todos los Niveles",
+    "waveOrTempRange": "Mid-Lengths (6'6\"–8'2\") y Longboards (8'6\"–9'6\")",
+    "systemOrMaterial": "Caja Central US Box + Estabilizadores FCS II / Futures"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La configuración 2+1 combina una quilla central grande montada en una caja deslizable US Box con dos estabilizadores laterales pequeños (side bites). Adelantar la quilla central dentro de la caja hace la tabla más suelta y fácil de girar; retrasarla aporta mayor agarre, proyección lineal y estabilidad en olas rápidas o al caminar hacia el nose.",
+  "comparisonTable": {
+    "caption": "Tamaño recomendado de quilla central y posición en la caja US Box según tipo de tabla",
+    "headers": [
+      "Tipo de Tabla",
+      "Quilla Central",
+      "Estabilizadores (Side Bites)",
+      "Posición Base en US Box"
+    ],
+    "rows": [
+      [
+        "Mid-Length / Egg (6'6\" – 7'6\")",
+        "6.5\" a 7.5\" (estilo Dolphin o Flex)",
+        "3.5\" a 3.7\" (o pequeños FCS/Futures)",
+        "Centro de la caja o ligeramente adelantada"
+      ],
+      [
+        "Funboard / Mini-Malibu (7'8\" – 8'4\")",
+        "7.0\" a 8.0\"",
+        "3.5\" a 3.75\"",
+        "Centro de la caja"
+      ],
+      [
+        "Longboard Performance (9'0\"+)",
+        "7.0\" a 8.5\"",
+        "3.7\" (estilo GL o GX)",
+        "Centro-atrás en olas de tamaño"
+      ],
+      [
+        "Single Fin puro (sin side bites)",
+        "8.5\" a 10.0\" (más ancha)",
+        "Ninguno",
+        "Según maniobra: atrás para noseriding, delante para giro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Connect PG Longboard Fin (7\" / 8\")",
+      "badge": "Quilla Central Polivalente",
+      "bestFor": "Mid-lengths y longboards 2+1 que buscan un equilibrio limpio entre fluidez y giro",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Construcción Performance Glass (PG) de fibra de vidrio sólida",
+        "Sistema FCS II Toolless para ajustar la posición en el agua sin destornillador",
+        "Plantilla neutra versátil disponible en 7\", 8\", 9\" y 10\""
+      ],
+      "pros": [
+        "Se desliza y bloquea en la caja US Box sin herramientas en segundos",
+        "Excelente respuesta en todo tipo de olas desde medio metro hasta dos metros"
+      ],
+      "cons": [
+        "Precio superior a una quilla estándar con tornillo y plaquita",
+        "Para noseriding clásico puro conviene una plantilla más ancha tipo Pivot"
+      ],
+      "analysis": "La FCS II Connect en medidas de 7\" u 8\" es la referencia más práctica para montar un 2+1 en mid-lengths y longboards modernos. Su mayor ventaja real está en el sistema sin tornillo: puedes empezar el baño con la quilla en el centro y, si notas la tabla demasiado suelta o demasiado rígida, adelantarla o retrasarla un centímetro sentado en el pico sin volver al coche.",
+      "queryES": "FCS II Connect quilla central",
+      "queryUS": "FCS II Connect PG longboard fin"
+    },
+    {
+      "name": "FCS II Carver / Performer Side Bites",
+      "badge": "Estabilizadores Laterales",
+      "bestFor": "Añadir agarre extra en la pared y respuesta rápida en el rail sin frenar la tabla",
+      "priceRange": "45–60 € / $",
+      "keySpecs": [
+        "Juego de 2 quillas laterales pequeñas (tallas GX / GL)",
+        "Compatibles con cajas laterales FCS II",
+        "Disponible en Neo Glass o Performance Core"
+      ],
+      "pros": [
+        "Aportan mordida inmediata al tumbar el canto en olas huecas",
+        "Permiten reducir el tamaño de la quilla central para ganar agilidad"
+      ],
+      "cons": [
+        "En días muy pequeños y fofos añaden algo más de arrastre que un single fin limpio",
+        "Verifica antes si tu tabla lleva cajas laterales FCS o Futures"
+      ],
+      "analysis": "Montar unos side bites junto a una quilla central de 7 pulgadas transforma la sensación de un mid-length: conservas la remada fluida y el deslizamiento por la línea característicos del single fin, pero ganas ese punto de sujeción lateral que te da confianza al hacer un bottom turn firme en olas rápidas.",
+      "queryES": "FCS II side bites quillas",
+      "queryUS": "FCS II side bites fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-y-por-que-funciona-el-2-mas-1",
+      "heading": "Qué es exactamente el 2+1 y por qué supera al thruster en tablas largas",
+      "level": 2,
+      "paragraphs": [
+        "Una configuración 2+1 consta de una quilla central grande (habitualmente entre 6.5 y 8.5 pulgadas) instalada en una caja larga con raíl (US Box) y dos quillas laterales mucho más pequeñas llamadas estabilizadores o side bites. Es el estándar en la mayoría de longboards polivalentes, mini-malibus y mid-lengths modernos.",
+        "¿Por qué no usar un thruster normal de tres quillas iguales como unas <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer</a> en un 7'6\" o un 9'0\"? Porque las tablas largas tienen mucha superficie de canto en contacto con el agua y colas más anchas. Una quilla central profunda aporta el punto de pivote y la estabilidad direccional que necesitan, mientras los pequeños estabilizadores evitan que la cola derrape cuando la ola se empina."
+      ]
+    },
+    {
+      "id": "como-mover-quilla-central-us-box",
+      "heading": "El secreto de la caja US Box: qué pasa al adelantar o retrasar la quilla",
+      "level": 2,
+      "paragraphs": [
+        "Tener una caja US Box de 10 pulgadas no es un adorno: te permite afinar el comportamiento de tu tabla en dos minutos antes de entrar al agua según la fuerza de la ola.",
+        "La regla física es sencilla: cuanto más cerca esté la quilla central de los estabilizadores laterales, más compacto es el conjunto de quillas y más rápido pivota la tabla. Cuanto más la alejas hacia el extremo trasero de la cola, más largo es el arco de giro y mayor es la estabilidad."
+      ],
+      "bullets": [
+        "Quilla adelantada (parte delantera de la caja): giros más cerrados, tabla más suelta y ágil en olas pequeñas o lentas.",
+        "Quilla centrada: el punto de partida neutro para probar una tabla nueva y validar sensaciones.",
+        "Quilla retrasada (parte trasera de la caja): más agarre en olas grandes y rápidas, giros amplios y mayor sujeción al caminar hacia el nose."
+      ],
+      "callout": {
+        "label": "Ajuste Milimétrico",
+        "text": "Mueve la quilla en incrementos de apenas 1 o 1,5 centímetros entre baños. Un desplazamiento de dos dedos ya cambia de forma evidente la resistencia al giro."
+      }
+    },
+    {
+      "id": "como-elegir-tamano-central-y-side-bites",
+      "heading": "Cómo elegir el tamaño de la quilla central y los estabilizadores",
+      "level": 2,
+      "paragraphs": [
+        "Una regla clásica muy fiable para calcular la altura de la quilla central en un 2+1 es restar aproximadamente 1 pulgada a la longitud total en pies de tu tabla (por ejemplo, una 7 pulgadas para un 7'6\"–8'0\", o una 8 pulgadas para un 9'0\"). Si montas quillas laterales algo más grandes, reduce media pulgada la central para no sobrecargar de área la cola.",
+        "Si alguna vez tienes dudas entre sistemas laterales, recuerda revisar nuestra comparativa <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a> antes de comprar los estabilizadores, ya que las cajas laterales no son intercambiables entre ambas marcas, mientras que la caja central US Box es universal. También puedes ver otras plantillas en la guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf</a>."
+      ]
+    },
+    {
+      "id": "quitar-side-bites-para-surfear-single-fin",
+      "heading": "¿Puedo quitar los estabilizadores y usar la tabla como Single Fin?",
+      "level": 2,
+      "paragraphs": [
+        "Sí, y de hecho es una de las grandes ventajas del 2+1: tienes dos tablas en una. En días de olas limpias, ordenadas y con poca fuerza donde solo quieres dibujar líneas largas y fluidas, puedes retirar los dos estabilizadores y colocar una quilla central algo más grande (por ejemplo pasar de 7\" a 8.5\"–9\").",
+        "Si quitas los side bites dejando una quilla central demasiado pequeña de 6.5\", notarás que la cola resbala al hacer fuerza en el giro. Ajustar la altura de la quilla central compensa la superficie lateral que acabas de retirar. Si buscas comparar plantillas con más mordida lateral, échale un vistazo también a las <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al montar tu primer juego 2+1",
+    "paragraphs": [
+      "Si tu tabla trae cajas US Box y dos cajetines laterales, empieza con una quilla central de perfil Dolphin (como la FCS II Connect o una True Ames California Classic) de 7\" u 8\" en fibra de vidrio y unos estabilizadores pequeños de 3.5\"–3.7\".",
+      "Evita comprar quillas centrales de plástico blando muy flexibles si pesas más de 75 kg: doblan demasiado en el bottom turn y hacen que la tabla pierda velocidad al salir de la curva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La caja central US Box sirve para cualquier marca de quillas?",
+      "answer": "Sí, la caja US Box es un estándar universal compatible con quillas de tornillo y plaquita tradicional y también con quillas sin herramientas tipo FCS II Connect."
+    },
+    {
+      "question": "¿Qué lado de la quilla lateral va hacia fuera en los side bites?",
+      "answer": "Siempre va la cara plana (o ligeramente cóncava) hacia el centro de la tabla, y la cara curvada (foil) hacia el exterior, igual que en un juego thruster."
+    },
+    {
+      "question": "¿Dónde coloco la quilla central si hay olas grandes y huecas?",
+      "answer": "Deslízala hacia la parte trasera de la caja (más cerca del tail). Eso alarga el arco de giro y evita que la cola se suelte cuando bajas con mucha velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 274,
+  "slug": "surf-en-puerto-escondido-sayulita-mexico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Puerto Escondido y Sayulita (México): Dos Mundos Opuestos",
+  "metaDescription": "Contraste entre las olas suaves de aprendizaje en Sayulita y La Punta frente a la potencia oceánica de Playa Zicatela en Oaxaca.",
+  "primaryKeyword": "surf en puerto escondido sayulita mexico",
+  "secondaryKeywords": [
+    "surf en puerto escondido sayulita mexico amazon",
+    "surf en puerto escondido sayulita mexico espana",
+    "surf en puerto escondido sayulita mexico latinoamerica",
+    "guia practica surf en puerto escondido sayulita mexico"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en puerto escondido sayulita mexico\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Rip Curl SearchGPS 2",
+    "SurfEars 4.0"
+  ],
+  "surfSpecBadge": {
+    "category": "Guía de Destinos de Surf",
+    "skillLevel": "Principiante (Sayulita/La Punta) a Pro (Zicatela)",
+    "waveOrTempRange": "Agua 26–29 °C / Swell S-SW (mayo-oct) y NW (nov-mar)",
+    "systemOrMaterial": "Bañador, licra UPF 50+, reloj de mareas y protector mineral"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1140,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sayulita (Nayarit) y Puerto Escondido (Oaxaca) representan los dos extremos del surf en el Pacífico mexicano. Sayulita y La Punta de Zicatela ofrecen olas nobles, agua a 27 °C y ambiente ideal para aprender o surfear en longboard, mientras que Playa Zicatela en Puerto Escondido es uno de los beach breaks más potentes y pesados del planeta entre mayo y octubre.",
+  "comparisonTable": {
+    "caption": "Comparativa de spots entre Nayarit (Sayulita) y Oaxaca (Puerto Escondido)",
+    "headers": [
+      "Spot / Región",
+      "Tipo de ola",
+      "Nivel recomendado",
+      "Mejor época de swell"
+    ],
+    "rows": [
+      [
+        "Sayulita (Nayarit)",
+        "Beach/Point suave de derecha e izquierda",
+        "Principiante a Intermedio / Longboard",
+        "Noviembre a Abril (swell NW)"
+      ],
+      [
+        "Punta de Mita / La Lancha (Nayarit)",
+        "Olas largas nobles sobre arena y roca suave",
+        "Principiante a Intermedio",
+        "Todo el año (muy constante)"
+      ],
+      [
+        "La Punta de Zicatela (Oaxaca)",
+        "Izquierda larga y amigable sobre arena",
+        "Principiante avanzado a Intermedio",
+        "Abril a Octubre (con swell S-SW)"
+      ],
+      [
+        "Playa Zicatela (Puerto Escondido)",
+        "Beach break tubular extremo y rápido",
+        "Experto únicamente cuando pasa de 1.8 m",
+        "Mayo a Septiembre (marejadas del Sur)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rip Curl SearchGPS 2",
+      "badge": "Control de Marea y Series",
+      "bestFor": "Vigilar la ventana exacta de marea en La Punta o Zicatela y registrar distancias",
+      "priceRange": "240–290 €/$",
+      "keySpecs": [
+        "Tablas de mareas locales de México y Pacífico integradas",
+        "GPS para medir distancia remada y velocidad en pared",
+        "Sumergible 100 m con pantalla de alto contraste solar",
+        "Correa resistente al calor y protector solar"
+      ],
+      "pros": [
+        "Te avisa de los cambios de marea cuando las corrientes se intensifican en Oaxaca",
+        "Pantalla muy legible bajo el sol tropical intenso"
+      ],
+      "cons": [
+        "Requiere carga por USB cada varios días de uso GPS",
+        "Precio superior a relojes digitales simples"
+      ],
+      "analysis": "En el Pacífico mexicano el sol pega fuerte desde las ocho de la mañana y las mareas mueven mucha agua en playas abiertas como Zicatela o Carrizalillo. Llevar un Rip Curl SearchGPS 2 en la muñeca te ayuda a controlar cuánto tiempo llevas en el agua para no insolarte ni quedarte atrapado en una bajamar con corrientes fuertes.",
+      "queryES": "rip curl search gps 2 reloj surf",
+      "queryUS": "rip curl search gps 2 surf watch"
+    },
+    {
+      "name": "SurfEars 4.0",
+      "badge": "Prevención de Infecciones en Trópico",
+      "bestFor": "Evitar otitis externas por agua cálida estancada o desembocaduras tras lluvias",
+      "priceRange": "55–65 €/$",
+      "keySpecs": [
+        "Malla acústica permeable al sonido",
+        "Sellado de silicona con 4 tallas incluidas",
+        "Cordón de seguridad para revolcones fuertes"
+      ],
+      "pros": [
+        "Protege frente a bacterias del agua en temporada de lluvias sin aislarte del ruido del pico",
+        "El cordón evita perderlos en los revolcones potentes de Oaxaca"
+      ],
+      "cons": [
+        "Endulzar siempre tras salir para evitar hongos en clima húmedo",
+        "Coste más alto que tapones simples"
+      ],
+      "analysis": "Aunque en México no hay riesgo de exostosis por agua fría, durante la temporada de lluvias (junio a septiembre) las desembocaduras en Sayulita y la costa de Oaxaca arrastran agua dulce al mar aumentando las otitis bacterianas. Usar SurfEars 4.0 en baños largos evita que te arruinen una semana de viaje con dolor de oído.",
+      "queryES": "surfears 4.0 tapones surf",
+      "queryUS": "surfears 4.0 surf ear plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sayulita-y-riviera-nayarit-para-progresar",
+      "heading": "Sayulita y Riviera Nayarit: el paraíso del longboard y la progresión",
+      "level": 2,
+      "paragraphs": [
+        "Sayulita es uno de los destinos más acogedores de Latinoamérica para dar tus primeros pasos o disfrutar de sesiones relajadas en longboard y funboard. La bahía protege el pico principal de los swells más violentos, entregando olas ordenadas de ritmo pausado donde tienes tiempo para ponerte de pie con calma.",
+        "Si el pico del pueblo está muy concurrido, a veinte minutos hacia el sur tienes La Lancha (Punta de Mita), una playa amplia rodeada de selva con picos suaves de arena perfectos para principiantes e intermedios durante prácticamente todo el año."
+      ]
+    },
+    {
+      "id": "puerto-escondido-zicatela-vs-la-punta",
+      "heading": "Puerto Escondido: la brutalidad de Zicatela frente a la nobleza de La Punta",
+      "level": 2,
+      "paragraphs": [
+        "Puerto Escondido alberga una dualidad única en apenas cuatro kilómetros de costa. En el centro de la bahía, Playa Zicatela recibe marejadas del Pacífico Sur de largo periodo que chocan contra un cañón submarino cercano, levantando tubos masivos de arena capaces de partir tablas en dos en segundos. Cuando supera el metro y medio, es territorio estricto de expertos.",
+        "Justo en el extremo sur de esa misma playa está La Punta de Zicatela: un cabo arenoso que filtra la fuerza del swell convirtiéndolo en una izquierda larga y amigable ideal para intermedios y longboards, mientras que en el lado norte del pueblo la bahía cerrada de Carrizalillo ofrece un refugio perfecto para principiantes cuando el mar está grande."
+      ],
+      "callout": {
+        "label": "Respeto en Zicatela",
+        "text": "Nunca entres a Playa Zicatela por debajo del estándar de tu nivel: incluso en días de apariencia 'pequeña' (1.5 m), la fuerza del agua y la corriente lateral hacia el centro de la playa son equivalentes a olas de 3 metros en Europa."
+      }
+    },
+    {
+      "id": "corrientes-de-resaca-y-lectura-del-parte",
+      "heading": "Corrientes de retorno, periodos largos y lectura de previsiones",
+      "level": 2,
+      "paragraphs": [
+        "En Oaxaca, los swells de mayo a octubre llegan con periodos de 15 a 20 segundos desde el hemisferio sur. Eso significa intervalos largos de calma engañosa seguidos de series muy potentes que activan corrientes de resaca rápidas en segundos.",
+        "Antes de entrar al agua, observa siempre el canal de salida y ten presentes las maniobras de escape de nuestra guía sobre <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a>. Para planificar tus sesiones según periodo y dirección, consulta <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>."
+      ]
+    },
+    {
+      "id": "equipaje-necesario-para-el-pacifico-mexicano",
+      "heading": "Qué llevar en la maleta: cero neopreno, máxima protección solar",
+      "level": 2,
+      "paragraphs": [
+        "Con el agua entre 26 °C y 29 °C todo el año, deja el traje largo en casa. Necesitas bañadores cómodos que no rocen, al menos dos licras UPF 50+ de manga larga para sesiones al mediodía, protector solar mineral resistente al agua (zinc) y parafina tropical dura (Tropical Wax) para que no se derrita al primer baño.",
+        "Si vas a surfear en temporada húmeda o en playas urbanas, unos <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a> previenen otitis y un buen reloj de nuestra selección de <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> te ayuda a clavar las sesiones tempranas antes de que entre el viento de mar a media mañana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir destino mexicano según tu nivel real",
+    "paragraphs": [
+      "Elige Sayulita y Punta de Mita si buscas aprender desde cero, mejorar tu cross-step en longboard o viajar en plan relajado con olas nobles de noviembre a abril.",
+      "Elige Puerto Escondido si viajas entre mayo y octubre y eres un surfista intermedio que disfrutará La Punta y Carrizalillo (y observará el espectáculo de Zicatela desde la orilla) o un surfista experto en busca de tubos pesados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor época para surfear en Sayulita vs Puerto Escondido?",
+      "answer": "Sayulita funciona mejor de noviembre a abril con swells del noroeste y clima seco; Puerto Escondido recibe sus mejores marejadas del sur entre mayo y octubre, aunque de noviembre a marzo ofrece baños muy limpios y accesibles."
+    },
+    {
+      "question": "¿Necesito traje de neopreno en México (Sayulita u Oaxaca)?",
+      "answer": "No. El agua se mantiene entre 26 °C y 29 °C todo el año; basta con bañador y una camiseta licra UPF 50+ para protegerte del sol y evitar rozaduras de parafina."
+    },
+    {
+      "question": "¿Puedo aprender a surfear en Puerto Escondido si soy principiante?",
+      "answer": "Sí, pero evitando Playa Zicatela. Los principiantes deben ir a Playa Carrizalillo (una bahía muy protegida) o, cuando el mar está pequeño, a la zona interior de La Punta con instructor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

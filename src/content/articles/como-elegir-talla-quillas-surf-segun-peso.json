@@ -1,0 +1,180 @@
+{
+  "id": 46,
+  "slug": "como-elegir-talla-quillas-surf-segun-peso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Cómo Elegir la Talla de tus Quillas de Surf (XS, S, M, L, XL)",
+  "metaDescription": "Tabla exacta de equivalencia entre tu peso corporal, área de la quilla y fuerza de las olas para no ir demasiado suelto ni rígido.",
+  "primaryKeyword": "talla quillas surf segun peso",
+  "secondaryKeywords": [
+    "talla quillas surf segun peso amazon",
+    "talla quillas surf segun peso espana",
+    "talla quillas surf segun peso latinoamerica",
+    "guia practica talla quillas surf segun peso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"talla quillas surf segun peso\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Guía de Quillas y Rendimiento",
+    "skillLevel": "Intermedio a Avanzado",
+    "waveOrTempRange": "De olas pequeñas y blandas a paredes potentes",
+    "systemOrMaterial": "Sistemas FCS II y Futures (Tallas XS a XL)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La talla de tus quillas de surf depende principalmente de tu peso corporal: XS para menos de 55 kg, S de 55 a 70 kg, M de 65 a 80 kg, L de 75 a 90 kg y XL para más de 85–90 kg. Si estás entre dos tallas, elige la superior en olas grandes o tablas anchas para ganar agarre, y la inferior en olas pequeñas para ganar soltura.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencia oficial de tallas de quillas FCS II y Futures según peso del surfista",
+    "headers": [
+      "Talla",
+      "Peso del surfista (kg)",
+      "Peso aproximado (lbs)",
+      "Área media aprox. (in²)"
+    ],
+    "rows": [
+      [
+        "XS (Extra Small / Grom)",
+        "Menos de 55 kg",
+        "< 120 lbs",
+        "12,5 – 13,5 in²"
+      ],
+      [
+        "S (Small)",
+        "55 – 70 kg",
+        "120 – 155 lbs",
+        "13,8 – 14,5 in²"
+      ],
+      [
+        "M (Medium)",
+        "65 – 80 kg",
+        "145 – 175 lbs",
+        "14,6 – 15,3 in²"
+      ],
+      [
+        "L (Large)",
+        "75 – 90 kg",
+        "165 – 200 lbs",
+        "15,4 – 16,2 in²"
+      ],
+      [
+        "XL (Extra Large)",
+        "Más de 85 kg",
+        "> 190 lbs",
+        "16,3+ in²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Performer PC Carbon Tri Fin Set",
+      "badge": "Plantilla Equilibrada Todoterreno",
+      "bestFor": "Surfistas de nivel intermedio a avanzado que buscan un equilibrio fiable entre velocidad, fluidez y respuesta",
+      "category": "Juego de 3 Quillas Thruster",
+      "priceRange": "115–140 € / $",
+      "keySpecs": [
+        "Construcción Performance Core (PC) con refuerzo de carbono",
+        "Plantilla neutra versátil (Inside Foil Technology)",
+        "Disponible en tallas XS, S, M, L y XL",
+        "Compatible con sistema de clic sin tornillos FCS II"
+      ],
+      "pros": [
+        "Funciona de forma predecible en casi cualquier tipo de ola y tabla",
+        "Buena respuesta en giros sin perder proyección en secciones planas",
+        "Acabado de alta precisión sin holguras en el cajetín"
+      ],
+      "cons": [
+        "Precio elevado frente a quillas básicas de composite Glass Flex",
+        "No tiene tanta mordida en olas muy huecas como una plantilla Accelerator o Carver"
+      ],
+      "analysis": "La familia FCS II Performer es el punto de partida más seguro para validar qué talla de quillas te corresponde realmente. Gracias a su plantilla neutra (ni demasiado inclinada ni demasiado vertical), notas de inmediato si el área de la quilla encaja con tu peso: si pesas 74 kg y montas talla M, sentirás fluidez limpia; si montas talla L en días con fuerza, ganarás apoyo en el bottom turn. Revisa la reseña completa de las <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer Thruster</a>.",
+      "queryES": "FCS II Performer PC quillas surf",
+      "queryUS": "FCS II Performer PC tri fin set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-la-talla-de-quilla",
+      "heading": "Por qué el tamaño de la quilla cambia por completo tu tabla",
+      "level": 2,
+      "paragraphs": [
+        "Muchos surfistas invierten meses buscando la tabla perfecta y luego dejan montadas las quillas de plástico blando que venían de regalo, sin reparar en que la talla es incorrecta para su peso. Las quillas funcionan como los neumáticos y la suspensión de un coche: determinan cuánta tracción generas al presionar el canto y cuánta energía devuelve la tabla al salir del giro.",
+        "Si pesas 85 kg y usas unas quillas talla S, la cola derrapará sin control en cuanto aprietes el pie trasero en una pared rápida. Por el contrario, si pesas 60 kg y montas unas talla L muy rígidas, sentirás la tabla pesada, bloqueada y difícil de girar de canto a canto en olas cotidianas."
+      ]
+    },
+    {
+      "id": "como-decidir-si-estas-entre-dos-tallas",
+      "heading": "Qué hacer si tu peso cae justo entre dos tallas (ej. 68 kg o 78 kg)",
+      "level": 2,
+      "paragraphs": [
+        "Las tablas de tallas de FCS II y Futures tienen zonas de solapamiento intencionadas: por ejemplo, entre 65 y 70 kg puedes usar S o M, y entre 75 y 80 kg estás a caballo entre M y L. Para romper el empate, analiza tres variables reales de tu surfing:",
+        "Primero, la potencia de tus olas habituales: en olas huecas y rápidas (como playas abiertas del Atlántico o Pacífico), subir de talla aporta agarre extra; en olas veraniegas con poca fuerza, bajar de talla da vida y soltura. Segundo, el ancho de cola de tu tabla: los fish o tablas anchas necesitan algo más de área para no patinar. Tercero, tu estilo: surfistas potentes que apoyan mucho el pie trasero agradecen una talla más grande."
+      ],
+      "bullets": [
+        "Sube de talla si surfeas olas grandes/potentes, llevas traje grueso con escarpines (sumas 3–4 kg extra mojado) o tienes una cola ancha.",
+        "Baja de talla si eres ligero de pies, buscas giros cortos y rápidos en olas pequeñas o sientes la tabla demasiado rígida.",
+        "Si tienes dudas entre sistemas de cajetín, consulta nuestra comparativa <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures</a>."
+      ]
+    },
+    {
+      "id": "construccion-y-flex-tan-importantes-como-la-talla",
+      "heading": "Material y flex: por qué dos quillas de talla M no se sienten igual",
+      "level": 2,
+      "paragraphs": [
+        "Además del área en pulgadas cuadradas, el material determina cómo responde la quilla bajo carga. Una quilla de plástico inyectado (Glass Flex o Thermotech) flexa muchísimo, perdonando errores a principiantes pero perdiendo empuje en surfistas intermedios que ya bombean la pared.",
+        "El siguiente salto son los núcleos de nido de abeja (Honeycomb / Performance Core), que combinan ligereza con un flex progresivo muy vivo. En la gama alta, las quillas con refuerzos de carbono o fibra de vidrio sólida (como las <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator PC</a>) ofrecen mayor rigidez en la base para transferir toda la fuerza de tu giro en velocidad pura."
+      ],
+      "callout": {
+        "label": "Factor Neopreno de Invierno",
+        "text": "Ten en cuenta que un traje 4/3 mm o 5/4 mm empapado, más escarpines y capucha, añade entre 3 y 5 kg a tu peso en el agua respecto al verano."
+      }
+    },
+    {
+      "id": "plantillas-mas-alla-del-peso",
+      "heading": "Plantillas (Templates): Reactor, Performer, Accelerator y Carver",
+      "level": 2,
+      "paragraphs": [
+        "Una vez definida tu talla (S, M, L), cada marca divide sus modelos por geometría (sweep o inclinación, base y profundidad). Las plantillas más verticales (como Reactor) permiten giros cerrados en el pocket de olas de playa rápidas. Las neutras (Performer) sirven para todo.",
+        "Las plantillas con mayor inclinación y base ancha (Accelerator y Carver) alargan la línea de giro y aportan control en paredes grandes o pointbreaks largos. Puedes ver la selección completa por nivel y caja en nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf FCS y Futures</a>."
+      ]
+    },
+    {
+      "id": "sintomas-de-talla-incorrecta-en-el-agua",
+      "heading": "Señales claras en el agua de que llevas la talla equivocada",
+      "level": 2,
+      "paragraphs": [
+        "Aprender a leer las sensaciones de tu tabla en el agua te ahorra cambiar de tabla cuando el problema está solo en las quillas. Si al intentar hacer un bottom turn notas que la cola patina de golpe sin previo aviso (spin out), te falta área o profundidad: necesitas subir una talla o pasar a una plantilla con más base.",
+        "Por el contrario, si al entrar en la ola sientes que la tabla corre en línea recta muy estable pero te cuesta muchísimo iniciar el cambio de canto y el tail parece anclado al agua, llevas demasiada área o rigidez para tu peso y la fuerza de esa ola."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar quillas de distinta talla en configuración thruster?",
+      "answer": "Sí, es un ajuste clásico usado por muchos surfistas: montar dos quillas laterales talla L para tener agarre en la pared y una quilla central talla M para liberar ligeramente la cola al final del giro, o viceversa en sistemas compatibilizados."
+    },
+    {
+      "question": "¿Las quillas Futures y FCS II tallan exactamente igual?",
+      "answer": "Los rangos de peso son prácticamente idénticos (S, M, L), aunque algunas plantillas de Futures expresan su rigidez mediante el Ride Number (del 1 al 10 según busques control o velocidad). Siempre revisa el peso recomendado en la ficha de cada juego concreto."
+    },
+    {
+      "question": "¿Qué talla de quillas necesito para un longboard con cajetín central?",
+      "answer": "En longboards single fin o 2+1 no se usa el tallaje XS-XL, sino la profundidad en pulgadas (de 7\" a 10\"). La regla práctica orientativa es elegir una quilla central de tantas pulgadas como pies mide la tabla (por ejemplo, 9\" para un 9'0\")."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

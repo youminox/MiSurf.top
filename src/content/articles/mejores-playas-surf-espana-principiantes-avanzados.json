@@ -1,0 +1,222 @@
+{
+  "id": 62,
+  "slug": "mejores-playas-surf-espana-principiantes-avanzados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Guía de los Mejores Destinos de Surf en España por Nivel y Época",
+  "metaDescription": "Mapa completo del Cantábrico, Galicia, Cádiz, Canarias y Mediterráneo con temperatura del agua, grosor de neopreno y mejor mes.",
+  "primaryKeyword": "mejores playas surf espana",
+  "secondaryKeywords": [
+    "mejores playas surf espana amazon",
+    "mejores playas surf espana espana",
+    "mejores playas surf espana latinoamerica",
+    "guia practica mejores playas surf espana"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"mejores playas surf espana\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Destinos y Temporadas de Surf",
+    "skillLevel": "Principiantes, Intermedios y Avanzados",
+    "waveOrTempRange": "Agua de 12 °C a 23 °C según costa y estación",
+    "systemOrMaterial": "Neoprenos 3/2 mm, 4/3 mm y 5/4 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1100,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores destinos de surf en España dependen de tu nivel y la época del año: para principiantes destacan Somo (Cantabria), Salinas (Asturias), Pantín (Galicia), El Palmar (Cádiz) y Famara (Lanzarote); para intermedios y avanzados brillan Zarautz, Sopelana, Razo, Rodiles y los reefs volcánicos de Fuerteventura y Tenerife entre otoño e invierno.",
+  "comparisonTable": {
+    "caption": "Mapa técnico de las principales zonas de surf en España por temperatura, neopreno y temporada",
+    "headers": [
+      "Zona",
+      "Playas clave",
+      "Mejor época",
+      "Temp. agua",
+      "Neopreno recomendado"
+    ],
+    "rows": [
+      [
+        "País Vasco",
+        "Zarautz, Sopelana, Mundaka, Zurriola",
+        "Septiembre – Abril",
+        "12–21 °C",
+        "4/3 mm otoño-invierno (escarpines ene-mar) · 3/2 mm verano"
+      ],
+      [
+        "Cantabria y Asturias",
+        "Somo, Loredo, Liencres, Salinas, Rodiles",
+        "Todo el año (picos en otoño)",
+        "12–20 °C",
+        "4/3 mm casi todo el año · 3/2 mm julio-septiembre"
+      ],
+      [
+        "Galicia",
+        "Pantín, Razo, Doniños, Patos",
+        "Todo el año (máxima consistencia)",
+        "13–18 °C",
+        "4/3 mm todo el año (5/4 mm opcional en invierno)"
+      ],
+      [
+        "Andalucía Atlántica",
+        "El Palmar, Los Caños, Yerbabuena",
+        "Octubre – Abril",
+        "15–21 °C",
+        "3/2 mm primavera-otoño · 4/3 mm en pleno invierno"
+      ],
+      [
+        "Islas Canarias",
+        "Famara, El Quemao, El Confital, Las Américas",
+        "Octubre – Marzo (norte); verano (sur)",
+        "18–23 °C",
+        "3/2 mm todo el año · lycra/shorty en verano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rip Curl Dawn Patrol 4/3 mm Chest Zip",
+      "badge": "Neopreno Todo Terreno España",
+      "bestFor": "Surfistas que viajan por el Cantábrico, Galicia o Cádiz en invierno",
+      "category": "Traje de Neopreno 4/3 mm",
+      "priceRange": "220–270 € / $",
+      "keySpecs": [
+        "Neopreno E5 elástico en hombros y brazos",
+        "Forro térmico Flash Lining en pecho y espalda",
+        "Costuras GBS selladas internamente con cinta E5",
+        "Cremallera frontal (Chest Zip) con cierre estanco"
+      ],
+      "pros": [
+        "Cubre el rango de 12 a 17 °C de la mayor parte de la costa atlántica española",
+        "Secado rápido entre dos sesiones en furgoneta o apartamento",
+        "Buena relación entre elasticidad en remada y retención térmica"
+      ],
+      "cons": [
+        "Demasiado caluroso para julio y agosto en Cádiz o Canarias",
+        "En enero y febrero en Galicia o Asturias conviene acompañarlo de escarpines de 3 mm"
+      ],
+      "analysis": "Si solo puedes invertir en un traje para surfear la península ibérica durante nueve meses al año, un 4/3 mm con costuras GBS selladas es la medida estándar indiscutible. El Rip Curl Dawn Patrol combina elasticidad en las axilas para no cargar los hombros en sesiones largas de beach break con un forro térmico en el torso que frena el viento del norte en Cantabria o Galicia.",
+      "queryES": "Rip Curl Dawn Patrol 4 3 Chest Zip",
+      "queryUS": "Rip Curl Dawn Patrol 4/3 Chest Zip"
+    },
+    {
+      "name": "Garmin Instinct 2 Solar Surf Edition",
+      "badge": "Control de Mareas en Ruta",
+      "bestFor": "Surfistas que recorren varios spots diarios dependientes de la marea",
+      "category": "Reloj GPS y Mareas",
+      "priceRange": "330–390 € / $",
+      "keySpecs": [
+        "Tablas de mareas precargadas y offline por geolocalización",
+        "Registro GPS de olas surfeadas, velocidad máxima y distancia remada",
+        "Carga solar que prolonga la batería varias semanas",
+        "Resistencia al agua de 10 ATM (100 metros)"
+      ],
+      "pros": [
+        "Evita llegar a spots como Mundaka o Rodiles fuera de punto de marea",
+        "Autonomía real sin depender de cargadores en surf trips",
+        "Construcción robusta resistente a golpes contra el canto de la tabla"
+      ],
+      "cons": [
+        "Pantalla monocroma sin mapas a color",
+        "Curva de menús algo técnica los primeros días"
+      ],
+      "analysis": "En la costa española la diferencia entre un baño épico y un cerrote imposible suele depender de dos horas de marea. Llevar un reloj específico con tabla de mareas offline te permite ajustar la entrada al agua sin sacar el móvil en el parking.",
+      "queryES": "Garmin Instinct 2 Solar Surf",
+      "queryUS": "Garmin Instinct 2 Solar Surf"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cantabrico-pais-vasco",
+      "heading": "País Vasco, Cantabria y Asturias: la fábrica de olas del norte",
+      "level": 2,
+      "paragraphs": [
+        "El mar Cantábrico concentra la mayor densidad de playas accesibles y escuelas de surf de España. Para quienes están empezando o buscan progreso constante con softboard o evolutiva, Zarautz (Guipúzcoa), Somo-Loredo (Cantabria) y Salinas (Asturias) ofrecen fondos de arena extensos, múltiples picos para repartir a la gente y olas nobles en verano y principios de otoño.",
+        "Cuando entran los primeros swells serios de octubre a marzo con periodos de 13 a 18 segundos, la costa norte cambia de cara: Sopelana, Liencres (Valdearenas) y las barras de Rodiles o Mundaka exigen nivel intermedio-avanzado, buen fondo físico para remontar corrientes y lectura precisa de mareas."
+      ],
+      "bullets": [
+        "Principiantes: Somo (zona centro), Zarautz (zona este), Salinas y San Lorenzo (Gijón).",
+        "Intermedios: Zurriola (San Sebastián), Bakio, Los Locos (Suances) y Xagó.",
+        "Avanzados: Mundaka (izquierda de barra con marea baja-subiendo), Rodiles y Santa Marina."
+      ]
+    },
+    {
+      "id": "galicia-consistencia",
+      "heading": "Galicia: máxima consistencia de olas todo el año",
+      "level": 2,
+      "paragraphs": [
+        "La esquina noroeste de la península recoge marejadas del Atlántico Norte incluso en pleno julio y agosto, cuando el resto de España suele sufrir semanas de plato. Pantín (Valdoviño) es famosa por su campeonato internacional y funciona con casi cualquier marea, mientras que Razo y Doniños ofrecen picos potentes con bancos de arena cambiantes.",
+        "En Galicia el agua raramente supera los 18 °C en verano y ronda los 13 °C en invierno, a menudo acompañada de viento norte fresquito. Además de un buen 4/3 mm, es muy recomendable proteger los oídos con <a href=\"/tapones-oidos-surf-surfears/\">tapones acústicos como SurfEars</a> para prevenir la exostosis (oído de surfista)."
+      ],
+      "callout": {
+        "label": "Consejo de Seguridad",
+        "text": "Playas abiertas gallegas como Doniños, Traba o Valdoviño generan corrientes de retorno muy marcadas cuando el mar pasa de 1,5 metros. Repasa siempre cómo identificar y <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">salir de una corriente de resaca</a> antes de remar."
+      }
+    },
+    {
+      "id": "andalucia-cadiz",
+      "heading": "Andalucía Atlántica: El Palmar, Los Caños y la magia invernal",
+      "level": 2,
+      "paragraphs": [
+        "La costa de Cádiz es el gran refugio invernal de la península gracias a temperaturas exteriores suaves y agua entre 15 y 17 °C en los meses fríos. El Palmar (Vejer) es un arenal abierto de varios kilómetros ideal para principiantes en días pequeños (0,5–1 m) y muy divertido para tabla corta en días de 1,5 m con viento de levante flojo.",
+        "A pocos kilómetros hacia el sur, Los Caños de Meca y La Yerbabuena ofrecen fondos de roca y derechas largas de nivel intermedio-avanzado cuando entran marejadas del oeste o suroeste entre noviembre y marzo. En verano, por el contrario, la costa gaditana suele quedar plana durante semanas salvo marejadas puntuales de viento."
+      ]
+    },
+    {
+      "id": "canarias-y-mediterraneo",
+      "heading": "Islas Canarias y Mediterráneo: agua templada y fondos volcánicos",
+      "level": 2,
+      "paragraphs": [
+        "Canarias es el destino europeo por excelencia entre octubre y marzo. Lanzarote (Famara para todos los niveles; El Quemao y La Santa para expertos), Fuerteventura (North Shore y Lobos), Gran Canaria (El Confital y La Cícer) y Tenerife (Las Américas) garantizan agua entre 19 y 23 °C todo el año y olas de calidad mundial sobre arrecife volcánico. Recuerda llevar escarpines de suela fina si entras en reefs de lava.",
+        "En el Mediterráneo (Barceloneta, Sitges, Masnou, El Perelló o Málaga), el surf depende de borrascas cortas de otoño e invierno con periodos de ola bajos (6 a 9 segundos). No hay consistencia semanal, pero cuando sopla levante y luego cae el viento, salen baños muy limpios ideales para tablas híbridas, fish con volumen o longboards."
+      ]
+    },
+    {
+      "id": "planificar-partes-olas",
+      "heading": "Cómo elegir tu fecha según el parte de olas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de reservar alojamiento o billetes, aprende a cruzar altura de swell, periodo en segundos y dirección del viento. Un metro con 14 segundos de periodo en Galicia genera olas con el doble de fuerza que un metro con 7 segundos en el Mediterráneo.",
+        "Consulta siempre <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y los partes de olas</a> y lleva en la muñeca alguno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> si vas a explorar calas y barras donde dos horas de diferencia cambian por completo la ola."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipaje mínimo según la costa española que elijas",
+    "paragraphs": [
+      "Si viajas al Cantábrico o Galicia entre octubre y mayo, mete en la maleta un neopreno 4/3 mm sellado, escarpines de 3 mm para invierno y parafina de agua fría (Cool/Cold). Para Cádiz en primavera u otoño te bastará un 3/2 mm, mientras que en Canarias un 3/2 mm de verano o un shorty de 2 mm cubre el 95 % de los baños.",
+      "En cuanto a la tabla, un quiver versátil para viajar por España se resuelve con una evolutiva o mid-length de 6'8\" a 7'4\" si estás progresando, o un híbrido con volumen extra si ya surfeas pared verde pero no quieres quedarte en tierra los días de verano pequeño."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor playa de España para aprender a hacer surf desde cero?",
+      "answer": "Somo (Cantabria), Zarautz (País Vasco), Salinas (Asturias), Famara (Lanzarote) y El Palmar (Cádiz) son cinco apuestas seguras. Todas tienen fondo de arena sin rocas peligrosas, gran longitud de costa para evitar aglomeraciones y múltiples escuelas certificadas."
+    },
+    {
+      "question": "¿En qué mes hay mejores olas en España?",
+      "answer": "El rango de oro para toda España va de septiembre a noviembre: el agua todavía conserva la temperatura templada de finales de verano, los vientos suelen ser más ordenados y ya entran marejadas atlánticas limpias de 12 a 15 segundos de periodo."
+    },
+    {
+      "question": "¿Se puede surfear en España en verano (julio y agosto)?",
+      "answer": "Sí, especialmente en Galicia (Pantín, Razo), Asturias y Cantabria, donde las olas de 0,5 a 1 metro son frecuentes para principiantes y longboard. En el sur (Cádiz) y el Mediterráneo el verano suele estar casi plano salvo días puntuales de viento."
+    },
+    {
+      "question": "¿Qué grosor de neopreno necesito en el norte de España?",
+      "answer": "Un 4/3 mm es el traje principal de octubre a mayo (acompañado de escarpines y capucha opcional entre enero y marzo cuando el agua baja a 12 °C). De julio a septiembre suele bastar un 3/2 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

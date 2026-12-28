@@ -1,0 +1,197 @@
+{
+  "id": 88,
+  "slug": "como-secar-tabla-surf-que-trago-agua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ceras-parafinas-reparacion",
+  "title": "Qué Hacer si tu Tabla de Surf Ha Tragado Agua Salada",
+  "metaDescription": "Cómo drenar la humedad atrapada en la espuma EPS o PU por gravedad y temperatura controlada antes de sellar el golpe.",
+  "primaryKeyword": "tabla surf trago agua como secar",
+  "secondaryKeywords": [
+    "tabla surf trago agua como secar amazon",
+    "tabla surf trago agua como secar espana",
+    "tabla surf trago agua como secar latinoamerica",
+    "guia practica tabla surf trago agua como secar"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"tabla surf trago agua como secar\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Reparación y Mantenimiento de Tablas",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Núcleos PU (Poliuretano) y EPS (Epoxi)",
+    "systemOrMaterial": "Drenaje por Gravedad + Sellado con Resina UV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu tabla de surf ha tragado agua salada, sal del mar de inmediato, enjuaga la herida con un poco de agua dulce limpia para retirar la sal y coloca la tabla en un lugar seco y ventilado a la sombra con el golpe apuntando hacia el suelo para drenar por gravedad. Deja secar el núcleo entre 2 y 7 días (más tiempo en tablas de epoxi EPS) antes de lijar y sellar con resina compatible.",
+  "comparisonTable": {
+    "caption": "Diferencias de absorción y tiempos de secado según el núcleo de la tabla",
+    "headers": [
+      "Tipo de Construcción",
+      "Comportamiento ante el Agua",
+      "Tiempo de Secado Estimado",
+      "Resina de Reparación"
+    ],
+    "rows": [
+      [
+        "PU + Poliéster (Espuma clásica)",
+        "Celda cerrada: absorbe poco, se queda en superficie",
+        "24 a 72 horas en zona ventilada",
+        "Poliéster o Epoxi (ambas sirven)"
+      ],
+      [
+        "EPS + Epoxi (Tablas ligeras/híbridas)",
+        "Celda abierta: actúa como esponja y bebe rápido",
+        "5 a 14 días (requiere paciencia)",
+        "EXCLUSIVAMENTE Epoxi (el poliéster derrite el EPS)"
+      ],
+      [
+        "Softboard EPS con slick HDPE",
+        "Retiene agua entre capas y stringers",
+        "3 a 7 días en vertical",
+        "Silicona marina o adhesivo flexible para PE/HDPE"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Solarez Epoxy Ding Repair Kit (Resina UV)",
+      "badge": "Sellado Seguro Universal",
+      "bestFor": "Sellar de forma rápida y segura golpes secos tanto en tablas epoxi (EPS) como de poliéster (PU)",
+      "priceRange": "15–22 € / 16–24 $",
+      "keySpecs": [
+        "Resina epoxi mezclada con fibra de vidrio picada",
+        "Curado ultravioleta en 3 minutos al sol",
+        "Compatible con núcleos EPS y PU sin derretir la espuma",
+        "Incluye almohadilla de lija de doble grano"
+      ],
+      "pros": [
+        "No corres riesgo de quemar o derretir un núcleo EPS por error",
+        "Cura en minutos al sacarla al exterior tras el secado completo",
+        "Muy fácil de aplicar en golpes pequeños y medianos de viaje"
+      ],
+      "cons": [
+        "No debe aplicarse si la espuma sigue húmeda por dentro",
+        "Requiere luz solar directa o linterna UV para endurecer por completo"
+      ],
+      "analysis": "El mayor error tras detectar un toque con entrada de agua es taparlo con prisa en el parking antes de que el núcleo haya soltado la humedad. Una vez que tu tabla ha drenado y secado por completo, el kit Solarez Epoxy es la opción más versátil para cerrar la grieta porque su fórmula epoxi reforzada con fibra de vidrio sirve tanto para tablas de construcción Epoxi/EPS como para tablas clásicas de Poliéster/PU. En solo tres minutos de exposición solar crea un parche rígido e impermeable que evita futuras filtraciones.",
+      "queryES": "Solarez Epoxy kit reparacion tabla surf",
+      "queryUS": "Solarez Epoxy ding repair kit"
+    },
+    {
+      "name": "Ding Tape (Cinta Reparadora Transparente de Emergencia)",
+      "badge": "Solución Temporal de Viaje",
+      "bestFor": "Sellar un golpe seco de emergencia durante un surftrip si no tienes tiempo de lijar y aplicar resina",
+      "priceRange": "10–15 € / 11–16 $",
+      "keySpecs": [
+        "Cinta transparente de alta adherencia impermeable",
+        "Flexible para adaptarse a cantos y colas",
+        "Instalación en seco en menos de 1 minuto",
+        "Fácil de retirar al llegar a casa para reparar con resina"
+      ],
+      "pros": [
+        "Te salva los últimos días de un viaje sin meter más agua",
+        "No requiere herramientas ni tiempo de curado",
+        "Resiste el agua salada y la fricción con la funda"
+      ],
+      "cons": [
+        "No aporta rigidez estructural en golpes profundos",
+        "Solo es una solución temporal, nunca definitiva"
+      ],
+      "analysis": "Si sufres un golpe en mitad de un viaje y necesitas seguir entrando al agua tras dejar secar la tabla una noche, el Ding Tape te permite sellar temporalmente la fisura sin contaminar la espuma con pegamentos inadecuados. Eso sí, aplica la cinta únicamente cuando la zona esté limpia, sin parafina y completamente seca al tacto.",
+      "queryES": "cinta reparacion tabla surf ding tape",
+      "queryUS": "surfboard ding repair tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primeros-auxilios-al-salir-del-agua",
+      "heading": "Primeros auxilios nada más salir del agua",
+      "level": 2,
+      "paragraphs": [
+        "Cuando notas que la tabla pesa más de lo normal, hace un ruido sordo al golpearla con los nudillos o ves burbujas saliendo por una fisura, cada minuto adicional dentro del mar empeora el problema. Sal del agua cuanto antes y retira con cuidado los restos de parafina alrededor del golpe para que la grieta quede despejada y pueda respirar.",
+        "Un paso poco conocido pero muy útil si el toque es profundo es rociar un poco de agua dulce limpia sobre la abertura y dejar que drene. La sal cristalizada atrapa humedad ambiental (es higroscópica) y ralentiza muchísimo el secado interno de la espuma; además, la sal residual puede debilitar la adherencia futura de la resina."
+      ],
+      "bullets": [
+        "No dejes la tabla al sol directo con agua dentro: el calor expande el aire atrapado y delamina el laminado.",
+        "No tapes el golpe con cinta aislante si todavía hay agua en el interior.",
+        "Retira la fibra rota o suelta con unas pinzas si impide que salga el líquido."
+      ]
+    },
+    {
+      "id": "metodo-gravedad-y-papel-absorbente",
+      "heading": "Cómo drenar el agua por gravedad paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la tabla en una habitación seca, ventilada y a temperatura estable (entre 18 °C y 25 °C). Oriéntala de modo que el golpe quede en el punto más bajo posible apuntando hacia el suelo, apoyando la tabla sobre espuma o toallas para no dañar la punta o la cola.",
+        "Coloca un trozo de papel absorbente o servilleta justo debajo o introducido suavemente en el borde de la fisura sin forzar la espuma: el papel actuará por capilaridad extrayendo gotas que de otro modo quedarían retenidas por tensión superficial. Cuando el papel salga completamente seco durante 24 horas seguidas, estarás mucho más cerca de poder reparar."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "En golpes muy grandes sobre espuma EPS, algunos shapers envuelven la zona en papel de cocina y aplican vacío suave con una bolsa sellada o aspirador a baja potencia durante pocos segundos para acelerar la extracción inicial."
+      }
+    },
+    {
+      "id": "diferencia-pu-vs-eps-al-tragar-agua",
+      "heading": "Por qué las tablas Epoxi (EPS) tardan el triple en secar que las de Poliéster (PU)",
+      "level": 2,
+      "paragraphs": [
+        "Las tablas tradicionales están construidas con espuma de poliuretano (PU) de celda cerrada laminada con resina de poliéster. Aunque se rompa la capa exterior de fibra, la espuma PU apenas deja pasar el agua hacia el interior: el líquido suele quedarse acumulado justo debajo del laminado roto y se evapora en 2 o 3 días.",
+        "Las tablas modernas ligeras de Epoxi con núcleo EPS (poliestireno expandido), en cambio, están formadas por miles de bolitas fusionadas con microcanales entre sí. Al abrirse una grieta, el núcleo actúa como una esponja absorbiendo agua salada hacia el centro de la tabla. Si sellas una tabla EPS antes de tiempo, el agua atrapada acabará provocando ampollas y deslaminación en cuanto le dé el sol. Por eso es obligatorio comprobar si tu tabla es Epoxi o Poliéster antes de elegir resina, tal como explicamos en <a href=\"/solarez-epoxy-vs-polyester/\">Solarez Epoxy vs Polyester: cuál usar según tu tabla</a>."
+      ]
+    },
+    {
+      "id": "comprobar-si-esta-realmente-seca",
+      "heading": "Cómo saber con certeza que ya no queda humedad dentro",
+      "level": 2,
+      "paragraphs": [
+        "El tacto exterior engaña: la superficie de la fibra puede parecer seca en dos horas mientras el interior sigue empapado. Hay tres señales fiables para comprobar que el núcleo está listo para sellar:",
+        "Primero, pesa la tabla en una báscula digital si conoces su peso habitual; incluso 100 gramos extra indican agua atrapada. Segundo, presiona con suavidad el borde de la fibra sana alrededor del golpe: si aparece una mínima gota brillante o cambia el color de la espuma de blanco mate a gris translúcido, sigue húmeda. Tercero, sácala 10 minutos a un lugar templado (no sol abrasador) con una servilleta pegada a la grieta: si la presión interna expulsa vaho o humedad en el papel, necesita otros dos días de secado."
+      ]
+    },
+    {
+      "id": "sellado-definitivo-y-prevencion",
+      "heading": "Sellado definitivo y limpieza previa a la reparación",
+      "level": 2,
+      "paragraphs": [
+        "Una vez confirmado el secado total, lija suavemente los bordes de la grieta con grano 120, limpia el polvo con alcohol isopropílico o acetona (solo en tablas PU; en EPS usa alcohol, nunca acetona porque disuelve la espuma) y aplica la resina compatible. Para reparaciones rápidas y limpias tienes todas las opciones en nuestra guía de <a href=\"/kits-reparacion-tablas-surf-solarez/\">kits de reparación de tablas de surf</a>.",
+        "Para aprovechar la puesta a punto y dejar el deck perfecto antes de volver al agua, recuerda eliminar la cera vieja sucia de alrededor siguiendo los consejos de <a href=\"/mejores-ceras-parafinas-surf/\">mejores ceras y parafinas de surf</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué llevar en tu kit de emergencia para no arruinar un viaje",
+    "paragraphs": [
+      "Lleva siempre en la mochila un tubo de resina epoxi UV (como Solarez Epoxy, válida para cualquier núcleo), lija de grano medio y fino, un rollo de Ding Tape y alcohol en toallitas. Si golpeas la tabla el primer día de vacaciones, seca primero con paciencia durante la noche y usa la solución adecuada para no convertir un toque pequeño en una reparación estructural cara."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un secador de pelo para secar la tabla más rápido?",
+      "answer": "Solo con aire frío o templado a distancia. Si aplicas aire muy caliente directamente sobre la fibra, puedes ablandar la resina epoxi o expandir el aire interno de la espuma EPS y despegar todo el laminado (delaminación)."
+    },
+    {
+      "question": "¿Qué pasa si sello la tabla cuando todavía tiene algo de agua dentro?",
+      "answer": "El agua salada atrapada no tiene por dónde salir. Al calentarse la tabla en el coche o bajo el sol, esa humedad se convierte en vapor, genera presión interna y levanta burbujas en la fibra de vidrio, además de pudrir progresivamente el stringer de madera."
+    },
+    {
+      "question": "¿La espuma amarilla o marrón alrededor del golpe significa que está podrida?",
+      "answer": "El color amarillo o marrón indica que ha entrado agua en el pasado y ha oxidado la espuma o teñido el stringer. Si la espuma está firme y seca, se puede reparar; si está blanda y se hunde al presionar con el dedo, conviene llevarla a un taller para sanear y rellenar con espuma nueva."
+    }
+  ],
+  "relatedSlugs": [
+    "kits-reparacion-tablas-surf-solarez",
+    "mejores-ceras-parafinas-surf",
+    "mr-zogs-sex-wax-quick-humps",
+    "solarez-epoxy-vs-polyester"
+  ]
+}

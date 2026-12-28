@@ -1,0 +1,198 @@
+{
+  "id": 290,
+  "slug": "surf-en-el-tunco-surf-city-el-salvador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en El Tunco, El Sunzal y Punta Roca (Surf City, El Salvador)",
+  "metaDescription": "Por qué la costa salvadoreña es un paraíso de derechas largas sobre roca volcánica: mejor época de swells del sur y equipo tropical.",
+  "primaryKeyword": "surf en el tunco el salvador",
+  "secondaryKeywords": [
+    "surf en el tunco el salvador amazon",
+    "surf en el tunco el salvador espana",
+    "surf en el tunco el salvador latinoamerica",
+    "guia practica surf en el tunco el salvador"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en el tunco el salvador\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "O'Neill Basic Skins Lycra UV50+",
+    "Dakine Kaimana Pro Comp 6' Leash"
+  ],
+  "surfSpecBadge": {
+    "category": "Destino de Surf",
+    "skillLevel": "Intermedio a Pro (y zonas de iniciación)",
+    "waveOrTempRange": "Agua cálida de 27 °C a 30 °C todo el año",
+    "systemOrMaterial": "Bañador + Lycra UV50+ + Parafina tropical"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Salvador (Surf City, La Libertad) es uno de los mejores destinos del mundo para surfistas de derechas gracias a su sucesión de point breaks sobre fondo de roca volcánica redondeada (cobblestone). Con agua entre 27 °C y 30 °C todo el año, no necesitas neopreno; el equipamiento clave incluye lycra UV50+, parafina tropical dura, invento fiable y escarpines ligeros opcionales para entrar por las piedras en marea baja.",
+  "comparisonTable": {
+    "caption": "Spots principales de Surf City (La Libertad): ola, fondo y nivel recomendado",
+    "headers": [
+      "Spot (El Salvador)",
+      "Tipo de Ola y Dirección",
+      "Fondo y Entrada",
+      "Nivel Ideal"
+    ],
+    "rows": [
+      [
+        "El Sunzal",
+        "Derecha muy larga y noble",
+        "Roca volcánica redondeada (fácil)",
+        "Principiante a Intermedio / Longboard"
+      ],
+      [
+        "La Bocana (El Tunco)",
+        "Izquierda potente y rápida en desembocadura",
+        "Roca y arena",
+        "Intermedio y Avanzado"
+      ],
+      [
+        "El Zonte",
+        "Derecha consistente y sección de playa",
+        "Cobblestone y arena",
+        "Todos los niveles"
+      ],
+      [
+        "Punta Roca (La Libertad)",
+        "Derecha rápida, hueca y de clase mundial",
+        "Roca volcánica afilada",
+        "Avanzado y Experto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Basic Skins Camiseta de Surf UV50+ Manga Larga",
+      "badge": "Protección Solar Esencial",
+      "bestFor": "Sesiones largas bajo el sol tropical sin rozaduras",
+      "priceRange": "32–44 €/$",
+      "keySpecs": [
+        "Factor de protección solar UPF 50+",
+        "Costuras planas sin roce en axilas",
+        "Tejido elástico de secado rápido",
+        "Bucle inferior para atar al bañador"
+      ],
+      "pros": [
+        "Evita quemaduras severas en sesiones de 2–3 horas",
+        "Protege el pecho de rozaduras con la parafina tropical dura",
+        "Muy fresca y ligera dentro del agua a 29 °C"
+      ],
+      "cons": [
+        "No aporta flotabilidad ni abrigo extra si llueve fuerte",
+        "Conviene aclarar tras usar en desembocaduras con sedimentos"
+      ],
+      "analysis": "En El Salvador el agua está caliente todo el año, pero el sol ecuatorial castiga sin piedad desde las 8:30 de la mañana. Una camiseta térmica de lycra UPF 50+ de manga larga evita quemaduras en hombros y protege el torso del roce con la cera dura tropical.",
+      "queryES": "camiseta surf oneill basic skins uv50",
+      "queryUS": "oneill basic skins upf 50 long sleeve rash guard"
+    },
+    {
+      "name": "Dakine Kaimana Pro Comp 6' Leash",
+      "badge": "Fiabilidad sobre Roca",
+      "bestFor": "Derechas rápidas de Punta Roca y La Bocana",
+      "priceRange": "34–42 €/$",
+      "keySpecs": [
+        "Uretano Dura-Cord resistente",
+        "Tobillera ergonómica Zero Distraction",
+        "Doble quitavueltas inoxidable",
+        "Protector de canto reforzado"
+      ],
+      "pros": [
+        "No roza el tobillo descalzo sin neopreno",
+        "Evita perder la tabla hacia las piedras del acantilado",
+        "Ligero para no frenar en secciones rápidas"
+      ],
+      "cons": [
+        "Para días grandes de más de 2,5 m en Punta Roca conviene llevar un 6,5 mm",
+        "El velcro debe limpiarse de arena volcánica negra"
+      ],
+      "analysis": "En point breaks de roca como Punta Roca o El Sunzal, romper un invento implica ver tu tabla golpear contra los cantos rodados de la orilla. El Dakine Kaimana destaca por su tobillera ultra cómoda sobre piel desnuda y un cordón fiable.",
+      "queryES": "dakine kaimana pro comp leash 6",
+      "queryUS": "dakine kaimana pro comp 6ft leash"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-salvador-es-paraiso-de-derechas",
+      "heading": "Por Qué La Libertad Es un Imán de Derechas Largas",
+      "level": 2,
+      "paragraphs": [
+        "La costa central de El Salvador orientada hacia el sur-suroeste recibe de lleno las marejadas antárticas del Pacífico Sur entre abril y octubre, aunque mantiene olas surfeables prácticamente los 365 días del año. A diferencia de los fondos de arena cambiantes, aquí los ríos depositan piedras volcánicas redondeadas que crean point breaks permanentes.",
+        "Al llegar el viento terral (offshore) cada mañana al amanecer, las derechas de El Sunzal, El Zonte y Punta Roca se peinan formando paredes limpias de 150 a 300 metros de recorrido. Es el escenario perfecto tanto para perfeccionar el carving en frontside como para entrenar la resistencia de piernas."
+      ],
+      "bullets": [
+        "Temporada alta de swells: abril a octubre (swells del sur largos de 14–18 s).",
+        "Temporada media/pequeña: noviembre a marzo (olas limpias ideales para intermedios).",
+        "Horario clave: de 6:00 a 10:30 h antes de que entre la brisa marina."
+      ]
+    },
+    {
+      "id": "el-tunco-el-sunzal-y-punta-roca",
+      "heading": "El Tunco (La Bocana), El Sunzal y Punta Roca al Detalle",
+      "level": 2,
+      "paragraphs": [
+        "El Tunco funciona como base logística ideal gracias a su ambiente viajero y acceso inmediato a dos olas muy distintas: justo frente al pueblo rompe La Bocana, una izquierda potente y rápida en la desembocadura del río Grande, y a cinco minutos caminando hacia el oeste nace El Sunzal, una derecha larga, tendida y muy amigable para tablas con volumen o longboards.",
+        "A diez minutos en coche hacia el este espera Punta Roca, la joya de la corona salvadoreña. Es una derecha veloz y exigente que dobla sobre un lecho de roca poco profunda en marea baja, reservada para surfistas con buen nivel de remada y lectura de tubo. Para clavar la ventana exacta de marea en estos points, es muy útil llevar uno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> y consultar el periodo siguiendo nuestra guía de <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a>."
+      ],
+      "callout": {
+        "label": "Cuidado en la Entrada",
+        "text": "En marea baja, entrar y salir por las piedras redondas de El Sunzal o Punta Roca requiere calma; espera entre series y camina lateralmente apoyando el pie plano antes de remar."
+      }
+    },
+    {
+      "id": "equipo-tropical-parafina-y-salud",
+      "heading": "Equipamiento Tropical: Cero Neopreno y Máxima Protección",
+      "level": 2,
+      "paragraphs": [
+        "Con el agua rondando los 28 °C durante todo el año, deja el neopreno en casa. Lleva únicamente un par de bañadores cómodos con buen ajuste (que no rocen los muslos en sesiones largas), una lycra UPF 50+ de manga larga y protector solar mineral resistente al agua.",
+        "Un detalle vital en climas tan cálidos es la parafina: la cera de temperatura templada se derrite en diez minutos sobre la arena negra volcánica. Compra exclusivamente parafina Tropical (Tropical Wax) y guarda tu tabla siempre a la sombra. Además, aunque el agua sea cálida, los vientos matutinos y las bacterias de las desembocaduras tras lluvias aconsejan proteger tus oídos con <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a> y conocer <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a> cerca de los ríos."
+      ]
+    },
+    {
+      "id": "tablas-recomendadas-para-surf-city",
+      "heading": "Qué Tablas Llevar en el Boardbag a El Salvador",
+      "level": 2,
+      "paragraphs": [
+        "Un quiver de dos tablas es suficiente para exprimir toda la costa de La Libertad. Lleva tu shortboard o fish diario para El Zonte y La Bocana en días medianos, y añade una tabla algo más larga y afilada (step-up de 6'2\"–6'4\") si coincide un swell potente del sur en Punta Roca.",
+        "Si tu objetivo es disfrutar El Sunzal de forma relajada, un mid-length de 6'8\" a 7'4\" o un longboard te permitirá coger el doble de olas y conectar toda la bahía hasta la orilla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist Rápido para Viajar a Surf City",
+    "paragraphs": [
+      "Además de tu lycra UV50+ y parafina tropical, incluye un botiquín básico con antiséptico y esparadrapo resistente al agua por si sufres algún rasguño menor con la roca volcánica.",
+      "Lleva siempre un par de quillas de repuesto y un invento nuevo de 6'0\" o 6'5\" mm; en los point breaks de roca, un leash gastado puede arruinar una mañana perfecta en Punta Roca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor época para viajar a El Tunco y El Sunzal?",
+      "answer": "De abril a octubre llegan las marejadas del sur más grandes y consistentes. Sin embargo, de noviembre a marzo las olas son más pequeñas y limpias, ideales para surfistas intermedios y menos masificadas."
+    },
+    {
+      "question": "¿Es peligroso el fondo de roca en El Sunzal?",
+      "answer": "Las piedras de El Sunzal son cantos rodados grandes y redondeados, no coral afilado. El mayor cuidado debe tenerse al entrar y salir en marea baja para no torcerse un tobillo entre las piedras."
+    },
+    {
+      "question": "¿Necesito escarpines en El Salvador?",
+      "answer": "No por el frío del agua (siempre está a 27–30 °C), pero unos escarpines finos de arrecife (reef booties) pueden resultar útiles si eres principiante o entras en Punta Roca con marea baja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

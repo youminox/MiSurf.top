@@ -1,0 +1,167 @@
+{
+  "id": 148,
+  "slug": "como-identificar-caja-quillas-fcs-futures-usbox",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Cómo Identificar Qué Caja de Quillas Lleva tu Tabla de Surf",
+  "metaDescription": "Guía visual descriptiva para distinguir FCS I, FCS II, Futures, US Box y tornillos pasantes de softboard antes de comprar recambios.",
+  "primaryKeyword": "identificar caja quillas tabla surf",
+  "secondaryKeywords": [
+    "identificar caja quillas tabla surf amazon",
+    "identificar caja quillas tabla surf espana",
+    "identificar caja quillas tabla surf latinoamerica",
+    "guia practica identificar caja quillas tabla surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"identificar caja quillas tabla surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Sistemas de Quillas y Compatibilidad",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Shortboards, Evolutivos, Longboards y Softboards",
+    "systemOrMaterial": "FCS I, FCS II, Futures, US Box y Tornillos Pasantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para identificar la caja de quillas de tu tabla, mira la forma de la ranura en la parte inferior: dos ranuras separadas por quilla indican FCS (si son dos tapones redondos o una caja alargada con 2 tornillos es FCS I; si tiene una muesca metálica interior para encaje sin tornillos es FCS II). Una sola ranura larga con un tornillo inclinado delante es Futures, un carril largo central con abertura ancha en medio es US Box, y dos agujeros que atraviesan la tabla hasta el deck son tornillos pasantes de softboard.",
+  "comparisonTable": {
+    "caption": "Guía rápida para distinguir los 5 sistemas de cajas de quillas más comunes",
+    "headers": [
+      "Sistema de Caja",
+      "Aspecto Visual en el Bottom",
+      "Tornillos por Quilla",
+      "Compatibilidad"
+    ],
+    "rows": [
+      [
+        "FCS I (Original)",
+        "Dos tapones redondos o caja ovalada con 2 ranuras separadas",
+        "2 tornillos Allen laterales",
+        "Solo quillas de 2 pestañas (FCS I / compatibles)"
+      ],
+      [
+        "FCS II",
+        "Caja alargada rectangular con 2 huecos y varilla metálica interna",
+        "0 (clic rápido) o 2 opcionales",
+        "Quillas FCS II (clic) y FCS I (usando los 2 tornillos)"
+      ],
+      [
+        "Futures",
+        "Una sola ranura rectangular continua y estrecha",
+        "1 tornillo Allen en el borde delantero",
+        "Solo quillas Futures de base sólida continua"
+      ],
+      [
+        "US Box (Single Fin)",
+        "Carril central muy largo (20–26 cm) con hueco cuadrado en el centro",
+        "1 tornillo + placa metálica interior",
+        "Quillas Single Fin estándar US Box"
+      ],
+      [
+        "Softboard Pasante",
+        "Dos ranuras simples que atraviesan toda la espuma hasta arriba",
+        "2 tornillos largos de plástico desde el deck",
+        "Quillas blandas con tornillos pasantes (o adaptadores)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Performer PC Thruster",
+      "badge": "Estándar FCS II",
+      "bestFor": "Tablas con cajas FCS II que buscan un juego polivalente de encaje sin tornillos",
+      "priceRange": "105–125 € / $",
+      "keySpecs": [
+        "Construcción Performance Core (PC) ligera con respuesta equilibrada",
+        "Sistema de clic sin herramientas exclusivo para cajas FCS II",
+        "Plantilla all-round válida para todo tipo de olas y niveles",
+        "Disponible en tallas XS, S, M, L y XL según peso"
+      ],
+      "pros": [
+        "Montaje y desmontaje en segundos sin llave en la playa",
+        "Ajuste milimétrico sin holguras",
+        "Comportamiento muy predecible para progresar"
+      ],
+      "cons": [
+        "No encajan en cajas FCS I antiguas ni en cajas Futures"
+      ],
+      "analysis": "Si tras revisar el bottom de tu tabla confirmas que lleva cajas FCS II (identificables por la varilla interior donde hace clic la quilla), unas <a href=\"/fcs-ii-performer-thruster/\">FCS II Performer Thruster</a> son la apuesta más segura para tener un juego equilibrado y ligero que no requiere herramientas.",
+      "queryES": "FCS II Performer quillas surf",
+      "queryUS": "FCS II Performer thruster fins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferenciar-fcs-i-de-fcs-ii",
+      "heading": "Cómo diferenciar FCS I de FCS II sin equivocarse",
+      "level": 2,
+      "paragraphs": [
+        "Es la confusión número uno al comprar quillas por internet. Ambos sistemas utilizan quillas con dos pestañas (tabs) en la base, pero la caja funciona de manera distinta. Las cajas FCS I antiguas suelen verse como dos pequeños discos redondos independientes (aunque también existen cajas rectangulares FCS Fusion que unen ambos huecos) y siempre requieren dos tornillos Allen laterales para sujetar la quilla.",
+        "Las cajas FCS II, en cambio, forman una sola pieza rectangular alargada con el logotipo 'FCS II' grabado en el borde, dos ranuras para las pestañas y una pequeña barra de titanio o acero con muelle en la ranura trasera que sujeta la quilla a presión con un clic firme. Recuerda la regla de compatibilidad: en una caja FCS II sí puedes montar quillas viejas FCS I apretando los dos tornillos superiores, pero en una caja FCS I nunca podrás meter una quilla FCS II porque la pestaña delantera tiene un saliente redondeado que no entra."
+      ],
+      "bullets": [
+        "Caja FCS I: dos tapones redondos separados o caja sin varilla metálica interna -> compra quillas de 2 pestañas con tornillo.",
+        "Caja FCS II: caja con muesca trasera y varilla de muelle -> admite quillas FCS II de clic y también FCS I con tornillos."
+      ]
+    },
+    {
+      "id": "como-reconocer-cajas-futures",
+      "heading": "Cómo reconocer una caja Futures de un vistazo",
+      "level": 2,
+      "paragraphs": [
+        "El sistema Futures es facilísimo de identificar porque no tiene dos huecos separados, sino una única ranura rectangular larga y continua (de unos 11 cm) con un solo agujero para tornillo inclinado en la parte delantera (la que mira hacia el nose de la tabla).",
+        "Las quillas Futures tienen una base sólida continua que encaja como un bloque entero en esa ranura, lo que aporta mucha rigidez estructural en la unión con la tabla. No existe ningún adaptador universal fiable para meter quillas FCS en cajas Futures ni viceversa: si tu tabla lleva Futures, debes comprar obligatoriamente quillas Futures. Para ver las ventajas mecánicas de cada sistema, revisa nuestra comparativa <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II vs Futures como sistema de quillas</a>."
+      ],
+      "callout": {
+        "label": "Truco Rápido",
+        "text": "Si ves 1 tornillo por quilla en la parte delantera de una ranura larga, es Futures. Si ves 2 tornillos por quilla (o ninguno en una caja con varilla interna), es FCS."
+      }
+    },
+    {
+      "id": "caja-us-box-y-sistemas-de-softboard",
+      "heading": "Cajas US Box (longboard) y tornillos pasantes en softboards",
+      "level": 2,
+      "paragraphs": [
+        "En longboards, mid-lengths y muchas tablas evolutivas 2+1 encontrarás en el centro de la cola un carril largo de plástico duro (normalmente blanco o negro) de unos 20 a 26 cm de longitud con un ensanchamiento cuadrado en el centro o extremo. Eso es una caja US Box. Permite deslizar una quilla central hacia delante (para girar más rápido) o hacia atrás (para tener más estabilidad y agarre), fijándola mediante un tornillo y una plaquita metálica cuadrada (fin plate) que se introduce por la abertura central.",
+        "Por último, en muchas tablas de espuma o softboards básicos verás dos ranuras que atraviesan por completo la tabla desde abajo hasta la cubierta superior, donde asoman dos tornillos grandes de plástico. Este sistema pasante utiliza quillas blandas específicas de cada marca (como Catch Surf o Decathlon), aunque algunos modelos modernos de softboard ya integran cajas compatibles con FCS o Futures."
+      ]
+    },
+    {
+      "id": "que-talla-y-plantilla-elegir-una-vez-identificada",
+      "heading": "Ya sabes qué caja tienes: siguiente paso antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez confirmado el sistema (FCS I, FCS II, Futures o US Box), solo te queda elegir la talla según tu peso corporal (S para menos de 65 kg, M para 65–80 kg, L para más de 80 kg) y el tipo de ola que surfeas habitualmente. Si quieres ver qué modelos destacan en cada sistema y presupuesto, consulta nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas de surf FCS y Futures</a> o plantillas más agresivas como las <a href=\"/fcs-ii-accelerator-pc/\">FCS II Accelerator PC</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar quillas FCS I en una tabla con cajas FCS II?",
+      "answer": "Sí, encajan perfectamente y se sujetan apretando los dos tornillos Allen superiores de la caja FCS II. Es recomendable colocar los pequeños tapones rellenos de silicona (infill kit) en el hueco sobrante para evitar turbulencias."
+    },
+    {
+      "question": "¿Puedo poner quillas FCS II en una tabla antigua con tapones FCS I?",
+      "answer": "No. La base de las quillas FCS II tiene un perfil ligeramente más largo y un borde redondeado para el sistema de clic que no entra en los tapones antiguos FCS I."
+    },
+    {
+      "question": "¿Todas las quillas Futures llevan la misma llave Allen que las FCS?",
+      "answer": "Sí, prácticamente todas las cajas FCS y Futures utilizan la misma llave Allen estándar de 3/32 de pulgada (la clásica llave de plástico o metal que venden en cualquier surf shop)."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

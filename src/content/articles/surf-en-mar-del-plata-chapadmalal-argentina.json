@@ -1,0 +1,198 @@
+{
+  "id": 300,
+  "slug": "surf-en-mar-del-plata-chapadmalal-argentina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en Mar del Plata y Chapadmalal (Argentina): Playas y Neopreno",
+  "metaDescription": "Temporadas de olas del Atlántico sur, guía térmica de trajes 3/2 a 5/4 mm con capucha y mejores rompientes desde Playa Grande hasta Luna Roja.",
+  "primaryKeyword": "surf en mar del plata chapadmalal argentina",
+  "secondaryKeywords": [
+    "surf en mar del plata chapadmalal argentina amazon",
+    "surf en mar del plata chapadmalal argentina espana",
+    "surf en mar del plata chapadmalal argentina latinoamerica",
+    "guia practica surf en mar del plata chapadmalal argentina"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en mar del plata chapadmalal argentina\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "O'Neill Psycho Tech 5/4 Hooded",
+    "SurfEars 3.0 Tapones Oído Surf"
+  ],
+  "surfSpecBadge": {
+    "category": "Destino de Surf",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Agua de 9 °C (invierno) a 21 °C (verano)",
+    "systemOrMaterial": "Neopreno 3/2 mm verano a 5/4 mm capucha invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mar del Plata y Chapadmalal forman el epicentro del surf argentino en el Atlántico Sur, con una amplitud térmica enorme: en verano (enero–marzo) el agua alcanza los 19–21 °C y basta un 3/2 mm, mientras que en invierno (junio–septiembre) baja a 9–11 °C y exige traje 4/3 mm térmico o 5/4 mm con capucha, escarpines de 5 mm y guantes para disfrutar spots como Playa Grande, Waikiki o Luna Roja.",
+  "comparisonTable": {
+    "caption": "Spots principales de Mar del Plata y Chapadmalal + guía de equipamiento térmico",
+    "headers": [
+      "Spot / Zona",
+      "Tipo de Ola y Fondo",
+      "Nivel Recomendado",
+      "Temperatura y Neopreno por Época"
+    ],
+    "rows": [
+      [
+        "Playa Grande (Biología / Yacht)",
+        "Beachbreak protegido por escollera (arena)",
+        "Principiante a Avanzado",
+        "Verano: 3/2 mm (19–21 °C)"
+      ],
+      [
+        "Varese / Playa Chica",
+        "Bahía suave (Varese) / Point potente (Chica)",
+        "Iniciación en Varese / Experto en Chica",
+        "Otoño/Primavera: 4/3 mm (13–17 °C)"
+      ],
+      [
+        "Waikiki / Mariano (Punta Mogotes)",
+        "Olas largas nobles sobre arena y piedra",
+        "Principiante e Intermedio / Longboard",
+        "Invierno: 4/3 térmico o 5/4 mm + botas"
+      ],
+      [
+        "Chapadmalal (Luna Roja / Cruz del Sur)",
+        "Points y reefs entre acantilados",
+        "Intermedio y Avanzado",
+        "Invierno: 5/4 mm capucha + botas 5 mm + guantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Psycho Tech 5/4 mm Hooded Chest Zip",
+      "badge": "Escudo para Invierno Atlántico",
+      "bestFor": "Sesiones de junio a septiembre en Chapadmalal y Playa Grande",
+      "priceRange": "410–480 €/$",
+      "keySpecs": [
+        "Neopreno TechnoButter 3 y 3X de alta elasticidad",
+        "Capucha integrada sellada",
+        "Costuras selladas con fluido exterior",
+        "Forro interno Firewall térmico"
+      ],
+      "pros": [
+        "Permite surfear con agua a 9–10 °C y viento sur sin pasar frío",
+        "Elasticidad sobresaliente para remar con grosor 5/4 mm",
+        "Evita filtraciones heladas en la nuca"
+      ],
+      "cons": [
+        "Inversión elevada si solo surfeas en verano",
+        "Exige secarlo bien por dentro en climas húmedos"
+      ],
+      "analysis": "En el Atlántico Sur argentino el viento pampero y las sudestadas hacen que la sensación térmica baje rápido entre junio y septiembre. Un 5/4 mm con capucha integrada como el O'Neill Psycho Tech te mantiene en el agua durante los mejores swells invernales sin perder movilidad.",
+      "queryES": "oneill psycho tech 5 4 hooded",
+      "queryUS": "oneill psycho tech 5 4 hooded wetsuit"
+    },
+    {
+      "name": "SurfEars 3.0 Tapones de Oído para Surf",
+      "badge": "Prevención en Invierno y Viento",
+      "bestFor": "Evitar exostosis en aguas frías de Mar del Plata",
+      "priceRange": "48–58 €/$",
+      "keySpecs": [
+        "Malla acústica sin pérdida de audición",
+        "Sello hermético de silicona",
+        "Cordón desmontable incluido",
+        "Varios tamaños de ajuste"
+      ],
+      "pros": [
+        "Protegen eficazmente contra agua a 10 °C y viento frío",
+        "Te permiten oír avisos en picos concurridos como Playa Grande",
+        "Muy cómodos bajo capucha"
+      ],
+      "cons": [
+        "Requieren enjuague regular tras el baño",
+        "Precio superior a tapones básicos"
+      ],
+      "analysis": "La combinación de agua fría invernal y viento constante en los acantilados de Chapadmalal hace muy recomendable usar tapones acústicos como SurfEars 3.0 para prevenir el oído de surfista sin perder referencia sonora.",
+      "queryES": "tapones surfears 3 0",
+      "queryUS": "surfears 3 0 earplugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mar-del-plata-playa-grande-a-waikiki",
+      "heading": "Mar del Plata: Desde Playa Grande hasta Waikiki",
+      "level": 2,
+      "paragraphs": [
+        "Mar del Plata es la cuna del surf argentino gracias a su orientación y a la variedad de rompientes urbanas a pocos minutos entre sí. Playa Grande (sectores Biología y El Yacht) ofrece bancos de arena ordenados y resguardados del viento sur por la escollera del puerto, siendo el punto de encuentro habitual durante todo el año.",
+        "Hacia el sur, Varese regala olas muy nobles para dar las primeras remadas en softboard, mientras que Waikiki y Mariano destacan por sus derechas largas y tendidas ideales para longboard, mid-length y tablas evolutivas. Para elegir el mejor momento de marea y viento en cada playa, consulta nuestra guía de <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a> y apoya tu rutina con uno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a>."
+      ],
+      "bullets": [
+        "Playa Grande: muy concurrida en verano; busca primeras horas de la mañana.",
+        "Playa Chica: ola de piedra exigente reservada para expertos en días sólidos.",
+        "Waikiki: ideal para tablas con volumen y sesiones largas."
+      ]
+    },
+    {
+      "id": "chapadmalal-luna-roja-y-acantilados",
+      "heading": "Chapadmalal: Acantilados, Luna Roja y Menos Gente",
+      "level": 2,
+      "paragraphs": [
+        "Al salir de la ciudad hacia el sur por la Ruta 11, el paisaje cambia hacia barrancas costeras y playas más salvajes: es la zona de Chapadmalal. Spots como Luna Roja, Cruz del Sur, El Marqués o Las Brusquitas reciben las marejadas del Atlántico Sur con mayor fuerza y ofrecen picos mucho menos masificados que el centro marplatense.",
+        "Aquí predominan fondos mixtos de arena y piedra plana (toscas), con corrientes laterales marcadas cuando sube el tamaño. Repasar <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a> es fundamental antes de entrar en días medianos o grandes."
+      ],
+      "callout": {
+        "label": "Temporada de Olas",
+        "text": "Aunque en verano el clima es ideal para bañarse, los swells más consistentes y ordenados entran entre marzo y octubre (otoño, invierno y primavera)."
+      }
+    },
+    {
+      "id": "guia-termica-neopreno-argentina",
+      "heading": "Guía Térmica Completa: Del 3/2 mm de Verano al 5/4 mm Invernal",
+      "level": 2,
+      "paragraphs": [
+        "Pocas costas muestran un contraste térmico tan marcado como la provincia de Buenos Aires. Entre enero y marzo, el agua sube a 19–21 °C y se surfea comodísimo con un 3/2 mm (o incluso shorty en días de calor extremo).",
+        "En abril-mayo y octubre-noviembre, un 4/3 mm sellado GBS es el rey absoluto. Finalmente, de junio a septiembre el agua cae a 9–11 °C y exige un 4/3 mm térmico tope de gama o un 5/4 mm con capucha, escarpines de 5 mm, guantes de 2–3 mm y protección auditiva con <a href=\"/tapones-oidos-surf-surfears/\">tapones SurfEars</a>."
+      ]
+    },
+    {
+      "id": "tablas-para-atlantico-sur",
+      "heading": "Qué Tablas Funcionan Mejor en Mar del Plata y Chapa",
+      "level": 2,
+      "paragraphs": [
+        "Las olas del Atlántico Sur suelen ser algo más blandas y de periodo medio (9 a 13 segundos) que las del Pacífico, salvo en sudestadas fuertes. Por eso, un shortboard con un par de litros extra, un fish híbrido o un mid-length te permitirán coger muchas más olas que una tabla excesivamente estrecha y rockerizada.",
+        "En verano, cuando el mar baja de tamaño en Playa Grande o Waikiki, tener un longboard o un softboard largo en el coche garantiza diversión casi todos los días."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Traje Comprar Si Solo Vas a Tener Uno en Mar del Plata",
+    "paragraphs": [
+      "Si vives en la costa o planeas surfear la mayor parte del año con un solo presupuesto, un buen 4/3 mm Chest Zip con costuras GBS y forro térmico en el torso cubre de marzo a diciembre, añadiendo capucha suelta y escarpines en los meses más duros.",
+      "No escatimes en parafina adecuada a la estación: Cold Water para invierno (9–14 °C) y Cool/Warm para verano (18–21 °C), ya que la cera de verano se vuelve una piedra resbaladiza en julio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor época para aprender a surfear en Mar del Plata?",
+      "answer": "Entre diciembre y marzo el agua está agradable (19–21 °C), los días son largos y las olas en Varese, Waikiki o Playa Grande suelen ser más suaves."
+    },
+    {
+      "question": "¿Hace falta usar guantes y capucha en invierno en Chapadmalal?",
+      "answer": "Sí, entre junio y septiembre con agua a 9–11 °C y viento frío, unos escarpines de 5 mm, capucha y guantes finos de 2 mm son prácticamente indispensables para aguantar más de una hora."
+    },
+    {
+      "question": "¿Cómo es el fondo en los spots de Chapadmalal?",
+      "answer": "La mayoría combinan arena con plataformas de roca sedimentaria plana (tosca) que pueden quedar expuestas en marea baja, por lo que conviene observar el acceso antes de entrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

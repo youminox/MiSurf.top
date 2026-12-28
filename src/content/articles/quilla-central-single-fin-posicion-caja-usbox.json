@@ -1,0 +1,184 @@
+{
+  "id": 212,
+  "slug": "quilla-central-single-fin-posicion-caja-usbox",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "quillas-sistemas-surf",
+  "title": "Dónde Colocar la Quilla Single Fin en la Caja US Box",
+  "metaDescription": "Efecto exacto de adelantar o retrasar 2 cm la quilla central sobre el pivote, la estabilidad en noseriding y el drive en línea recta.",
+  "primaryKeyword": "posicion quilla single fin us box",
+  "secondaryKeywords": [
+    "posicion quilla single fin us box amazon",
+    "posicion quilla single fin us box espana",
+    "posicion quilla single fin us box latinoamerica",
+    "guia practica posicion quilla single fin us box"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"posicion quilla single fin us box\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Configuración de Quillas y Cajetines",
+    "skillLevel": "Intermedio a Avanzado",
+    "waveOrTempRange": "Longboards, Mid-Lengths y Single Fins",
+    "systemOrMaterial": "Cajetín US Box (10 pulgadas) y Tornillo Sin Herramientas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mover la quilla central apenas dos centímetros dentro de una caja US Box cambia por completo el carácter de un longboard o mid-length. Adelantar la quilla hacia el nose acorta el radio de giro y facilita los cambios de dirección desde el centro de la tabla; retrasarla hacia el tail aporta mayor agarre direccional, estabilidad para caminar al nose y control en olas más grandes y rápidas.",
+  "comparisonTable": {
+    "caption": "Efecto exacto según la posición de la quilla single fin en el cajetín US Box",
+    "headers": [
+      "Posición en la caja US Box",
+      "Comportamiento en giro",
+      "Estabilidad y noseriding",
+      "Condición de ola recomendada"
+    ],
+    "rows": [
+      [
+        "Adelantada (tercio delantero)",
+        "Más suelta, pivota rápido y gira con menos esfuerzo",
+        "Menor retención en línea recta; cola más viva",
+        "Olas pequeñas, lentas o días en los que buscas maniobrabilidad"
+      ],
+      [
+        "Centrada (punto neutro)",
+        "Equilibrio entre arco fluido y respuesta predecible",
+        "Sujeción correcta tanto en trim como en giros amplios",
+        "Uso diario todoterreno en mid-lengths y longboards"
+      ],
+      [
+        "Retrasada (tercio trasero)",
+        "Giros más largos y con mayor resistencia al derrape",
+        "Máximo agarre en la pared y estabilidad para noseriding",
+        "Olas con fuerza, paredes rápidas o sesiones de cross-stepping"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCS II Connect PG Single Fin",
+      "badge": "Single Fin Polivalente",
+      "bestFor": "Longboards y mid-lengths que buscan un punto medio entre giro fluido y agarre en línea",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Construcción Performance Glass con flexión progresiva en la punta",
+        "Sistema tool-less FCS II encajable en cajetines US Box estándar",
+        "Disponible en 7, 8, 9 y 10 pulgadas según eslora de la tabla"
+      ],
+      "pros": [
+        "Permite ajustar la posición en el agua sin destornillador",
+        "Plantilla neutra muy noble para entender cómo afecta mover la quilla"
+      ],
+      "cons": [
+        "No incluye placa metálica tradicional (usa sistema propio de clip)",
+        "Algo menos ancha de base que una quilla pivot clásica de noseriding"
+      ],
+      "analysis": "La FCS II Connect es una quilla central ideal para experimentar con la posición en la caja US Box porque su mecanismo sin tornillos permite deslizarla unos centímetros en la misma orilla entre ola y ola. Su plantilla neutra responde con fidelidad a cada ajuste: adelantada vuelve vivo un mid-length, y retrasada aporta el aplomo necesario en paredes más rápidas.",
+      "queryES": "FCS II Connect PG quilla single fin",
+      "queryUS": "FCS II Connect PG single fin"
+    },
+    {
+      "name": "Tornillo y Placa Sin Herramientas US Box",
+      "badge": "Accesorio Imprescindible",
+      "bestFor": "Ajustar cualquier quilla single fin clásica en la playa sin llevar destornillador",
+      "priceRange": "10–15 € / $",
+      "keySpecs": [
+        "Acero inoxidable marino 316 resistente a la corrosión por salitre",
+        "Cabeza moleteada con junta tórica de goma anti-aflojamiento",
+        "Compatible con el 99 % de cajas US Box de longboard y SUP"
+      ],
+      "pros": [
+        "Permite mover la quilla 2 cm en segundos antes de entrar al pico",
+        "La junta de goma evita que la vibración afloje el tornillo"
+      ],
+      "cons": [
+        "Conviene comprobar el apriete con la mano cada dos o tres sesiones",
+        "Si pierdes la plaquita rectangular dentro del cajetín sin quilla, se sale"
+      ],
+      "analysis": "Cambiar la posición de la quilla es el ajuste gratuito más potente que tienes en un single fin, pero si usas el tornillo clásico de estrella acabarás dejándola siempre en el mismo sitio por pereza. Un tornillo de apriete manual con junta tórica cuesta muy poco y te permite probar tres posiciones distintas en la misma mañana.",
+      "queryES": "tornillo sin herramientas quilla longboard US box",
+      "queryUS": "toolless surfboard fin screw and plate US box"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-la-caja-us-box",
+      "heading": "Por qué la caja US Box mide 10 pulgadas de largo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los cajetines laterales <a href=\"/fcs-ii-vs-futures-sistema-quillas/\">FCS II o Futures</a>, que fijan la quilla en una posición única, el cajetín central US Box ofrece una ranura longitudinal de unos 25 cm para que puedas adelantar o retrasar la quilla según la ola del día.",
+        "Al desplazar la base de la quilla cambias la distancia entre el centro de presión hidrodinámico y la cola de la tabla. Incluso un ajuste de 1,5 a 2 centímetros altera la palanca que ejerces con tu pie trasero al iniciar un giro."
+      ],
+      "bullets": [
+        "Cuanto más cerca del tail esté la quilla, mayor es la retención en la pared.",
+        "Cuanto más adelantada hacia el centro de la tabla, más fácil resulta pivotar.",
+        "En configuraciones 2+1 (central + dos laterales), la central suele ir algo más centrada."
+      ]
+    },
+    {
+      "id": "adelantar-la-quilla-para-giros-sueltos",
+      "heading": "Qué ocurre cuando adelantas la quilla hacia el nose",
+      "level": 2,
+      "paragraphs": [
+        "Llevar la quilla al tercio delantero de la caja US Box acorta la distancia entre tu pie trasero (cuando está sobre el tercio medio-trasero) y el punto de giro. La tabla se siente inmediatamente más ligera, responde más rápido al cambio de canto y exige menos fuerza para redirigirla en olas pequeñas o secciones blandas.",
+        "Es la posición favorita para mid-lengths en beach breaks veraniegos o para longboards de estilo performance cuando quieres enlazar giros cerrados en lugar de caminar hacia la punta."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si notas que tu longboard o mid-length se siente pesado y te cuesta meterlo en el giro, adelanta la quilla 2 cm antes de pensar en comprar una quilla más pequeña."
+      }
+    },
+    {
+      "id": "retrasar-la-quilla-para-noseriding-y-velocidad",
+      "heading": "Qué ganas al retrasar la quilla hacia la cola",
+      "level": 2,
+      "paragraphs": [
+        "Cuando empujas la quilla hacia el extremo trasero de la caja, anclas la cola dentro de la pared de la ola. Esto genera dos efectos inmediatos: mayor estabilidad en línea recta (drive) y una retención superior cuando caminas hacia el nose en un longboard, ya que el agua que fluye sobre el tail mantiene la tabla pegada a la ola.",
+        "También es el ajuste obligatorio cuando el mar sube de tamaño y la ola empuja con fuerza: evita que la cola derrape (spin-out) en bajadas rápidas o en secciones huecas."
+      ]
+    },
+    {
+      "id": "tamano-de-quilla-y-ajuste-paso-a-paso",
+      "heading": "Altura recomendada de la quilla y método de ajuste en 3 baños",
+      "level": 2,
+      "paragraphs": [
+        "Como referencia orientativa en single fins puros, suele elegirse una pulgada de altura de quilla por cada pie de eslora de la tabla (por ejemplo, 9 pulgadas para un 9'0, o 7 a 7,5 pulgadas para un mid-length 7'2). Si usas estabilizadores laterales (2+1), baja la central entre 1 y 2 pulgadas.",
+        "Para encontrar tu punto dulce, empieza con la quilla exactamente en el centro de la caja US Box durante un baño. En el siguiente, muévela 2 cm hacia atrás; en el tercero, 2 cm hacia delante del centro. Si además surfeas tablas cortas con thruster, puedes comparar sensaciones en nuestra guía de <a href=\"/mejores-quillas-surf-fcs-futures/\">mejores quillas FCS y Futures</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para no perder tiempo en el parking",
+    "paragraphs": [
+      "Lleva siempre un tornillo sin herramientas en el cajetín US Box: te permite adaptar el comportamiento de la misma tabla en treinta segundos sin cambiar de quilla. Adelanta si la ola es pequeña y lenta; retrasa si la ola tiene pared, fuerza o vas a buscar el nose."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto espacio debo mover la quilla para notar diferencia?",
+      "answer": "Con desplazarla entre 1,5 y 2 centímetros ya percibirás un cambio claro en la soltura del giro o en el agarre de la cola. No hace falta llevarla de un extremo absoluto al otro de golpe."
+    },
+    {
+      "question": "¿Puedo poner la quilla justo pegada al borde trasero de la caja?",
+      "answer": "Puedes acercarla al final de la ranura si buscas máximo agarre en olas grandes o noseriding clásico, pero deja siempre unos milímetros para que la placa metálica asiente plana dentro del raíl."
+    },
+    {
+      "question": "¿Qué pasa si monto una quilla FCS II Connect en una caja US Box vieja?",
+      "answer": "Funciona perfectamente en la mayoría de cajas US Box estándar gracias a su cilindro frontal y pestaña trasera de clic, aunque si el cajetín está muy gastado o ancho conviene añadir un tornillo de seguridad tradicional."
+    }
+  ],
+  "relatedSlugs": [
+    "fcs-ii-performer-thruster",
+    "mejores-quillas-surf-fcs-futures",
+    "fcs-ii-accelerator-pc",
+    "fcs-ii-vs-futures-sistema-quillas"
+  ]
+}

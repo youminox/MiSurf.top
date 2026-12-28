@@ -1,0 +1,201 @@
+{
+  "id": 80,
+  "slug": "regular-o-goofy-como-saber-pie-delantero-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablas-softboards-surfskate",
+  "title": "Regular o Goofy en Surf: 4 Pruebas Infalibles para Saberlo",
+  "metaDescription": "Descubre cuál es tu pie delantero natural antes de colocar el invento o aprender el take-off y cómo entrenar tanto frontside como backside.",
+  "primaryKeyword": "regular o goofy surf como saber",
+  "secondaryKeywords": [
+    "regular o goofy surf como saber amazon",
+    "regular o goofy surf como saber espana",
+    "regular o goofy surf como saber latinoamerica",
+    "guia practica regular o goofy surf como saber"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"regular o goofy surf como saber\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Postura y Biomecánica en Surf",
+    "skillLevel": "Principiantes",
+    "waveOrTempRange": "Antes de colocar el invento y aprender el take-off",
+    "systemOrMaterial": "Regular (pie izquierdo delante) vs Goofy (pie derecho delante)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En surf eres Regular si colocas el pie izquierdo delante y el derecho atrás, y eres Goofy si colocas el pie derecho delante y el izquierdo atrás. Para descubrir tu postura natural antes de entrar al agua, haz la prueba del deslizamiento en calcetines sobre suelo liso o la del paso reflejo tras un empujón suave desde atrás: el pie que adelantas instintivamente para frenar es casi siempre tu pie delantero.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre postura Regular y Goofy en el surf",
+    "headers": [
+      "Concepto",
+      "Surfista Regular",
+      "Surfista Goofy"
+    ],
+    "rows": [
+      [
+        "Pie delantero (sobre el centro de la tabla)",
+        "Pie izquierdo",
+        "Pie derecho"
+      ],
+      [
+        "Pie trasero (sobre el tail / grip)",
+        "Pie derecho",
+        "Pie izquierdo"
+      ],
+      [
+        "Tobillo donde va el invento (leash)",
+        "Tobillo derecho",
+        "Tobillo izquierdo"
+      ],
+      [
+        "Olas Frontside (de cara a la pared)",
+        "Olas de derechas",
+        "Olas de izquierdas"
+      ],
+      [
+        "Olas Backside (de espaldas a la pared)",
+        "Olas de izquierdas",
+        "Olas de derechas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YOW Surfskate Meraki / Carver C7",
+      "badge": "Entrenamiento en Tierra",
+      "bestFor": "Afianzar tu postura Regular o Goofy y mecanizar giros frontside y backside fuera del agua",
+      "category": "Surfskate de Entrenamiento",
+      "priceRange": "240–310 € / $",
+      "keySpecs": [
+        "Eje delantero articulado de giro fluido que replica el bottom turn de surf",
+        "Distancia entre ejes (wheelbase) de 17\" a 19\" según estatura",
+        "Ruedas de uretano blando (78A–82A) con gran agarre en asfalto",
+        "Lija de alta tracción para practicar cambios de peso"
+      ],
+      "pros": [
+        "Te permite descubrir en 5 minutos con qué pie te sientes más seguro delante",
+        "Entrena la rotación de hombros y caderas para olas de espaldas (backside)",
+        "Aprovecha los días sin olas manteniendo el equilibrio activo"
+      ],
+      "cons": [
+        "Requiere casco y protecciones los primeros días si nunca has patinado",
+        "Inversión alta frente a un skate convencional"
+      ],
+      "analysis": "Subirse a un buen surfskate como un YOW o un Carver es la prueba definitiva en tierra para confirmar si eres Regular o Goofy y, sobre todo, para trabajar la coordinación de mirada y hombros antes de entrar al mar.",
+      "queryES": "YOW Surfskate Meraki",
+      "queryUS": "Carver Surfskate C7"
+    },
+    {
+      "name": "Catch Surf Odysea Log 7'0\" / 8'0\"",
+      "badge": "Primera Tabla Estable",
+      "bestFor": "Principiantes consolidando el take-off sin perder estabilidad al colocar los pies",
+      "category": "Softboard de Iniciación",
+      "priceRange": "395–460 € / $",
+      "keySpecs": [
+        "Volumen generoso (72–86 litros) para un take-off calmado y estable",
+        "Triple alma de madera de arce para evitar flexión excesiva",
+        "Cubierta blanda segura para aprender sin miedo a golpes",
+        "Configuración thruster de quillas blandas desmontables"
+      ],
+      "pros": [
+        "Perdona errores al colocar el pie delantero ligeramente descentrado",
+        "Facilita coger muchas más espumas por sesión para automatizar la postura",
+        "Durabilidad excelente durante toda la etapa de aprendizaje"
+      ],
+      "cons": [
+        "Requiere baca o coche amplio para transportarla",
+        "Necesita parafina en la cubierta EVA para no resbalar"
+      ],
+      "analysis": "Una vez sabes si eres Regular o Goofy, la <a href=\"/catch-surf-odysea-log/\">Catch Surf Odysea Log</a> te da la plataforma estable necesaria para repetir decenas de puestas en pie por baño hasta que tus pies aterricen solos en su sitio.",
+      "queryES": "Catch Surf Odysea Log 7 0",
+      "queryUS": "Catch Surf Odysea Log 7ft"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-regular-y-goofy",
+      "heading": "Qué significa ser Regular o Goofy (y por qué no importa tu mano dominante)",
+      "level": 2,
+      "paragraphs": [
+        "En surf, skate y snowboard solo existen dos posturas naturales: Regular (pie izquierdo delante, pie derecho atrás) y Goofy (pie derecho delante, pie izquierdo atrás). Aproximadamente el 65–70 % de los surfistas son Regular, aunque la cifra varía mucho y no guarda relación fija con ser diestro o zurdo.",
+        "De hecho, es muy frecuente encontrar personas diestras de mano y pie para chutar un balón que son Goofy sobre la tabla, y viceversa. Por eso no debes adivinarlo por si escribes con la derecha: tienes que probar tu equilibrio reflejo."
+      ]
+    },
+    {
+      "id": "cuatro-pruebas-infalibles",
+      "heading": "Las 4 pruebas infalibles en casa para saber tu postura antes de entrar al agua",
+      "level": 2,
+      "paragraphs": [
+        "Realiza estas cuatro pruebas sencillas sin pensarlo demasiado; el objetivo es captar la respuesta instintiva de tu sistema nervioso:"
+      ],
+      "bullets": [
+        "1. La prueba del deslizamiento en calcetines: coge carrerilla en el pasillo de casa con calcetines sobre suelo liso y deslízate de lado como si surfearas. El pie que colocas delante de forma natural es tu pie delantero.",
+        "2. La prueba del empujón suave (la más fiable): ponte de pie relajado con los pies juntos y los ojos cerrados. Pide a un amigo que te dé un empujón muy suave en la espalda entre los omóplatos. El pie que lanzas hacia delante por puro reflejo para no caer suele ser tu pie delantero.",
+        "3. La prueba del primer escalón: sube corriendo un tramo de escaleras o salta a la pata coja para impulsarte. Muchos surfistas usan la pierna más potente atrás para impulsar y la de equilibrio delante, aunque conviene cruzar este dato con las pruebas 1 y 2.",
+        "4. La prueba del skate o patinete: si alguna vez has montado en monopatín o patinete, el pie que apoyas fijo sobre la tabla mientras te impulsas con el otro suele coincidir con tu pie delantero en surf."
+      ],
+      "callout": {
+        "label": "Dónde poner el Invento",
+        "text": "El invento (leash) se ata SIEMPRE en el tobillo del pie TRASERO: tobillo derecho si eres Regular, tobillo izquierdo si eres Goofy. Así queda detrás de ti y no te tropiezas con él al levantarte."
+      }
+    },
+    {
+      "id": "frontside-vs-backside",
+      "heading": "Frontside vs Backside: cómo afecta tu postura a las olas de derechas e izquierdas",
+      "level": 2,
+      "paragraphs": [
+        "Saber si eres Regular o Goofy también define de qué lado miras la ola al surfear. Cuando la pared de la ola rompe de tal forma que la miras de frente (con el pecho hacia la pared), estás surfeando de cara o Frontside: para un Regular son las olas de derechas (visto desde el agua mirando a la playa, la ola abre hacia tu izquierda), y para un Goofy son las olas de izquierdas.",
+        "Cuando la ola abre hacia el otro lado y quedas de espaldas a la pared, surfeas de Backside. Al principio casi todo el mundo se siente más cómodo de Frontside, pero entrenar ambos lados desde el primer mes con una buena tabla de iniciación (consulta nuestras <a href=\"/mejores-tablas-surf-principiantes/\">mejores tablas para principiantes</a>) evita vicios técnicos difíciles de corregir después."
+      ]
+    },
+    {
+      "id": "entrenamiento-en-tierra-y-errores",
+      "heading": "Errores comunes en el take-off y cómo afianzar tu postura",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes dudan de su postura porque en los primeros baños intentan levantarse dando un salto torpe o apoyando las rodillas primero, y cada vez cae un pie distinto delante. La clave está en practicar el movimiento limpio de pop-up en el suelo de casa sobre una esterilla: manos a la altura del pecho, mirada al frente y aterrizaje directo de ambos pies a la vez.",
+        "Si además quieres acelerar tu memoria muscular los días sin mar, subirte a uno de los <a href=\"/mejores-surfskates-entrenar-surf/\">mejores surfskates para entrenar surf</a> o probar una tabla divertida y estable como la <a href=\"/catch-surf-odysea-skipper/\">Catch Surf Odysea Skipper</a> cuando ya domines la espuma te dará una soltura enorme."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hacer si todavía dudas en tus tres primeros baños",
+    "paragraphs": [
+      "Si en las pruebas de casa obtienes resultados mixtos (por ejemplo, pie izquierdo delante en el deslizamiento pero derecho en el empujón), dedica tu primer baño en espumas suaves a probar 15 minutos con cada pie y quédate con aquel con el que te sientas más estable al agacharte y mirar hacia la orilla.",
+      "Una vez elegido, mantén ese pie durante al menos diez baños seguidos antes de juzgarlo, para que tu cuerpo automatice el movimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si soy diestro de mano y pie, soy automáticamente Regular?",
+      "answer": "No necesariamente. Hay muchísimos surfistas diestros que son Goofy (pie derecho delante) porque su pierna izquierda aporta más empuje o porque su equilibrio lateral natural prefiere el lado derecho al frente."
+    },
+    {
+      "question": "¿Qué pasa si me pongo el invento en el pie delantero por error?",
+      "answer": "Al ponerte de pie en el take-off, la cuerda del invento quedará justo entre tus dos piernas o delante de tus dedos, aumentando mucho el riesgo de enredarte y caerte."
+    },
+    {
+      "question": "¿Puedo aprender a surfear con los dos pies delante (switch)?",
+      "answer": "Es posible, pero poco práctico al principio. Aprender el take-off y los giros requiere automatizar miles de repeticiones en una sola postura natural. Solo algunos surfistas avanzados entrenan el switch como recurso puntual."
+    },
+    {
+      "question": "¿Influye ser Regular o Goofy al comprar mi primera tabla de surf?",
+      "answer": "No influye en absoluto en la tabla: todas las tablas de iniciación, evolutivas y shortboards estándar son simétricas entre su canto izquierdo y derecho."
+    }
+  ],
+  "relatedSlugs": [
+    "catch-surf-odysea-log",
+    "mejores-surfskates-entrenar-surf",
+    "mejores-tablas-surf-principiantes",
+    "catch-surf-odysea-skipper"
+  ]
+}

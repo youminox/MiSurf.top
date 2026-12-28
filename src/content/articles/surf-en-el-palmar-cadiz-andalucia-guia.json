@@ -1,0 +1,197 @@
+{
+  "id": 250,
+  "slug": "surf-en-el-palmar-cadiz-andalucia-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-mareas-salud-destinos",
+  "title": "Surf en El Palmar y Cádiz: Temporada de Olas, Viento y Equipo",
+  "metaDescription": "Cuándo llega el mejor swell atlántico a Andalucía, cómo esquivar el viento de levante y qué neopreno llevar de octubre a mayo.",
+  "primaryKeyword": "surf en el palmar cadiz",
+  "secondaryKeywords": [
+    "surf en el palmar cadiz amazon",
+    "surf en el palmar cadiz espana",
+    "surf en el palmar cadiz latinoamerica",
+    "guia practica surf en el palmar cadiz"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"surf en el palmar cadiz\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Casio G-Shock G-Lide GBX-100",
+    "SurfEars 3.0 Tapones Surf"
+  ],
+  "surfSpecBadge": {
+    "category": "Guía de Spot · El Palmar (Cádiz)",
+    "skillLevel": "Todos los niveles (Iniciación a Avanzado)",
+    "waveOrTempRange": "Agua de 15 °C (invierno) a 22 °C (verano) · Swell W/NW",
+    "systemOrMaterial": "Neopreno 3/2 mm casi todo el año · 4/3 mm dic–marzo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor temporada de surf en El Palmar (Vejer de la Frontera, Cádiz) va de octubre a abril, cuando las borrascas del Atlántico envían marejadas limpias del oeste y noroeste (W/NW) y el viento de levante suave (E/NE) actúa como offshore ordenando picos tuberos sobre sus bancos de arena. En invierno basta un neopreno 4/3 mm (o 3/2 mm en días soleados de otoño/primavera), siendo clave vigilar la intensidad del levante y las mareas medias.",
+  "comparisonTable": {
+    "caption": "Guía estacional de condiciones, viento y equipo para surfear en El Palmar (Cádiz)",
+    "headers": [
+      "Época del Año",
+      "Consistencia de Olas",
+      "Temperatura Agua",
+      "Neopreno Recomendado",
+      "Tabla Ideal"
+    ],
+    "rows": [
+      [
+        "Octubre – Noviembre",
+        "Alta · Swells W/NW limpios",
+        "18–20 °C",
+        "3/2 mm largo",
+        "Shortboard diario, fish o evolutiva"
+      ],
+      [
+        "Diciembre – Marzo",
+        "Muy alta · Días potentes (1–2,5 m)",
+        "15–16 °C",
+        "4/3 mm (sin escarpines salvo días muy fríos)",
+        "Shortboard performance o step-up ligero"
+      ],
+      [
+        "Abril – Mayo",
+        "Media-alta · Sesiones divertidas",
+        "16–18 °C",
+        "3/2 mm o 4/3 mm ligero",
+        "Fish, mid-length o shortboard con volumen"
+      ],
+      [
+        "Junio – Septiembre",
+        "Baja (muchos días plato o 0,5 m)",
+        "20–22 °C",
+        "Bañador / Licra o 2 mm corto",
+        "Longboard o softboard de gran volumen"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio G-Shock G-Lide GBX-100",
+      "badge": "Control de Marea en Picos de Arena",
+      "bestFor": "Aprovechar las ventanas de marea media-baja en El Palmar, Los Caños o Conil",
+      "priceRange": "135–165 € / $",
+      "keySpecs": [
+        "Gráfico de mareas con alta precisión y horas de salida/puesta de sol",
+        "Pantalla MIP legible bajo el sol intenso de Andalucía",
+        "Resistencia 200 m y pila de 2 años",
+        "Correa cómoda de uretano blando"
+      ],
+      "pros": [
+        "En El Palmar la calidad del banco cambia rápido entre bajamar y pleamar; te permite entrar en la hora exacta",
+        "Legible incluso al mediodía con reflejos muy fuertes en el agua",
+        "Resistente a arena fina y salitre"
+      ],
+      "cons": [
+        "No mide velocidad ni distancia GPS",
+        "Requiere configurar la estación de Cádiz/Tarifa desde la app al inicio"
+      ],
+      "analysis": "En una playa tan extensa y expuesta al sol como El Palmar, controlar cuándo sube la marea y a qué hora cae el sol es fundamental para no perder el mejor baño del día. El Casio G-Shock GBX-100 resiste la arena y el sol andaluz sin fallar.",
+      "queryES": "casio g-shock gbx-100 surf",
+      "queryUS": "casio g-shock gbx-100 tide watch"
+    },
+    {
+      "name": "SurfEars 3.0 Tapones de Oídos para Surf",
+      "badge": "Protección Contra el Levante",
+      "bestFor": "Evitar irritaciones y enfriamiento del oído cuando sopla viento de levante o poniente racheado",
+      "priceRange": "48–58 € / $",
+      "keySpecs": [
+        "Malla acústica permeable al sonido y bloqueante al agua y viento",
+        "Cordón de seguridad desmontable",
+        "Varios tamaños de ajuste ergonómico",
+        "Estuche rígido de transporte"
+      ],
+      "pros": [
+        "Protege el oído del viento fuerte de levante sin aislarte del entorno",
+        "Cómodos para sesiones de dos horas",
+        "Fáciles de limpiar tras salir de la arena"
+      ],
+      "cons": [
+        "Precio superior a tapones de cera o silicona básica",
+        "Conviene guardarlos en su estuche para no perderlos en la arena"
+      ],
+      "analysis": "Aunque el agua de Cádiz es más templada que la del Cantábrico, el viento racheado de levante o poniente enfriando el oído húmedo sigue siendo molesto y perjudicial a medio plazo. Los SurfEars 3.0 te permiten surfear cómodo oyendo todo lo que pasa en el pico.",
+      "queryES": "surfears 3.0 tapones surf",
+      "queryUS": "surfears 3.0 surf ear plugs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-los-bancos-de-el-palmar",
+      "heading": "Por qué El Palmar es el imán de olas del sur de España",
+      "level": 2,
+      "paragraphs": [
+        "Situada entre Conil de la Frontera y Los Caños de Meca, la playa de El Palmar cuenta con más de cuatro kilómetros de arenal recto abierto directamente al Atlántico. A diferencia de otros puntos más resguardados del golfo de Cádiz, aquí entran con fuerza tanto los swells puros del oeste (W) como los del noroeste (NW) que rodean el cabo de San Vicente.",
+        "Sus fondos de arena forman múltiples picos de derechas e izquierdas a lo largo de la costa (desde la zona de la Torre Nueva hasta las escuelas del centro). Funciona especialmente bien desde marea baja subiendo hasta media marea; con pleamar viva la ola suele volverse más lenta o cerrar cerca de la orilla."
+      ]
+    },
+    {
+      "id": "el-factor-viento-levante-vs-poniente",
+      "heading": "Levante vs Poniente: cómo leer el parte antes de viajar a Cádiz",
+      "level": 2,
+      "paragraphs": [
+        "En Cádiz el viento lo decide todo. El viento de levante (E / ESE) sopla de tierra hacia el mar (offshore) en El Palmar: cuando es suave o moderado (5 a 15 nudos), limpia las paredes y crea tubos preciosos. Sin embargo, cuando el levante supera los 20–25 nudos, aplana las olas pequeñas, levanta nubes de arena en la playa y dificulta remar la bajada contra ráfagas.",
+        "El poniente (W / NW) sopla de mar a tierra (onshore) y desordena rápidamente los picos. Antes de hacer kilómetros en coche, revisa en nuestra guía sobre <a href=\"/como-leer-windguru-partes-olas-surf/\">cómo leer Windguru y partes de olas</a> la dirección exacta del viento y el periodo del swell (por encima de 11–12 segundos El Palmar mejora muchísimo). Si hay levante fuerte en El Palmar, muchas veces Los Caños de Meca queda más protegido o viceversa."
+      ],
+      "callout": {
+        "label": "Alternativa de Invierno",
+        "text": "En días de marejada grande del oeste con viento sur o poniente fuerte, los picos cercanos de Roche o ciertas zonas de Conil ofrecen algo más de abrigo que el centro abierto de El Palmar."
+      }
+    },
+    {
+      "id": "corrientes-y-afluencia-en-el-pico",
+      "heading": "Corrientes laterales y etiqueta en fines de semana",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el swell supera el metro y medio en El Palmar, se forman corrientes de retorno claras entre los bancos de arena y una deriva lateral constante paralela a la orilla. Mantén siempre referencias visuales en tierra (chiringuitos, casas o la torre) para no acabar cientos de metros lejos de tu punto de entrada, y repasa <a href=\"/como-salir-corriente-resaca-rip-current-surf/\">cómo salir de una corriente de resaca</a> si alguna vez te cuesta volver.",
+        "Al ser la meca del surf andaluz, los fines de semana con buen parte hay mucha gente en el agua. Afortunadamente, caminar 10 minutos por la arena hacia el norte o hacia el sur suele recompensarte con picos mucho más vacíos."
+      ]
+    },
+    {
+      "id": "que-neopreno-y-accesorios-llevar",
+      "heading": "Qué neopreno y accesorios meter en la maleta según el mes",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de Cádiz frente al norte peninsular es su temperatura agradable. De mayo a octubre el agua oscila entre 18 °C y 22 °C, por lo que un 3/2 mm (o bañador y licra en julio-agosto) es más que suficiente. De diciembre a marzo el agua baja a unos 15–16 °C: un buen 4/3 mm es ideal, y rara vez hacen falta escarpines.",
+        "Para clavar los baños al amanecer o antes de que suba demasiado la marea, consulta alguno de los <a href=\"/mejores-relojes-mareas-surf/\">mejores relojes de mareas para surf</a> y protege tus oídos del viento con unos <a href=\"/tapones-oidos-surf-surfears/\">tapones de surf SurfEars</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tabla llevar en tu viaje a El Palmar",
+    "paragraphs": [
+      "En otoño e invierno, lleva tu shortboard diario o un fish rápido para aprovechar las paredes limpias con levante suave. Si viajas entre mayo y septiembre, no olvides meter un longboard o un softboard con volumen en la baca: en verano las olas suelen ser pequeñas y agradecerás cada litro extra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hay olas en El Palmar en julio y agosto?",
+      "answer": "En verano la consistencia baja mucho y hay bastantes semanas de mar plato o viento fuerte de levante. Aun así, entran pequeños swells de fondo de 0,5 m ideales para iniciación con tabla grande o longboard."
+    },
+    {
+      "question": "¿Necesito escarpines para surfear en Cádiz en invierno?",
+      "answer": "Por lo general no. El agua rara vez baja de 15 °C y casi todos los surfistas van descalzos todo el año con un traje 4/3 mm (o 3/2 mm los días más cálidos)."
+    },
+    {
+      "question": "¿Cuál es la mejor marea para surfear en El Palmar?",
+      "answer": "Normalmente de marea baja a media marea subiendo, aunque al ser bancos de arena móviles siempre conviene observar el pico antes de entrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-mareas-surf",
+    "tapones-oidos-surf-surfears",
+    "como-leer-windguru-partes-olas-surf",
+    "como-salir-corriente-resaca-rip-current-surf"
+  ]
+}

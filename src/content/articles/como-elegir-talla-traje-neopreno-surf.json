@@ -1,0 +1,198 @@
+{
+  "id": 47,
+  "slug": "como-elegir-talla-traje-neopreno-surf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-neopreno-termicos",
+  "title": "Cómo Acertar tu Talla de Neopreno (MT, LS, XLS) Sin Probarlo",
+  "metaDescription": "Guía práctica para medir altura, peso y pecho, entender las tallas Tall y Short de las marcas de surf y evitar bolsas de agua en la espalda.",
+  "primaryKeyword": "como elegir talla neopreno surf",
+  "secondaryKeywords": [
+    "como elegir talla neopreno surf amazon",
+    "como elegir talla neopreno surf espana",
+    "como elegir talla neopreno surf latinoamerica",
+    "guia practica como elegir talla neopreno surf"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa centrada en \"como elegir talla neopreno surf\" con guía práctica paso a paso, datos técnicos y recomendación contextual de equipo.",
+  "amazonBrandsModels": [],
+  "surfSpecBadge": {
+    "category": "Guía de Tallaje Térmico",
+    "skillLevel": "Todos los niveles",
+    "waveOrTempRange": "Trajes 2 mm, 3/2 mm, 4/3 mm y 5/4 mm",
+    "systemOrMaterial": "Neopreno Limestone / Yamamoto (Tallas S, M, L, MT, LS)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1286,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar tu talla de neopreno sin probarlo, tómate tres medidas reales (altura, peso y contorno de pecho) y compáralas con la tabla oficial de esa marca concreta, dando prioridad al peso y al pecho sobre la altura. Las letras T (Tall, más largo) y S (Short, más corto y ancho) permiten ajustar proporciones como MT o LS para evitar bolsas de agua en la espalda.",
+  "comparisonTable": {
+    "caption": "Guía orientativa de tallas masculinas estándar, Tall (T) y Short (S) en marcas principales (O'Neill, Rip Curl, Billabong)",
+    "headers": [
+      "Talla",
+      "Altura aprox.",
+      "Peso aprox.",
+      "Perfil corporal típico"
+    ],
+    "rows": [
+      [
+        "S (Small)",
+        "1,70 – 1,75 m",
+        "61 – 68 kg",
+        "Complexión ligera y estatura media-baja"
+      ],
+      [
+        "ST (Small Tall)",
+        "1,77 – 1,83 m",
+        "63 – 70 kg",
+        "Alto y delgado (brazos y piernas largas)"
+      ],
+      [
+        "M (Medium)",
+        "1,75 – 1,80 m",
+        "68 – 77 kg",
+        "Complexión estándar equilibrada"
+      ],
+      [
+        "MT (Medium Tall)",
+        "1,82 – 1,88 m",
+        "70 – 79 kg",
+        "Alto con torso fino"
+      ],
+      [
+        "MS (Medium Short)",
+        "1,68 – 1,74 m",
+        "70 – 78 kg",
+        "Estatura media-baja y espalda/pecho ancho"
+      ],
+      [
+        "L (Large)",
+        "1,80 – 1,85 m",
+        "77 – 86 kg",
+        "Complexión media-grande"
+      ],
+      [
+        "LS (Large Short)",
+        "1,73 – 1,79 m",
+        "79 – 88 kg",
+        "Ancho de hombros/pecho y estatura media"
+      ],
+      [
+        "XL (Extra Large)",
+        "1,83 – 1,90 m",
+        "86 – 95 kg",
+        "Complexión grande y alta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "O'Neill Hyperfreak 4/3mm+ Chest Zip",
+      "badge": "Máxima Elasticidad de Ajuste",
+      "bestFor": "Surfistas con complexión intermedia que buscan un traje ultraligero que perdone pequeñas diferencias de tallaje sin oprimir los hombros",
+      "category": "Traje Neopreno 4/3 mm",
+      "priceRange": "280–340 € / $",
+      "keySpecs": [
+        "Neopreno TechnoButter 3 y TB3X de altísima elongación",
+        "Cremallera frontal Chest Zip con sellado mínimo de costuras",
+        "Disponible en tallaje completo incluyendo ST, MT, LT y LS",
+        "Grosor 4/3+ mm (4,5 mm en torso y 3,5 mm en brazos)"
+      ],
+      "pros": [
+        "Su elasticidad extrema reduce la fatiga al remar y facilita el ajuste en pecho",
+        "Tallaje muy amplio con variantes Tall y Short bien diferenciadas",
+        "Secado rápido gracias a su forro interno hidrofóbico"
+      ],
+      "cons": [
+        "El neopreno tan blando requiere cuidado al tirar con las uñas al ponérselo",
+        "Menos cortaviento que los trajes con paneles de goma lisa (smoothskin)"
+      ],
+      "analysis": "El O'Neill Hyperfreak Chest Zip es uno de los trajes más agradecidos para comprar online porque su neopreno TechnoButter 3X se adapta al cuerpo sin crear puntos de presión dolorosos en axilas ni cuello. Si dudas entre dos tallas, su elasticidad permite ceñir hacia la talla inferior sin perder movilidad de remada. Puedes ver más detalles técnicos en nuestra reseña del <a href=\"/oneill-hyperfreak-chest-zip/\">O'Neill Hyperfreak Chest Zip</a>.",
+      "queryES": "ONeill Hyperfreak 4 3 chest zip neopreno",
+      "queryUS": "ONeill Hyperfreak 4 3 chest zip wetsuit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-tomarte-las-medidas-sin-errores",
+      "heading": "Las cuatro medidas que importan (y por qué el peso manda más que la altura)",
+      "level": 2,
+      "paragraphs": [
+        "Un traje de neopreno funciona atrapando una finísima lámina de agua entre el traje y tu piel que tu propio cuerpo calienta en segundos. Si el traje queda holgado en la zona lumbar o bajo las axilas, esa agua entra y sale continuamente en cada ola y pasarás frío aunque lleves un 5/4 mm de gama alta.",
+        "Antes de mirar cualquier tienda, pésate por la mañana y mídete con cinta métrica flexible tres contornos clave: pecho (por la parte más ancha bajo las axilas), cintura (a la altura del ombligo) y altura descalzo. Si tu altura dice talla L pero tu peso y pecho encajan en una M, haz caso al peso y al pecho: es mucho mejor que un traje quede dos centímetros corto en los tobillos (que se cubren con escarpines) a que haga bolsas de agua en la espalda."
+      ]
+    },
+    {
+      "id": "que-significan-las-tallas-tall-y-short",
+      "heading": "Descifrando el código de letras: qué son MT, LS, ST y XLS",
+      "level": 2,
+      "paragraphs": [
+        "Las marcas técnicas de surf añaden una segunda letra a la talla base (S, M, L, XL) para ajustar el patrón de piernas, mangas y torso sin modificar el ancho de pecho:",
+        "La letra T (Tall) añade entre 5 y 7 cm de longitud vertical respecto a la talla base manteniendo el mismo contorno de pecho; por ejemplo, una MT tiene el ancho de una M pero la altura de una L. La letra S (Short) recorta unos 5 cm de longitud vertical y suele dar un margen extra de comodidad en cintura y pecho respecto a la talla base: una LS equivale en volumen a una L pero pensada para personas de alrededor de 1,75 m."
+      ],
+      "bullets": [
+        "Talla T (ST, MT, LT): ideal si eres alto y delgado y los trajes normales te tiran de la entrepierna hacia abajo.",
+        "Talla S (MS, LS, XLS): perfecta si tienes hombros anchos, torso fuerte o estatura media-baja y las mangas normales te sobran.",
+        "En mujeres, las tallas suelen expresarse en números pares (4, 6, 8, 10, 12) con variantes S (Short) y T (Tall), como 6T o 8S."
+      ]
+    },
+    {
+      "id": "diferencias-reales-entre-marcas",
+      "heading": "Por qué no tallan igual O'Neill, Rip Curl, Billabong o Vissla",
+      "level": 2,
+      "paragraphs": [
+        "Nunca uses la tabla de tallas de una marca para comprar otra. Cada fabricante corta sus patrones con hormas distintas: históricamente, Rip Curl (como el <a href=\"/rip-curl-dawn-patrol-4-3/\">Rip Curl Dawn Patrol 4/3</a>) y Billabong presentan un corte ligeramente más ancho en hombros y pecho, mientras que O'Neill y Vissla suelen resultar algo más ceñidos en cintura y caderas.",
+        "Además, el propio grosor cambia la sensación: un 4/3 mm o un 5/4 mm nuevo siempre se siente mucho más apretado en seco que un 3/2 mm de la misma talla. Si dudas entre nuestros modelos analizados, revisa la comparativa de <a href=\"/mejores-trajes-neopreno-surf/\">mejores trajes de neopreno para surf</a> y la de <a href=\"/mejores-escarpines-neopreno-surf/\">mejores escarpines de neopreno</a>."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Seco",
+        "text": "Un neopreno nuevo debe quedarte ajustado en seco como una segunda piel firme, casi incómodo en el cuello los primeros cinco minutos. Una vez mojado en el agua, el material cede entre un 5 % y un 10 %."
+      }
+    },
+    {
+      "id": "como-saber-si-te-queda-bien-al-probartelo",
+      "heading": "Checklist en casa al recibir el paquete (antes de quitar las etiquetas)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando recibas el traje en casa, pruébatelo con calma en seco sin quitar ninguna etiqueta ni meterlo al agua. Haz tres movimientos de comprobación: levanta ambos brazos por encima de la cabeza simulando la brazada de remada, haz una sentadilla profunda y pásate la mano por la zona lumbar.",
+        "Si al levantar los brazos notas que el traje te estrangula la garganta o te aplasta los hombros hacia abajo, necesitas subir una talla o pasar a variante Tall. Si al ponerte recto puedes pellizcar más de dos centímetros de neopreno sobrante en la zona lumbar o detrás de las rodillas, el traje te queda grande y entrará agua fría."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-comprar-online",
+      "heading": "Tres errores típicos al elegir talla por internet",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es comprar una talla más grande «para ir cómodo». La comodidad en el probador de casa se convierte en congelación en el pico cuando cada pato llena la espalda de agua a 13 °C. El segundo error es olvidar la holgura del cuello: el collarín debe sellar sin ahogar, pero ten en cuenta que la goma lisa del cuello se ablanda tras tres o cuatro baños.",
+        "El tercer error es no revisar la tabla específica del año del modelo, ya que las marcas actualizan sus patrones de elasticidad cada dos temporadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si mi peso corresponde a una M pero mi altura es de una L?",
+      "answer": "La solución exacta es la talla intermedia MT (Medium Tall). Tendrás el ajuste ceñido en pecho y cintura de la M sin que el traje te tire de la entrepierna ni te quede corto de mangas."
+    },
+    {
+      "question": "¿Cuánto cede un neopreno de surf con el uso?",
+      "answer": "Un traje de gama media-alta cede aproximadamente media talla tras las primeras 5 a 10 sesiones en el agua. Por eso es fundamental que en seco ajuste firme y sin arrugas en torso y axilas."
+    },
+    {
+      "question": "¿Debo elegir la misma talla en un 3/2 mm de verano que en un 5/4 mm de invierno?",
+      "answer": "Sí, debes pedir la misma talla oficial en ambos grosores dentro de la misma marca, ya que el patrón está calculado para tu cuerpo. Eso sí, notarás el 5/4 mm más rígido al ponértelo los primeros días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-escarpines-neopreno-surf",
+    "mejores-trajes-neopreno-surf",
+    "oneill-hyperfreak-chest-zip",
+    "rip-curl-dawn-patrol-4-3"
+  ]
+}
