@@ -1,8 +1,7 @@
-import { NextResponse } from "next/server";
-import { SITE_URL } from "@/lib/site";
+import { GET as getSitemapIndex } from "@/app/sitemap-index.xml/route";
 
 export const revalidate = 86400;
 
 export async function GET() {
-  return NextResponse.redirect(`${SITE_URL}/sitemap-index.xml`, 301);
+  return getSitemapIndex();
 }
