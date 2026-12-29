@@ -12,6 +12,7 @@ import {
   SITE_TAGLINE,
   SITE_URL,
 } from "@/lib/site";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 /**
  * NOTE: Never declare a global alternates.canonical in RootLayout.
@@ -65,6 +66,7 @@ export default function RootLayout({
         <main>{children}</main>
         <Footer />
         <ChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
