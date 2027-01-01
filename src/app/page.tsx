@@ -10,6 +10,7 @@ import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelSurfScrollFilm from "@/components/home/RavelSurfScrollFilm";
 import RavelSurfShowcaseSection from "@/components/home/RavelSurfShowcaseSection";
 import SurfVolumeCalculator from "@/components/SurfVolumeCalculator";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Surfboard Volume (Liters) & Size Calculator */}
       <SurfVolumeCalculator publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon Flagship Surf Showcase (ES Creators API Hybrid) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

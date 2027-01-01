@@ -1,8 +1,85 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/site";
-import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
+import {
+  SUBTYPE_LABELS,
+  type ArticleCardDTO,
+  type ArticleData,
+  type ArticleTable,
+} from "@/lib/types";
+
+const PURE_PRICE_HEADER_RE = /^\s*(rango de\s+)?precio(\s+aprox\.?|\s+aproximado|\s+orientativo)?\s*$/i;
+const COMBINED_PRICE_HEADER_RE = /\bprecio(\s+aprox\.?|\s+aproximado)?\b/i;
+const SAFE_PRICE_HEADER_RE = /calidad-precio|negociar precio/i;
+const PRICE_ROW_LABEL_RE = /^\s*(rango de\s+)?(precio|coste|inversi[oó]n)/i;
+
+function stripInlineHardcodedPrices(cell: string): string {
+  return cell
+    .replace(
+      /\d+(?:[.,]\d+)?\s*(?:[–\-]\s*\d+(?:[.,]\d+)?)?\s*(?:€|\$|EUR|USD)(?:\s*\/\s*(?:€|\$|pastilla|unidad))?(?:\s*[—–\/-]\s*)?/gi,
+      ""
+    )
+    .replace(/^\s*[—–\/-]\s*/, "")
+    .replace(/\s*[—–\/-]\s*$/, "")
+    .trim();
+}
+
+function sanitizeStaticTable(table?: ArticleTable): ArticleTable | null {
+  if (!table || !Array.isArray(table.headers) || !Array.isArray(table.rows) || table.rows.length === 0) {
+    return null;
+  }
+
+  const keepIndices: number[] = [];
+  const cleanedHeaders: string[] = [];
+  const stripCellIndices = new Set<number>();
+
+  table.headers.forEach((rawHeader, idx) => {
+    const h = String(rawHeader || "");
+    if (PURE_PRICE_HEADER_RE.test(h)) {
+      return;
+    }
+    keepIndices.push(idx);
+    if (COMBINED_PRICE_HEADER_RE.test(h) && !SAFE_PRICE_HEADER_RE.test(h)) {
+      stripCellIndices.add(idx);
+      const cleaned = h
+        .replace(/\by\s+precio(\s+aprox\.?|\s+aproximado)?\b/gi, "")
+        .replace(/\bprecio(\s+aprox\.?|\s+aproximado)?\s+y\b/gi, "")
+        .replace(/\bprecio(\s+aprox\.?|\s+aproximado)?\b/gi, "")
+        .replace(/\s{2,}/g, " ")
+        .trim();
+      cleanedHeaders.push(cleaned || "Perfil");
+    } else {
+      cleanedHeaders.push(h);
+    }
+  });
+
+  if (keepIndices.length === 0) return null;
+
+  const cleanedRows = table.rows
+    .filter((row) => {
+      if (!Array.isArray(row) || row.length === 0) return false;
+      const firstCell = String(row[0] || "");
+      if (PRICE_ROW_LABEL_RE.test(firstCell) && !SAFE_PRICE_HEADER_RE.test(firstCell)) {
+        return false;
+      }
+      return true;
+    })
+    .map((row) =>
+      keepIndices.map((colIdx) => {
+        const val = String(row[colIdx] ?? "");
+        return stripCellIndices.has(colIdx) ? stripInlineHardcodedPrices(val) : val;
+      })
+    );
+
+  if (cleanedRows.length === 0) return null;
+
+  return {
+    caption: table.caption,
+    headers: cleanedHeaders,
+    rows: cleanedRows,
+  };
+}
 
 function slugifyId(text: string, idx: number): string {
   const base = text
@@ -29,8 +106,10 @@ export default function ArticleLayout({
     article.type === "transactional" && article.requiresImage && article.image
   );
 
+  const sanitizedComparisonTable = sanitizeStaticTable(article.comparisonTable);
+
   const tocItems: { id: string; label: string }[] = [];
-  if (article.comparisonTable?.rows?.length) {
+  if (sanitizedComparisonTable) {
     tocItems.push({ id: "tabla-comparativa", label: "Tabla comparativa rápida" });
   }
   if (article.products && article.products.length > 0) {
@@ -294,19 +373,19 @@ export default function ArticleLayout({
                 </p>
               </section>
 
-              {article.comparisonTable && article.comparisonTable.rows?.length > 0 && (
+              {sanitizedComparisonTable && (
                 <section
                   id="tabla-comparativa"
                   className="scroll-mt-28 rounded-[1.75rem] border border-[#100d0c]/12 bg-white p-6 shadow-sm sm:p-7"
                 >
                   <h2 className="text-2xl font-black tracking-tight text-[#100d0c]">
-                    {article.comparisonTable.caption || "Tabla comparativa rápida"}
+                    {sanitizedComparisonTable.caption || "Tabla comparativa rápida"}
                   </h2>
                   <div className="mt-4 overflow-x-auto">
                     <table className="w-full min-w-[560px] border-collapse text-left text-sm">
                       <thead>
                         <tr className="border-b-2 border-[#100d0c] bg-[#f6eee9]">
-                          {article.comparisonTable.headers.map((h, i) => (
+                          {sanitizedComparisonTable.headers.map((h, i) => (
                             <th
                               key={i}
                               className="px-3.5 py-3 font-mono text-xs font-bold uppercase tracking-wider text-[#100d0c]"
@@ -317,7 +396,7 @@ export default function ArticleLayout({
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-[#100d0c]/10">
-                        {article.comparisonTable.rows.map((row, ri) => (
+                        {sanitizedComparisonTable.rows.map((row, ri) => (
                           <tr key={ri} className="hover:bg-[#faf5f2]">
                             {row.map((cell, ci) => (
                               <td
@@ -338,28 +417,19 @@ export default function ArticleLayout({
               )}
 
               {article.products && article.products.length > 0 && (
-                <section id="modelos-analizados" className="scroll-mt-28 space-y-6">
-                  <div>
-                    <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
-                      Selección Verificada en Amazon España y USA/Latam
-                    </p>
-                    <h2 className="mt-1 text-2xl font-black tracking-tight text-[#100d0c] sm:text-3xl">
-                      {article.type === "transactional"
-                        ? article.transactionalSubtype === "single-product"
-                          ? "Ficha técnica detallada y rivales directos en Amazon"
-                          : article.transactionalSubtype === "vs-comparison"
-                            ? "Modelos enfrentados cara a cara"
-                            : "Análisis de los mejores modelos en Amazon"
-                        : "Equipamiento recomendado para ponerlo en práctica"}
-                    </h2>
-                  </div>
-
-                  <div className="space-y-6">
-                    {article.products.map((prod, idx) => (
-                      <AmazonProductCard key={idx} product={prod} index={idx} />
-                    ))}
-                  </div>
-                </section>
+                <AmazonLiveComparisonBlock
+                  products={article.products}
+                  eyebrow="Selección Verificada en Amazon España y USA/Latam"
+                  heading={
+                    article.type === "transactional"
+                      ? article.transactionalSubtype === "single-product"
+                        ? "Ficha técnica detallada y rivales directos en Amazon"
+                        : article.transactionalSubtype === "vs-comparison"
+                          ? "Modelos enfrentados cara a cara"
+                          : "Análisis de los mejores modelos en Amazon"
+                      : "Equipamiento recomendado para ponerlo en práctica"
+                  }
+                />
               )}
 
               <div className="space-y-8">
@@ -412,45 +482,49 @@ export default function ArticleLayout({
                         </div>
                       )}
 
-                      {sec.table && sec.table.rows?.length > 0 && (
-                        <div className="overflow-x-auto pt-2">
-                          {sec.table.caption && (
-                            <p className="mb-2 font-mono text-xs font-bold uppercase text-[#100d0c]/65">
-                              {sec.table.caption}
-                            </p>
-                          )}
-                          <table className="w-full min-w-[500px] border-collapse text-left text-sm">
-                            <thead>
-                              <tr className="border-b-2 border-[#100d0c] bg-[#f6eee9]">
-                                {sec.table.headers.map((h, i) => (
-                                  <th
-                                    key={i}
-                                    className="px-3.5 py-2.5 font-mono text-xs font-bold uppercase text-[#100d0c]"
-                                  >
-                                    {h}
-                                  </th>
-                                ))}
-                              </tr>
-                            </thead>
-                            <tbody className="divide-y divide-[#100d0c]/10">
-                              {sec.table.rows.map((row, ri) => (
-                                <tr key={ri}>
-                                  {row.map((cell, ci) => (
-                                    <td
-                                      key={ci}
-                                      className={`px-3.5 py-2.5 ${
-                                        ci === 0 ? "font-bold text-[#100d0c]" : "text-[#100d0c]/82"
-                                      }`}
+                      {(() => {
+                        const safeSecTable = sanitizeStaticTable(sec.table);
+                        if (!safeSecTable) return null;
+                        return (
+                          <div className="overflow-x-auto pt-2">
+                            {safeSecTable.caption && (
+                              <p className="mb-2 font-mono text-xs font-bold uppercase text-[#100d0c]/65">
+                                {safeSecTable.caption}
+                              </p>
+                            )}
+                            <table className="w-full min-w-[500px] border-collapse text-left text-sm">
+                              <thead>
+                                <tr className="border-b-2 border-[#100d0c] bg-[#f6eee9]">
+                                  {safeSecTable.headers.map((h, i) => (
+                                    <th
+                                      key={i}
+                                      className="px-3.5 py-2.5 font-mono text-xs font-bold uppercase text-[#100d0c]"
                                     >
-                                      {cell}
-                                    </td>
+                                      {h}
+                                    </th>
                                   ))}
                                 </tr>
-                              ))}
-                            </tbody>
-                          </table>
-                        </div>
-                      )}
+                              </thead>
+                              <tbody className="divide-y divide-[#100d0c]/10">
+                                {safeSecTable.rows.map((row, ri) => (
+                                  <tr key={ri}>
+                                    {row.map((cell, ci) => (
+                                      <td
+                                        key={ci}
+                                        className={`px-3.5 py-2.5 ${
+                                          ci === 0 ? "font-bold text-[#100d0c]" : "text-[#100d0c]/82"
+                                        }`}
+                                      >
+                                        {cell}
+                                      </td>
+                                    ))}
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                        );
+                      })()}
                     </section>
                   );
                 })}
